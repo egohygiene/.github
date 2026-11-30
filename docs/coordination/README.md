@@ -1,6 +1,6 @@
 # Five-repository foundation execution plan
 
-> **Current organization-wide audit:** see the [November30 backlog, architecture and completion proposal](reviews/2026-11-30-foundation-audit.md), covering the full captured public inventory. The five-repository plan and137-row history below remain a dated November15 checkpoint, not current organization totals or automatic scheduling authority.
+> **Current organization-wide audit:** see the [November30 backlog, architecture and completion proposal](reviews/2026-11-30-foundation-audit.md), covering the full captured public inventory. The [three-consumer architecture](reviews/2026-11-30-three-consumer-architecture.md) adds the two Organization instances and personal User instance, with a finite portable-core finish line. The five-repository plan and137-row history below remain a dated November15 checkpoint, not current organization totals or automatic scheduling authority.
 
 Reconciled 2026-11-15T02:36:14Z. The original 2026-11-14 snapshot remains inspectable; its exact capture clock was not retained.
 

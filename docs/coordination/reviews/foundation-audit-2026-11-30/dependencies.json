@@ -200,15 +200,31 @@
   "reference_consumer_proof": {
     "owner_contract": "https://github.com/egohygiene/hygiene/issues/42",
     "owner_program": "https://github.com/egohygiene/hygiene/issues/43",
-    "status": "planned; no actual second-organization adoption evidence captured",
-    "consumers": [
-      "Ego Hygiene dogfood",
-      "Synthetic external public fixture",
-      "Incompris LLC real second consumer"
+    "status": "proposed three-real-consumer extension; read-only private assessments do not establish adoption or release acceptance",
+    "design": "../2026-11-30-three-consumer-architecture.md",
+    "real_consumers": [
+      {
+        "namespace": "egohygiene",
+        "account_kind": "Organization",
+        "role": "platform dogfood; producer identity remains separate"
+      },
+      {
+        "namespace": "incomprisllc",
+        "account_kind": "Organization",
+        "role": "independent second organization"
+      },
+      {
+        "namespace": "szmyty",
+        "account_kind": "User",
+        "role": "independent personal consumer; no organization prerequisite"
+      }
     ],
-    "first_real_checkpoint": "One privately selected existing repository with plan/materialize/validate/adopt/observe, no-op, compatible upgrade and exact rollback.",
-    "full_program_scope": "Hygiene43 retains at least three materially different canary repository shapes, applicable integration evidence and separate greenfield Wave6.",
-    "privacy": "Consumer credentials remain outside profiles/locks; no actual private repository inventory, counts, paths, logs or adoption evidence in public artifacts.",
-    "sequencing": "Schema/fixture preparation may run alongside foundation source lanes; real adoption requires selected compatible released artifacts and concrete private review. Proposed I004 dependencies remain unchanged."
+    "synthetic_fixture": "Separate public conformance harness for Organization/User, alternate identities, privacy and wrong-consumer refusal controls; not a real consumer.",
+    "current_implementation": "Repository manifests already accept generic owner/name coordinates. Higher-level provider-kind/capability modeling is proposed, not an existing schema field.",
+    "original_acceptance": "Captured Hygiene42 body names Ego Hygiene, synthetic organization and Incompris; personal support is a proposed extension under the same owner.",
+    "first_real_checkpoint": "One selected existing canary per real namespace through plan/materialize/native validation/adopt/observe, local preservation, no-op, compatible upgrade and exact rollback; independently scoped receipts.",
+    "full_program_scope": "Hygiene43 retains at least three materially different Incompris canary repository shapes, applicable integration evidence and separate greenfield Wave6.",
+    "privacy": "Credentials remain outside profiles/locks; actual private inventories, counts, paths, logs and candidate recommendations stay outside public artifacts.",
+    "sequencing": "Schema/fixture preparation may run alongside foundation source lanes. Actual adoption requires selected qualified artifacts and consumer review; proposed I004 dependencies remain unchanged."
   }
 }

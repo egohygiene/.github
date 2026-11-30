@@ -111,34 +111,32 @@ Mantle does not require Realm. Its current source has real Linux/macOS qualifica
 
 Realm already contains substantial image/profile/workspace implementation. Its finite core still needs honest native image/scanner/distribution proof. Optional full images, Nix, AI services, confidential workspaces, dashboards and additional platforms are separate profiles. The maintainer's actual Mac inventory and reversible cutover remain a selected private adoption journey, not a universal bootstrap prerequisite.
 
-## Second-organization pilot: Incompris LLC
+## Three real consumers: two organizations and one personal account
 
-Use **Incompris LLC as the real second consumer** of the structure, alongside Ego Hygiene's own dogfood. This follows the existing [Hygiene42 contract](https://github.com/egohygiene/hygiene/issues/42) and [Hygiene43 reusable-platform program](https://github.com/egohygiene/hygiene/issues/43); it creates no parallel platform or registry.
+The [three-consumer architecture diagram and acceptance matrix](2026-11-30-three-consumer-architecture.md) make the portability target explicit:
 
-| Consumer                        | Purpose                                                                                       | Evidence boundary                                                                                                                                          |
-| ------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ego Hygiene                     | First organization consuming its selected shared platform artifacts.                          | Its own identity, policies, catalog, locks and attributed acceptance.                                                                                      |
-| Synthetic external organization | Public, reproducible fixture exercising different identity, selections and repository shapes. | Entirely synthetic data; catches hidden producer-organization assumptions.                                                                                 |
-| Incompris LLC                   | Real second organization proving practical adoption outside the producer organization.        | Consumer-owned private intent, catalog, policy overlays, resolved locks, exceptions and evidence. Public summaries contain only explicitly admitted facts. |
+| Real consumer                  | Account kind        | Consumer responsibility                                                                                 |
+| ------------------------------ | ------------------- | ------------------------------------------------------------------------------------------------------- |
+| Ego Hygiene / `egohygiene`     | GitHub Organization | Consume selected upstream artifacts with its own intent; platform producer identity is a separate role. |
+| Incompris LLC / `incomprisllc` | GitHub Organization | Own identity, policy, catalog, supported overlays, locks, approvals and private evidence.               |
+| Personal / `szmyty`            | GitHub User         | The same independent intent and lifecycle without requiring a GitHub Organization.                      |
 
-Shared tools and contracts are consumed through exact compatible immutable artifacts. Incompris owns its identity/branding, policies, repository catalog, selected capabilities and final approvals. Its supported overlays and reviewed exceptions use the existing contract extension points. Any required generalization is fixed upstream in the relevant owner, then selected through a new compatible lock. Consumer-controlled execution credentials remain outside profiles, locks and public evidence.
+A **separate synthetic public fixture** exercises both account kinds, alternate identities and hostile/isolation cases. It is not one of the three real consumers. Existing repository manifests already accept generic `owner/name` coordinates. Higher-level provider binding, account-kind/capability selection and isolated evidence are proposed extensions under [Hygiene42](https://github.com/egohygiene/hygiene/issues/42), not claims of already implemented schema fields. Its captured issue body lists Ego Hygiene, synthetic organization and Incompris; preserve that history and extend the reference proof to include the actual personal consumer.
 
-The first real checkpoint selects **one existing repository privately** and proves plan → reviewed materialization → native validation → reviewed adoption → isolated observation. Retain local-preservation, no-op replay, one bounded compatible upgrade and exact rollback evidence. The public fixture also exercises unknown/incompatible selections, accidental `egohygiene/*` consumer assumptions and synthetic privacy canaries. Private repository identities, counts, paths, logs and credentials stay outside public platform artifacts.
+Each real instance owns its profile, resolved lock, local state and approvals. Exact compatible upstream artifacts are shared; credentials are separately supplied execution inputs, outside profiles and locks. Provider support, account kind and the current integration's visibility/permissions are independent observations. Unknown access must not become an assumed absent feature or a passing result.
 
-One repository is the first checkpoint, not the full program exit. Hygiene43's real-consumer proof still requires **at least three materially different canary repository shapes**, applicable workspace/Aether context, quality/Identity/release integration, private Observatory visibility and Pace dry-run/convergence; its bounded knowledge integration follows available upstream interfaces. Concrete repositories are selected in the consumer's private adoption roadmap. Greenfield setup-speed proof remains Hygiene43's separate Wave6.
+The proposed portable-core checkpoint is **one selected existing canary in each real namespace**, through resolve → read-only plan → review/materialize → native validation → reviewed adoption → isolated observation. Require local preservation, no-op replay, one compatible upgrade, exact rollback and wrong-consumer refusal before writes. Concrete private candidates and their source assessments remain outside this public packet. The read-only scans do not establish adoption or release acceptance.
 
-Schema/reference and synthetic-fixture preparation can proceed alongside the current foundation lanes. Actual Incompris adoption waits for its selected compatible released inputs and concrete private plan/review. The existing proposed I004 strategy and dependencies remain intact. The first foundation's bounded acceptance and the full cross-organization portability milestone stay distinct; a public synthetic pass cannot replace real Incompris acceptance.
-
-This update names the intended pilot and its expected evidence. It contains no actual Incompris inventory, cutover or adoption result.
+This minimum does not close [Hygiene43](https://github.com/egohygiene/hygiene/issues/43): full Incompris proof still requires **at least three materially different canary shapes**, its applicable workspace/context/quality/Identity/release/observation/convergence evidence and bounded knowledge integration when available. Greenfield-speed proof remains separate Wave6. Existing proposed I004 placement and dependencies remain unchanged. Schema and synthetic preparation can run alongside core source lanes; real adoption requires selected qualified artifacts and consumer review.
 
 ## Define what “finished” means
 
-The first foundation is finished when one finite selected profile has:
+A selected source-ready foundation can be qualified before wider adoption. To call its bounded core **portable across the three real namespaces**, require:
 
 1. An explicit contract/file list, owners, compatibility selection and local-extension rules.
 2. Authoritative semantic checking for selected contracts, with missing/unsupported/stale/error cases preserved.
 3. Deterministic guarded materialization, no-op replay, local preservation and demonstrated update/rollback.
-4. One golden consumer and one materially different repository pilot, with exact source and supported runtime proof. Full organization portability separately requires the synthetic external and real Incompris acceptance above.
+4. One selected real canary in each of Ego Hygiene, Incompris LLC and the personal account, with the same core lifecycle and isolated receipts; the synthetic fixture supplies additional failure controls. This is an initial portable-core milestone, separate from full Hygiene43/I004 acceptance.
 5. The actual distribution/install evidence required by that selected profile; source previews stay observe/preview where their owners require it.
 6. Documentation and issue acceptance reconciled to actual evidence, plus a finite maintenance/support boundary.
 
