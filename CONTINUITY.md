@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: "2026-11-30T06:25:50Z"
+  updated_at: "2026-11-30T06:35:32Z"
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -21,6 +21,8 @@ scope:
       detailed owner review covers286 issues, with296 individual source-readiness claims explicitly unqualified.
     - Existing contract/composition ownership, selected typed dependency conditions and finite proposed
       completion batches; prior dated cohort/history retained.
+    - "Named second-consumer plan: Ego Hygiene dogfood, public synthetic fixture and Incompris LLC under
+      existing Hygiene42/43; first private canary and full three-shape portability acceptance remain distinct."
   excludes:
     - Nonpublic topology, counts, content, private machine inventory, raw logs and unrelated personal context.
     - Fresh executable/native/hosted/whole-code qualification, release publication, issue/Project/provider
@@ -43,6 +45,8 @@ scope:
     - docs/coordination/reviews/2026-11-30-foundation-execution-plan.md
     - docs/coordination/reviews/foundation-audit-2026-11-30/public-inventory.json
     - https://github.com/egohygiene/hygiene/blob/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/organization/roadmap.v1.json
+    - https://github.com/egohygiene/hygiene/issues/42
+    - https://github.com/egohygiene/hygiene/issues/43
 work:
   objective:
     Provide a current public backlog census and reviewable foundation architecture/completion
@@ -75,27 +79,29 @@ state:
   base:
     revision: 80ff657d4cad873d0848b8429c7ffa4f48e44d5a
     ref: refs/heads/main
-    verified_at: "2026-11-30T06:25:50Z"
+    verified_at: "2026-11-30T06:33:55Z"
   candidate:
     branch: docs/foundation-audit-20261130
     revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    pull_request:
+      provider: github
+      id: egohygiene/.github#78
+      url: https://github.com/egohygiene/.github/pull/78
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: "2026-11-30T06:25:50Z"
+    observed_at: "2026-11-30T06:33:55Z"
     default_branch_revision: 80ff657d4cad873d0848b8429c7ffa4f48e44d5a
     issue_state: open
-    pull_request_state: not-applicable
+    pull_request_state: open
     notes:
-      "Verified organization main80ff657d before this documentation candidate. Public census05:54:47\u2013\
-      05:55:03Z captured30 repositories/582 issues/40 PRs; organization itself had34 issues/zero PRs.\
-      \ The candidate is an unmerged advisory audit/proposal, not applied strategy or closure. Other source/evidence\
-      \ identities retain their own clocks."
+      Verified main80ff657d and open draftPR78 at ff10b217 before this followup. Census30/582/40
+      retains its original capture. This documentation update names the Incompris second-consumer plan;
+      no private inventory/adoption, normative policy or I004 completion is inferred.
   parallel_changes: []
 review:
   status: partial
-  reviewed_at: "2026-11-30T06:25:50Z"
+  reviewed_at: "2026-11-30T06:35:32Z"
   reviewed_by: Codex
   evidence:
     - command: Fully paginated GitHub organization/per-repository issue, PR, default-ref and release reads
@@ -118,6 +124,12 @@ review:
         Existing owners/work orders/proposed strategy preserved.249 immutable source URL existence
         checks pass; counts/IDs and original review limits checked. Final publication metadata and checkpoint
         validation are separate from domain execution.
+    - command: Public Hygiene42/43 reference-consumer and planned pilot boundary review
+      outcome: passed
+      observed_at: "2026-11-30T06:35:32Z"
+      notes:
+        Three consumers, one first private canary, full three-shape scope and separate execution credentials
+        retained; no actual private inventory/adoption or I004 completion claimed.
   environment_limitations:
     - This is an advisory source/backlog/contract audit, not whole-code/runtime/native/hosted acceptance
       for all582 issues.
@@ -163,7 +175,7 @@ completion proposal using existing owners, contracts and selected compatibility 
 
 Main80ff657d was verified before this unmerged documentation candidate. The public capture records
 30 repositories,582 real open issues and40 PRs. Detailed owner review covers286 issue records;
-296 other individual source-readiness claims remain unqualified. Containing revision/PR stay null.
+296 other individual source-readiness claims remain unqualified. The containing revision stays null; PR78 is open/draft.
 
 ## Completed and material changes
 
@@ -171,6 +183,8 @@ The new audit packet supplies exact source/issue/PR inventory, owner reviews, se
 prerequisites, contract/file-family ownership and a first-ten reconciliation proposal. It reuses
 Empathy3/schema1.2 composition and Hygiene42's lock boundary, with no new canonical platform.
 The coordination README links the new dated report while preserving all earlier137-cohort history.
+The followup names Incompris LLC as the real second consumer, with synthetic public proof and
+consumer-owned private intent under Hygiene42/43; no pilot execution is claimed.
 
 ## Validation and review evidence
 

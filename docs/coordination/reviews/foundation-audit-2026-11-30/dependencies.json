@@ -2,7 +2,7 @@
   "status": "advisory proposed dependency notes",
   "direction": "dependent requires prerequisite; these are conditions, not automatic issue-completion dependencies",
   "coverage": "selected source-backed conditions only; not exhaustive582-issue executable DAG; references and parent-child grouping are not automatically hard dependencies",
-  "authored_at": "2026-11-30T06:14:03.773418+00:00",
+  "authored_at": "2026-11-30T06:32:22.287782+00:00",
   "edges": [
     {
       "dependent": "https://github.com/egohygiene/realm/issues/67",
@@ -196,5 +196,19 @@
     }
   ],
   "issue_mutations": 0,
-  "source_owner_or_policy_changes": 0
+  "source_owner_or_policy_changes": 0,
+  "reference_consumer_proof": {
+    "owner_contract": "https://github.com/egohygiene/hygiene/issues/42",
+    "owner_program": "https://github.com/egohygiene/hygiene/issues/43",
+    "status": "planned; no actual second-organization adoption evidence captured",
+    "consumers": [
+      "Ego Hygiene dogfood",
+      "Synthetic external public fixture",
+      "Incompris LLC real second consumer"
+    ],
+    "first_real_checkpoint": "One privately selected existing repository with plan/materialize/validate/adopt/observe, no-op, compatible upgrade and exact rollback.",
+    "full_program_scope": "Hygiene43 retains at least three materially different canary repository shapes, applicable integration evidence and separate greenfield Wave6.",
+    "privacy": "Consumer credentials remain outside profiles/locks; no actual private repository inventory, counts, paths, logs or adoption evidence in public artifacts.",
+    "sequencing": "Schema/fixture preparation may run alongside foundation source lanes; real adoption requires selected compatible released artifacts and concrete private review. Proposed I004 dependencies remain unchanged."
+  }
 }

@@ -107,4 +107,6 @@ Start with the [ten reconciliation scopes](2026-11-30-foundation-execution-plan.
 
 Settle the [five architecture/work-order decisions](2026-11-30-foundation-architecture.md#decisions-to-settle-once) in one review, especially finite scope, existing contract ownership, provider applicability, the gitignore/attributes boundary and parked broad release work. Preserve current mandatory files and proposed policy states until reviewed changes actually occur.
 
+**Incompris LLC is the real second-organization pilot**, complementing Ego Hygiene dogfood and a public synthetic external fixture. The [pilot model](2026-11-30-foundation-architecture.md#second-organization-pilot-incompris-llc) keeps each consumer's identity, policies, catalog, selections and private state separate while reusing the same compatible artifacts. Start with one privately selected canary; Hygiene43's full three-shape portability acceptance remains a distinct milestone. This audit contains no actual Incompris inventory or adoption evidence.
+
 Use existing .github23/32, Hygiene42/43/76, Identity116, Mantle45/26, Realm60 and Pace25. This packet opens no duplicate issue program and does not close any parent. It is a concrete starting point for the next source/evidence batches and for promoting the selected architecture through its existing owners.

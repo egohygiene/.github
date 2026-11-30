@@ -44,6 +44,17 @@ Do not relabel every open parent as missing implementation. Relay collectors, Ob
 
 Mantle is not blocked by Realm. A full AI workstation, every optional service/image/tool, every operating system and the owner's real Mac cutover are not the same milestone as a stable supported shell/runtime core.
 
+## Cross-organization lane: Incompris LLC as the second real consumer
+
+Reuse [Hygiene42](https://github.com/egohygiene/hygiene/issues/42) and [Hygiene43](https://github.com/egohygiene/hygiene/issues/43), preserving their proposed I004 placement and complete acceptance. The [architecture pilot section](2026-11-30-foundation-architecture.md#second-organization-pilot-incompris-llc) defines the three-consumer model.
+
+1. **Prepare the portable seam now:** model distinct organization identity, policy/catalog selections, supported overlays, exact producer references, compatibility and rollback in the existing contract work. Public evidence uses a synthetic external organization.
+2. **Prepare the actual pilot privately:** select one existing Incompris canary, its capabilities and compatible released artifacts. Keep consumer intent and adoption evidence local/private; execution credentials are supplied separately from profiles/locks.
+3. **Prove the first canary:** review the plan, preserve local content, materialize, validate, adopt and observe in the correct organization namespace. Record deterministic/no-op behavior, one compatible upgrade and exact rollback. Upstream defects return to their canonical producer.
+4. **Complete broader portability deliberately:** extend to Hygiene43's three materially different canary shapes and applicable context/runtime/quality/release/observation/convergence evidence. Greenfield-speed proof remains its separate next wave; broader optional services remain selected capabilities.
+
+Use the existing [Holon41](https://github.com/egohygiene/holon/issues/41), [Realm36](https://github.com/egohygiene/realm/issues/36), [Aether77](https://github.com/egohygiene/aether/issues/77), [Pace24](https://github.com/egohygiene/pace/issues/24) and [Observatory17](https://github.com/egohygiene/observatory/issues/17) owner handoffs. This is a planned consumer proof, not an assertion that the pilot or its upstream released inputs are already qualified. It does not start private fleet changes or add a full second-organization completion requirement to every first-foundation source task.
+
 ## Product maintenance can run alongside foundation work
 
 The snapshot has40 public PRs:16 drafts and18 dependency-titled PRs. These are review queues, not forty merge-ready changes.
