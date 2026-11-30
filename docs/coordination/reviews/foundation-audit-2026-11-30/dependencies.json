@@ -1,0 +1,230 @@
+{
+  "status": "advisory proposed dependency notes",
+  "direction": "dependent requires prerequisite; these are conditions, not automatic issue-completion dependencies",
+  "coverage": "selected source-backed conditions only; not exhaustive582-issue executable DAG; references and parent-child grouping are not automatically hard dependencies",
+  "authored_at": "2026-11-30T06:32:22.287782+00:00",
+  "edges": [
+    {
+      "dependent": "https://github.com/egohygiene/realm/issues/67",
+      "prerequisite": "https://github.com/egohygiene/mantle/issues/26",
+      "kind": "selected-runtime-artifact",
+      "condition": "Verified published compatible Mantle artifact and selected Linux evidence; source checkout or unsigned test archive is insufficient.",
+      "observed": "No Mantle GitHub releases at capture; exact-main manual qualification missing.",
+      "evidence": [
+        "https://github.com/egohygiene/realm/issues/67",
+        "https://github.com/egohygiene/mantle/issues/26"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/mantle/issues/26",
+      "prerequisite": "exact reviewed main manual qualification and authenticated producer",
+      "kind": "release-acceptance",
+      "condition": "Existing manual Test Suite/source-bound package, required provenance/signature and consumer install/rollback accepted for selected release.",
+      "observed": "Current b6db531 push Linux/macOS/static pass; zero artifacts and no qualifying manual run at that SHA.",
+      "evidence": [
+        "https://github.com/egohygiene/mantle/issues/26",
+        "https://github.com/egohygiene/mantle/actions/runs/45140136126"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/mantle/issues/26",
+      "prerequisite": "https://github.com/egohygiene/egolint/issues/29",
+      "kind": "selected-producer-acceptance",
+      "condition": "Relevant current-v1 fixture/self-dogfood/final source disposition; do not turn this into a requirement for every future EgoLint release capability.",
+      "observed": "Source matrix/dogfood merged; owner final acceptance still open.",
+      "evidence": [
+        "https://github.com/egohygiene/mantle/issues/26",
+        "https://github.com/egohygiene/egolint/issues/29"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/realm/issues/60",
+      "prerequisite": "selected native image/scanner and compatible real distribution producer",
+      "kind": "selected-image-acceptance",
+      "condition": "Native supported-platform proof, finding dispositions, authenticated registry artifact identity and relevant accepted producer inputs.",
+      "observed": "Historical AMD64 local image config ID is not a registry manifest/index or current ARM64 acceptance.",
+      "evidence": [
+        "https://github.com/egohygiene/realm/issues/60",
+        "https://github.com/egohygiene/realm/issues/62"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/identity/issues/82",
+      "prerequisite": "https://github.com/egohygiene/identity/issues/80",
+      "kind": "acceptance-order",
+      "condition": "Explicit reproducible-environment disposition for the shared selected proof before full entrypoint acceptance.",
+      "observed": "Both source implementations merged; remaining original evidence/checklist needs review.",
+      "evidence": [
+        "https://github.com/egohygiene/identity/issues/80",
+        "https://github.com/egohygiene/identity/issues/82"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/identity/issues/88",
+      "prerequisite": "https://github.com/egohygiene/identity/issues/80",
+      "kind": "acceptance-order",
+      "condition": "Bind extraction behavior proof to the selected qualified environment and retained actual source receipts.",
+      "observed": "Component/input refactor source already merged.",
+      "evidence": [
+        "https://github.com/egohygiene/identity/issues/80",
+        "https://github.com/egohygiene/identity/issues/88"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/hygiene/issues/128",
+      "prerequisite": "https://github.com/egohygiene/identity/issues/116",
+      "kind": "maintainer-rollout-sequence",
+      "condition": "Existing selected order: finish Identity, specify shared applicability, then materialize/validate/adopt. Inventory/interface design is independent.",
+      "observed": "Identity116 remains open; do not make128 a prerequisite for Identity98.",
+      "evidence": ["https://github.com/egohygiene/hygiene/issues/128"]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/empathy/issues/91",
+      "prerequisite": "https://github.com/egohygiene/.github/issues/32",
+      "kind": "maintainer-file-work-order",
+      "condition": "Reconcile or explicitly defer the agreed remaining gitignore integration/rollout boundary before attributes implementation.",
+      "observed": "Existing source/golden/pilot is delivered; Relay/Pace broader stages remain open.",
+      "evidence": [
+        "https://github.com/egohygiene/empathy/issues/91",
+        "https://github.com/egohygiene/.github/issues/32"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/empathy/issues/114",
+      "prerequisite": "selected qualified Realm development profile/artifact",
+      "kind": "conditional-consumer-artifact",
+      "condition": "Prove one minimal selected environment and actual consumer behavior; not closure of all41 Realm issues.",
+      "observed": "Relevant Realm10/39 closed by consolidation; remaining acceptance is in60, not recreated issues.",
+      "evidence": [
+        "https://github.com/egohygiene/empathy/issues/114",
+        "https://github.com/egohygiene/realm/issues/60"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/empathy/issues/111",
+      "prerequisite": "relevant accepted Hygiene37 semantics and compatible execution profile",
+      "kind": "owner-contract-and-applicability",
+      "condition": "Preserve canonical taxonomy/local overrides and bot/runtime behavior; unrelated historical/private mapping scope is not invented as an all-source gate.",
+      "observed": "Hygiene37 reference proof exists; approval/private/full runtime holds remain explicit.",
+      "evidence": [
+        "https://github.com/egohygiene/empathy/issues/111",
+        "https://github.com/egohygiene/hygiene/issues/37"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/pace/issues/30",
+      "prerequisite": "selected compatible gitignore owner/adapters and reviewed adoption",
+      "kind": "fleet-activation",
+      "condition": "Actual selected inputs, local-preservation/rollback and authorized consumer wave; planning can start without claiming rollout.",
+      "observed": "Existing accepted1.1 source and source adapters differ from completed fleet adoption.",
+      "evidence": [
+        "https://github.com/egohygiene/pace/issues/30",
+        "https://github.com/egohygiene/.github/issues/32"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/hygiene/issues/43",
+      "prerequisite": "https://github.com/egohygiene/hygiene/issues/42",
+      "kind": "portable-program-wave",
+      "condition": "Organization-neutral profile/compatibility schema before full second-organization proof.",
+      "observed": "Existing first-organization repository composition is independently usable; full private pilot is not bootstrap prerequisite.",
+      "evidence": [
+        "https://github.com/egohygiene/hygiene/issues/42",
+        "https://github.com/egohygiene/hygiene/issues/43"
+      ]
+    },
+    {
+      "dependent": "https://github.com/egohygiene/mantle/issues/60",
+      "prerequisite": "selected private inventory/migration/clean-user/restore evidence",
+      "kind": "selected-private-adoption",
+      "condition": "Actual owner machine facts and reviewed reversible cutover. Realm67/68 required only if that selected path uses containers.",
+      "observed": "No real Mac migration executed by this audit.",
+      "evidence": [
+        "https://github.com/egohygiene/mantle/issues/56",
+        "https://github.com/egohygiene/mantle/issues/57",
+        "https://github.com/egohygiene/mantle/issues/58",
+        "https://github.com/egohygiene/mantle/issues/59",
+        "https://github.com/egohygiene/mantle/issues/60",
+        "https://github.com/egohygiene/.github/issues/77"
+      ]
+    },
+    {
+      "dependent": "ORG-I002 and ORG-I003",
+      "prerequisite": "ORG-I001",
+      "kind": "proposed-strategy",
+      "condition": "Preserve existing inferred reviewable strategy, not an executable all-issue lock.",
+      "observed": "Human strategy review remains null/proposed.",
+      "evidence": [
+        "https://github.com/egohygiene/hygiene/blob/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/organization/roadmap.v1.json"
+      ]
+    },
+    {
+      "dependent": "ORG-I004",
+      "prerequisite": "ORG-I002 and ORG-I003",
+      "kind": "proposed-strategy",
+      "condition": "Full reusable-organization proof is later strategy; first contract design can proceed independently.",
+      "observed": "No strategy ratification or ID renumbering by audit.",
+      "evidence": [
+        "https://github.com/egohygiene/hygiene/blob/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/organization/roadmap.v1.json"
+      ]
+    }
+  ],
+  "non_dependencies": [
+    {
+      "dependent": "Mantle core",
+      "not_required": "Realm whole product",
+      "reason": "Mantle architecture explicitly requires independent usefulness.",
+      "evidence": "https://github.com/egohygiene/mantle/blob/b6db5316530b4db34a475206f2e71317bbe36d6e/ARCHITECTURE.md"
+    },
+    {
+      "dependent": "ordinary file-contract inventory and engine source work",
+      "not_required": "all Identity/Brand Kit/fleet work",
+      "reason": "Identity applies to selected declarations/outputs; does not supply Git attributes or licensing semantics.",
+      "evidence": "https://github.com/egohygiene/hygiene/issues/128"
+    },
+    {
+      "dependent": "https://github.com/egohygiene/realm/issues/68",
+      "not_required": "https://github.com/egohygiene/realm/issues/67",
+      "reason": "Existing-image Docker/Podman research can start independently; only Mantle-integrated variant waits.",
+      "evidence": "https://github.com/egohygiene/realm/issues/68"
+    },
+    {
+      "dependent": "first finite organization foundation",
+      "not_required": "every optional service/Nix/AI/platform and private second-consumer program",
+      "reason": "Select a finite supported core and retain broader programs/optional profiles.",
+      "evidence": "https://github.com/egohygiene/hygiene/issues/43"
+    }
+  ],
+  "issue_mutations": 0,
+  "source_owner_or_policy_changes": 0,
+  "reference_consumer_proof": {
+    "owner_contract": "https://github.com/egohygiene/hygiene/issues/42",
+    "owner_program": "https://github.com/egohygiene/hygiene/issues/43",
+    "status": "proposed three-real-consumer extension; read-only private assessments do not establish adoption or release acceptance",
+    "design": "../2026-11-30-three-consumer-architecture.md",
+    "real_consumers": [
+      {
+        "namespace": "egohygiene",
+        "account_kind": "Organization",
+        "role": "platform dogfood; producer identity remains separate"
+      },
+      {
+        "namespace": "incomprisllc",
+        "account_kind": "Organization",
+        "role": "independent second organization"
+      },
+      {
+        "namespace": "szmyty",
+        "account_kind": "User",
+        "role": "independent personal consumer; no organization prerequisite"
+      }
+    ],
+    "synthetic_fixture": "Separate public conformance harness for Organization/User, alternate identities, privacy and wrong-consumer refusal controls; not a real consumer.",
+    "current_implementation": "Repository manifests already accept generic owner/name coordinates. Higher-level provider-kind/capability modeling is proposed, not an existing schema field.",
+    "original_acceptance": "Captured Hygiene42 body names Ego Hygiene, synthetic organization and Incompris; personal support is a proposed extension under the same owner.",
+    "first_real_checkpoint": "One selected existing canary per real namespace through plan/materialize/native validation/adopt/observe, local preservation, no-op, compatible upgrade and exact rollback; independently scoped receipts.",
+    "full_program_scope": "Hygiene43 retains at least three materially different Incompris canary repository shapes, applicable integration evidence and separate greenfield Wave6.",
+    "privacy": "Credentials remain outside profiles/locks; actual private inventories, counts, paths, logs and candidate recommendations stay outside public artifacts.",
+    "sequencing": "Schema/fixture preparation may run alongside foundation source lanes. Actual adoption requires selected qualified artifacts and consumer review; proposed I004 dependencies remain unchanged."
+  }
+}
