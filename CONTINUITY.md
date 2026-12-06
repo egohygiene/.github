@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: "2026-11-30T06:46:54Z"
+  updated_at: "2026-12-06T10:30:38Z"
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -183,6 +183,13 @@ Provide the dated public census and finite shared foundation design for two Orga
 Main80ff657d was verified before this unmerged draftPR78 followup. Original public capture:30 repositories,582 real issues,40 pre-existing PRs;286 issues source-reviewed and296 metadata-only. The containing candidate revision remains null.
 
 ## Completed and material changes
+
+A temporary unmerged operational branch prepares the eight exact native child
+attachments already reviewed in issue77. Its single-branch push workflow first
+checks all live identities and prior parents, refuses parent replacement, and
+verifies both directions. No result is claimed before that job executes. It
+uses public API inputs and an ephemeral job token, uploads nothing, changes no
+settings or source on main, and is retired after its bounded operation.
 
 Audit packet retains exact inventory, six owner reviews, typed prerequisites and first-ten reconciliation plan. New three-consumer diagram separates shared artifacts from each instance's intent/lock/state. Actual Incompris/personal read-only assessments remain private; no adoption is claimed.
 
