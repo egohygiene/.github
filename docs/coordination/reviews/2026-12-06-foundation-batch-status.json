@@ -1,0 +1,301 @@
+{
+  "scope": "Only public issues referenced by the finite foundation proposal plus Realm26; not an organization census or source-readiness claim.",
+  "issues": [
+    {
+      "repository": "egohygiene/aether",
+      "number": 77,
+      "title": "Publish a portable consumer-organization AI context and agent profile",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/aether/issues/77",
+      "updated_at": "2026-11-11T19:42:40Z"
+    },
+    {
+      "repository": "egohygiene/egolint",
+      "number": 29,
+      "title": "feat(releases): validate semantic release, changelog, and version-source conformance",
+      "state": "open",
+      "state_reason": "reopened",
+      "url": "https://github.com/egohygiene/egolint/issues/29",
+      "updated_at": "2026-12-06T11:03:20Z"
+    },
+    {
+      "repository": "egohygiene/empathy",
+      "number": 110,
+      "title": "\ud83e\uddf9 [maintenance] Reconcile canonical EgoLint policy and runtime consumption",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/empathy/issues/110",
+      "updated_at": "2026-11-14T23:19:47Z"
+    },
+    {
+      "repository": "egohygiene/empathy",
+      "number": 79,
+      "title": "Graduate historical incubations and slim Empathy to a trustworthy golden baseline",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/empathy/issues/79",
+      "updated_at": "2026-10-19T16:50:32Z"
+    },
+    {
+      "repository": "egohygiene/holon",
+      "number": 32,
+      "title": "Package a standard AI-ready repository orientation card",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/holon/issues/32",
+      "updated_at": "2026-12-06T16:51:48Z"
+    },
+    {
+      "repository": "egohygiene/holon",
+      "number": 41,
+      "title": "Generalize Holon into a portable organization bootstrapper for downstream consumers",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/holon/issues/41",
+      "updated_at": "2026-09-06T22:47:45Z"
+    },
+    {
+      "repository": "egohygiene/hygiene",
+      "number": 128,
+      "title": "Define the repository Identity v1 applicability and conformance contract",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/hygiene/issues/128",
+      "updated_at": "2026-11-22T01:11:33Z"
+    },
+    {
+      "repository": "egohygiene/hygiene",
+      "number": 42,
+      "title": "Define the portable organization-foundation contract and platform distribution lock",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/hygiene/issues/42",
+      "updated_at": "2026-12-06T17:06:08Z"
+    },
+    {
+      "repository": "egohygiene/hygiene",
+      "number": 43,
+      "title": "Roadmap: prove Ego Hygiene as a reusable organization platform with a second consumer",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/hygiene/issues/43",
+      "updated_at": "2026-10-20T04:23:44Z"
+    },
+    {
+      "repository": "egohygiene/hygiene",
+      "number": 64,
+      "title": "\ud83d\udcda Define canonical documentation layout, architecture navigation, and agent entry points",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/hygiene/issues/64",
+      "updated_at": "2026-12-06T16:56:43Z"
+    },
+    {
+      "repository": "egohygiene/identity",
+      "number": 116,
+      "title": "Roadmap: finish Identity, dogfood the Brand Kit, and enable repository adoption",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/identity/issues/116",
+      "updated_at": "2026-12-06T16:51:33Z"
+    },
+    {
+      "repository": "egohygiene/identity",
+      "number": 70,
+      "title": "Stabilize Identity governance boundaries, recovery, and development workflow",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/identity/issues/70",
+      "updated_at": "2026-12-06T16:51:31Z"
+    },
+    {
+      "repository": "egohygiene/identity",
+      "number": 98,
+      "title": "Roadmap: complete the Identity Brand Kit and capture future identity components",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/identity/issues/98",
+      "updated_at": "2026-12-06T16:51:32Z"
+    },
+    {
+      "repository": "egohygiene/mantle",
+      "number": 26,
+      "title": "ci(releases): adopt the portable shell-tool release convention",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/mantle/issues/26",
+      "updated_at": "2026-12-06T11:11:02Z"
+    },
+    {
+      "repository": "egohygiene/observatory",
+      "number": 17,
+      "title": "Add organization namespaces and portable multi-organization read models",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/observatory/issues/17",
+      "updated_at": "2026-09-06T22:48:32Z"
+    },
+    {
+      "repository": "egohygiene/observatory",
+      "number": 24,
+      "title": "Add field-attributed Repository Intelligence search evidence",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/observatory/issues/24",
+      "updated_at": "2026-12-06T16:35:23Z"
+    },
+    {
+      "repository": "egohygiene/pace",
+      "number": 24,
+      "title": "Support organization-scoped convergence for downstream consumer fleets",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/pace/issues/24",
+      "updated_at": "2026-09-06T22:48:08Z"
+    },
+    {
+      "repository": "egohygiene/realm",
+      "number": 26,
+      "title": "Generate organization workspaces from the live repository catalog",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/realm/issues/26",
+      "updated_at": "2026-10-28T06:50:05Z"
+    },
+    {
+      "repository": "egohygiene/realm",
+      "number": 36,
+      "title": "Generalize catalog-driven workspaces to external organization profiles",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/realm/issues/36",
+      "updated_at": "2026-10-28T06:50:07Z"
+    },
+    {
+      "repository": "egohygiene/realm",
+      "number": 67,
+      "title": "\u2728 [feature] ENV-04: Open Realm development terminals in a released Mantle environment",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/realm/issues/67",
+      "updated_at": "2026-11-22T18:02:05Z"
+    },
+    {
+      "repository": "egohygiene/relay",
+      "number": 102,
+      "title": "Render field-attributed matches in Repository Intelligence Search",
+      "state": "open",
+      "state_reason": null,
+      "url": "https://github.com/egohygiene/relay/issues/102",
+      "updated_at": "2026-09-22T03:12:16Z"
+    },
+    {
+      "repository": "egohygiene/relay",
+      "number": 15,
+      "title": "Publish a reusable scheduled repository journal workflow",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/relay/issues/15",
+      "updated_at": "2026-12-06T17:17:55Z"
+    },
+    {
+      "repository": "egohygiene/relay",
+      "number": 95,
+      "title": "Deliver #15 through an ordered repository-journal execution plan",
+      "state": "closed",
+      "state_reason": "completed",
+      "url": "https://github.com/egohygiene/relay/issues/95",
+      "updated_at": "2026-12-06T16:34:36Z"
+    }
+  ],
+  "selected_batch": [
+    {
+      "repository": "egohygiene/relay",
+      "number": 15
+    },
+    {
+      "repository": "egohygiene/relay",
+      "number": 102
+    },
+    {
+      "repository": "egohygiene/egolint",
+      "number": 29
+    },
+    {
+      "repository": "egohygiene/holon",
+      "number": 41
+    },
+    {
+      "repository": "egohygiene/realm",
+      "number": 26
+    }
+  ],
+  "issues_observed_at": "2026-12-06T17:19:50Z",
+  "pull_request_readback": {
+    "observed_at": "2026-12-06T17:22:13Z",
+    "records": [
+      {
+        "repository": "egohygiene/relay",
+        "number": 193,
+        "merged": true,
+        "state": "closed",
+        "head": "8a9efd30234a1baa80120624fc5066d2857a0cd9",
+        "merge_commit": "047bb9909d00a480815afc312ea07edb8848e365",
+        "merged_at": "2026-12-06T16:33:56Z",
+        "url": "https://github.com/egohygiene/relay/pull/193"
+      },
+      {
+        "repository": "egohygiene/observatory",
+        "number": 36,
+        "merged": true,
+        "state": "closed",
+        "head": "d241d241311af47904a65551a32001cf1e8d92cd",
+        "merge_commit": "485c12bc8d0f829b9bdbe7ca2bab194476876faa",
+        "merged_at": "2026-12-06T16:35:21Z",
+        "url": "https://github.com/egohygiene/observatory/pull/36"
+      },
+      {
+        "repository": "egohygiene/hygiene",
+        "number": 129,
+        "merged": true,
+        "state": "closed",
+        "head": "d3450797132874d6a69664e42baa6363d2264667",
+        "merge_commit": "9cf660760743372e35582be67709f79c79c26ba0",
+        "merged_at": "2026-12-06T16:52:51Z",
+        "url": "https://github.com/egohygiene/hygiene/pull/129"
+      },
+      {
+        "repository": "egohygiene/empathy",
+        "number": 160,
+        "merged": true,
+        "state": "closed",
+        "head": "f0095c5fc3a7b5106a970906bb4b5108eb194704",
+        "merge_commit": "f3bde06f7f54732fae2bb22c799149cad641ee74",
+        "merged_at": "2026-12-06T16:55:23Z",
+        "url": "https://github.com/egohygiene/empathy/pull/160"
+      },
+      {
+        "repository": "egohygiene/holon",
+        "number": 111,
+        "merged": true,
+        "state": "closed",
+        "head": "1707c0ee48881e4c5c94c67c2dfd061822361290",
+        "merge_commit": "cd32e7f2c1e0aef50abf8cbe05e29e8f86901b42",
+        "merged_at": "2026-12-06T16:51:47Z",
+        "url": "https://github.com/egohygiene/holon/pull/111"
+      },
+      {
+        "repository": "egohygiene/hygiene",
+        "number": 130,
+        "merged": true,
+        "state": "closed",
+        "head": "5fb4e5de8bede66b4a4c955f941e6460c023152d",
+        "merge_commit": "567ec67757feb259a932a8967af75efc7c6ac681",
+        "merged_at": "2026-12-06T17:05:27Z",
+        "url": "https://github.com/egohygiene/hygiene/pull/130"
+      }
+    ]
+  },
+  "updated_at": "2026-12-06T17:22:13Z"
+}

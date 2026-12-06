@@ -1,4 +1,4 @@
-> **Next execution roadmap:** [Foundation M1 and the next 22 existing issues](reviews/2026-12-06-core-integration-milestone.md). This separates a source-ready core from three-consumer adoption proof; the historical plans below retain their original dates.
+> **Next execution roadmap:** [Foundation M1, completed work and the current issue batch](reviews/2026-12-06-core-integration-milestone.md). This separates a source-ready core from three-consumer adoption proof; the historical plans below retain their original dates.
 
 # Five-repository foundation execution plan
 
