@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: "2026-12-06T09:17:23Z"
+  updated_at: "2026-12-06T09:22:03Z"
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -72,6 +72,7 @@ work:
       - https://github.com/egohygiene/.github/issues/23
       - https://github.com/egohygiene/.github/issues/32
       - https://github.com/egohygiene/hygiene/issues/42
+      - https://github.com/egohygiene/.github/pull/79
     depends_on: []
 state:
   base:
@@ -81,22 +82,25 @@ state:
   candidate:
     branch: docs/core-integration-milestone-20261206
     revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    pull_request:
+      provider: github
+      id: egohygiene/.github#79
+      url: https://github.com/egohygiene/.github/pull/79
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: "2026-12-06T09:11:50Z"
+    observed_at: "2026-12-06T09:22:03Z"
     default_branch_revision: c8d9e34e89f98ebdf9c2d1dd645ca8d93973ef1f
     issue_state: open
-    pull_request_state: not-applicable
+    pull_request_state: draft
     notes:
-      Mainc8d9e34 and issue23open observed. PR78 is merged; this roadmap candidate is not yet attached to a
-      PR. Expanded queue writes were paused after automatic scope review; they are not implicitly authorized by
-      this checkpoint.
+      Open draftPR79 atc4f1188 and basec8d9e34 observed before this metadata followup. PR78 is merged. Issue23open
+      was read earlier in this session. Expanded merge writes remain paused after automatic scope review; no source
+      approval is inferred.
   parallel_changes: []
 review:
   status: partial
-  reviewed_at: "2026-12-06T09:17:23Z"
+  reviewed_at: "2026-12-06T09:22:03Z"
   reviewed_by: Codex
   evidence:
     - command: Fully paginated GitHub organization/per-repository issue, PR, default-ref and release reads
@@ -139,6 +143,12 @@ review:
         Capture08:50UTC:30public repositories,574issues,49PRs during active merges. Twenty-two currently open
         owner checkpoints remain after fresh REST verification; Identity80/82/88 and EgoLint87/88/89 alreadyclosed.
         Source, distribution and adoption remain distinct.
+    - command: Roadmap draft provider-reference readback
+      outcome: passed
+      observed_at: "2026-12-06T09:22:03Z"
+      notes:
+        PR79open/draft with expected first documentation head andmainbase. Containing candidate revision remainsnull;
+        original audit/source proof clocks preserved. No expanded merge attempted.
   environment_limitations:
     - Roadmap is an execution proposal, not policy acceptance, release, deployment or consumer adoption.
     - The December6 capture is dated and nontransactional; live owner issue/head state must be refreshed before implementation.
