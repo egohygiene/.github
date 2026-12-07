@@ -1,3 +1,5 @@
+> **Next execution roadmap:** [Foundation M1, completed work and the current issue batch](reviews/2026-12-06-core-integration-milestone.md). This separates a source-ready core from three-consumer adoption proof; the historical plans below retain their original dates.
+
 # Five-repository foundation execution plan
 
 > **Current organization-wide audit:** see the [November30 backlog, architecture and completion proposal](reviews/2026-11-30-foundation-audit.md), covering the full captured public inventory. The [three-consumer architecture](reviews/2026-11-30-three-consumer-architecture.md) adds the two Organization instances and personal User instance, with a finite portable-core finish line. The five-repository plan and137-row history below remain a dated November15 checkpoint, not current organization totals or automatic scheduling authority.
