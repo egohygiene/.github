@@ -8,9 +8,9 @@ and owns this repository's publication/recovery boundary only.
 from __future__ import annotations
 
 import argparse
+from contextlib import ExitStack, contextmanager
 from datetime import datetime, timezone
 import hashlib
-import importlib.util
 import json
 import os
 from pathlib import Path
@@ -18,6 +18,8 @@ import re
 import resource
 import subprocess
 import sys
+import tempfile
+import types
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
@@ -109,22 +111,42 @@ def source_revision(source):
     return head
 
 
+@contextmanager
 def owner_source(path, selected, module_name, entry):
+    """Execute the retained checked bytes with their exact resource snapshot."""
     path = local(path)
     require(source_revision(path) == selected["revision"])
     require(type(selected["files"]) is dict and selected["files"])
+    retained = {}
     for name, expected in selected["files"].items():
-        require(HEX64.fullmatch(expected) and digest(read(path / relative(name), MAXIMUM)) == expected)
-    require(entry in selected["files"])
-    spec = importlib.util.spec_from_file_location(module_name, path / entry)
-    module = importlib.util.module_from_spec(spec)
-    # The Hygiene helper imports its separately hash-bound HTTPS primitives.
-    sys.path.insert(0, str(path / "tools"))
-    try:
-        spec.loader.exec_module(module)
-    finally:
-        sys.path.pop(0)
-    return module
+        raw = read(path / relative(name), MAXIMUM)
+        require(HEX64.fullmatch(expected) and digest(raw) == expected)
+        retained[name] = raw
+    require(entry in retained)
+    with tempfile.TemporaryDirectory(prefix="organization-pages-owner-") as temporary:
+        snapshot = Path(temporary)
+        for name, raw in retained.items():
+            write(snapshot / name, raw)
+        # Native helpers import other selected helpers. A fresh private tree
+        # excludes caller bytecode; clear only the selected helper module names
+        # while the owner runs, then restore the caller's import state.
+        names = {module_name, *(Path(name).stem for name in retained if name.endswith(".py"))}
+        prior_modules = {name: sys.modules[name] for name in names if name in sys.modules}
+        prior_path = list(sys.path)
+        for name in names:
+            sys.modules.pop(name, None)
+        module = types.ModuleType(module_name)
+        module.__file__ = str(snapshot / entry)
+        sys.modules[module_name] = module
+        sys.path.insert(0, str(snapshot / "tools"))
+        try:
+            exec(compile(retained[entry], module.__file__, "exec"), module.__dict__)
+            yield module, snapshot
+        finally:
+            sys.path[:] = prior_path
+            for name in names:
+                sys.modules.pop(name, None)
+            sys.modules.update(prior_modules)
 
 
 def selection(path, expected):
@@ -198,18 +220,23 @@ def acquire(work, selected):
 
 
 def prepare(args):
+    with ExitStack() as owners:
+        return prepare_with_owners(args, owners)
+
+
+def prepare_with_owners(args, owners):
     value = selection(args.selection, args.selection_sha256)
     revision = source_revision(ROOT)
     output = local(args.output)
     require(ROOT not in output.parents and output not in ROOT.parents and output != ROOT
             and output.parent.is_dir() and not output.exists())
-    relay = owner_source(args.relay_source, value["owners"]["relay"], "pages_relay_intake",
-                         "actions/repository-intelligence-static-intake/scripts/static_intake.py")
-    hygiene = owner_source(args.hygiene_source, value["owners"]["hygiene"], "pages_hygiene_surfaces", "tools/organization_hosting.py")
+    relay, _ = owners.enter_context(owner_source(args.relay_source, value["owners"]["relay"], "pages_relay_intake",
+                         "actions/repository-intelligence-static-intake/scripts/static_intake.py"))
+    hygiene, hygiene_root = owners.enter_context(owner_source(args.hygiene_source, value["owners"]["hygiene"], "pages_hygiene_surfaces", "tools/organization_hosting.py"))
     declaration_raw = read(ROOT / value["declaration"]["path"])
     require(digest(declaration_raw) == value["declaration"]["sha256"])
     declaration = document(declaration_raw)
-    registry = hygiene.load_json(Path(args.hygiene_source) / "catalog/public-site-surface-registry.json")
+    registry = hygiene.load_json(hygiene_root / "catalog/public-site-surface-registry.json")
     require(not hygiene.validate_registry(registry) and not hygiene.validate_declaration(
         declaration, registry, expected_registry_revision=value["owners"]["hygiene"]["revision"]))
     require(declaration["synthetic"] is False and declaration["site"]["id"] == "egohygiene/.github"
