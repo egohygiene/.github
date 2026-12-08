@@ -1,0 +1,156 @@
+{
+  "schema": "egohygiene.github.connected-navigation-owner-review/v1",
+  "observed_at": "2026-12-08T04:55:04.882206Z",
+  "functional_revision": "a764906476e1e34ec4717583c17119e965be9f7b",
+  "relay_revision": "125aefb25deda5d0544234db4f1da41291127699",
+  "deployment_authorized": false,
+  "controller_methods": 6,
+  "existing_publisher_methods": 11,
+  "outcome": "passed",
+  "immutable_navigation_inputs": {
+    "assessed_at": "2026-12-08T04:49:22Z",
+    "directory": {
+      "repository": "egohygiene/.github",
+      "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+      "path": "docs/intelligence/repository-directory.json",
+      "local_path": "docs/intelligence/repository-directory.json",
+      "sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4"
+    },
+    "publications": {
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead",
+      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-08.publications.json",
+      "local_path": "publication/sources/repository-publications-2026-12-08.json",
+      "sha256": "63031c1c5ce7ec9a0d73377c9ac81eda07447f32d37260103a3b92404809546e"
+    }
+  },
+  "retained_owner_files": 11,
+  "preserved_fields": [
+    "review including producer/run/attempt/artifact/archives/native receipts",
+    "target",
+    "Hygiene owner and every selected resource",
+    "declaration",
+    "assessment_at"
+  ],
+  "actual_replays": {
+    "observed_at": "2026-12-08T04:51:08.369357+00:00",
+    "relay_revision": "125aefb25deda5d0544234db4f1da41291127699",
+    "navigation_assessed_at": "2026-12-08T04:49:22Z",
+    "cases": [
+      {
+        "name": "previous-53",
+        "producer_revision": "04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead",
+        "manifest_sha256": "3e48f0fb709f96701f5f120d993826aa7e7a2535742e8ed6a0ea5e90de0713cd",
+        "as_of": "2026-12-08T00:16:30Z",
+        "files": 53,
+        "routes": 39,
+        "review_cli": "passed",
+        "retained_publisher_owner": "passed",
+        "receipt_equal": true,
+        "deployment_authorized": false
+      },
+      {
+        "name": "previous-44",
+        "producer_revision": "a40fa42bd4b012ad1f43b2f056a9434d94da2eaf",
+        "manifest_sha256": "c1ec2ce58acfab2eaa715dc47124de853387afb2e855461d0d332c984ba4203d",
+        "as_of": "2026-12-08T00:16:30Z",
+        "files": 44,
+        "routes": 39,
+        "review_cli": "passed",
+        "retained_publisher_owner": "passed",
+        "receipt_equal": true,
+        "deployment_authorized": false
+      },
+      {
+        "name": "genuine-custom",
+        "producer_revision": "4032e6ce3ea46c8e6ae5fb6d299ab3a835f52dcd",
+        "manifest_sha256": "1b421fcd7f36cae4b99ab523789f134e7792c0031a2046e7f2e8d970d5a28950",
+        "as_of": "2026-12-08T00:16:30Z",
+        "files": 44,
+        "routes": 39,
+        "review_cli": "passed",
+        "retained_publisher_owner": "passed",
+        "receipt_equal": true,
+        "deployment_authorized": false
+      }
+    ],
+    "scope": "Exact selected trusted directory/publications bytes through native CLI review seam and retained publisher owner snapshot; no artifact acquisition, publication preparation or deployment claim."
+  },
+  "peer": {
+    "decision": "CLEAR a764 both-seam source trust wiring",
+    "independent_controller_methods": 5,
+    "independent_existing_publisher_methods": 11,
+    "checks": "Both source refs/raw hashes and all11 exact retained Relay resources independently rehashed; sources captured before candidate intake."
+  },
+  "provider": {
+    "observed_at": "2026-12-08 04:51:50 UTC",
+    "repository": {
+      "id": "egohygiene/.github",
+      "visibility": "public",
+      "default_branch": "main"
+    },
+    "main": "d120a7f1550461ad4edcff84c8158e11f796f853",
+    "issue": {
+      "number": 15,
+      "state": "open",
+      "url": "https://github.com/egohygiene/.github/issues/15"
+    },
+    "open_prs": [
+      {
+        "number": 82,
+        "state": "open",
+        "draft": true,
+        "head": "20b17328afe4984e0628e975490caa3ac1f49da9",
+        "branch": "feat/intelligence-directory-20261208",
+        "url": "https://github.com/egohygiene/.github/pull/82"
+      },
+      {
+        "number": 81,
+        "state": "open",
+        "draft": true,
+        "head": "8bd272a90c42751b98c2e7e8be4b68bc6d02fda5",
+        "branch": "feat/intelligence-identity-receiver-20261208",
+        "url": "https://github.com/egohygiene/.github/pull/81"
+      }
+    ],
+    "relay_open_prs": [
+      {
+        "number": 200,
+        "state": "open",
+        "draft": true,
+        "head": "125aefb25deda5d0544234db4f1da41291127699",
+        "branch": "feat/101-connected-navigation-20261208",
+        "url": "https://github.com/egohygiene/relay/pull/200"
+      },
+      {
+        "number": 199,
+        "state": "open",
+        "draft": true,
+        "head": "9d2b187305572abbdf4eeaa2a985b98eea6a3a96",
+        "branch": "feat/153-connected-fleet-20261208",
+        "url": "https://github.com/egohygiene/relay/pull/199"
+      },
+      {
+        "number": 198,
+        "state": "open",
+        "draft": true,
+        "head": "52767b22ea12cb8f3284c07f141cad14edfe475f",
+        "branch": "feat/152-retained-seed-20261208",
+        "url": "https://github.com/egohygiene/relay/pull/198"
+      },
+      {
+        "number": 197,
+        "state": "open",
+        "draft": true,
+        "head": "db2469f10fc4bf75dd7ff9dbb73467d8322a94dd",
+        "branch": "feat/intelligence-branding-20261208",
+        "url": "https://github.com/egohygiene/relay/pull/197"
+      }
+    ]
+  },
+  "limits": [
+    "Local source/native qualification only. No hosted review, artifact reselection, upload, publication preparation, deployment or live-flow proof.",
+    "Fresh30 export qualification is an independent parent integration step; original source/model/publication/recovery clocks remain unchanged.",
+    "ADR0006,ADR0007 and upstream RelayADR0011 remain proposed/null approval; no human acceptance inferred."
+  ]
+}

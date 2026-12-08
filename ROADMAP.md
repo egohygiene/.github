@@ -34,6 +34,15 @@ records the requested hosting transition; older central-host publication text
 below is historical strategy pending explicit declaration/acceptance reconciliation.
 The queue coordinates delivery and does not replace Hygiene's organization strategy.
 
+**Connected receiver source checkpoint (2026-12-07 America/New_York):**
+Source `a764906` selects Relay `125aefb` at both existing native seams and binds
+independent directory/publication source hashes plus a separate navigation
+assessment. The [source review](docs/reviews/2026-12-08-connected-navigation-owner.json)
+retains controller controls and actual historical export compatibility; the
+selected artifact, target, Hygiene declaration, historical clocks and publisher
+gates stay intact. [ADR-0007](docs/decisions/ADR-0007-bind-navigation-sources-outside-reviewed-exports.md)
+is proposed. Fresh 30 export qualification and published flow remain separate.
+
 This is the roadmap for the `.github` repository's own defaults, intake, and
 coordination responsibilities. Hygiene is the accepted owner of ecosystem
 architecture and the repository catalog; [Hygiene #60](https://github.com/egohygiene/hygiene/issues/60)

@@ -28,8 +28,9 @@ Older qualification/publication sections below remain historical checkpoints.
 
 The exact selected owner sources are:
 
-- Relay `ae37eb55d30e26a6df590efc39a8edcfe579825a`, adding the narrow browser
-  identity-resource profile. The historical successful review used `d15cacd`;
+- Relay `125aefb25deda5d0544234db4f1da41291127699`, adding independently selected
+  canonical navigation and an assessment clock separate from model evidence.
+  The prior identity source was `ae37eb5`; the historical successful review used `d15cacd`;
   the [receiver-source qualification](../reviews/2026-12-08-identity-receiver-adoption.md)
   records this later adoption separately from that original provider proof.
 - Hygiene `6aa97ae2bf44abacb83e698281c1fffdba8eaf49`, selecting the explicit
@@ -70,6 +71,30 @@ select the new website producer, create provider evidence, prepare the missing
 historical archive, change Pages configuration, or publish the new UI. The
 existing retained-model review and separately authorized publication stages
 still apply. See the [bounded evidence](../reviews/2026-12-08-identity-receiver-adoption.json).
+
+### Connected navigation receiver adoption — source only
+
+Both native seams now select Relay `125aefb` and retain its complete eleven-file
+owner capsule: the original and current public catalog/lock profiles, existing
+route registry and owner export schema included. The source upgrade preserves
+the existing review artifact/receipts, target, Hygiene owner, declaration and
+historical assessment. The publisher workflow and its manual publication and
+recovery gates are unchanged.
+
+The optional closed `navigation` controller selection records directory source
+`970cfa5`, exact website publication source `04dad54`, their paths/hashes and an
+independent `2026-12-08T04:49:22Z` assessment. Their committed local bytes are
+verified before candidate archive intake. The review action uses those same
+independent inputs; an export cannot supply its own policy. The directory
+permits exact roots while explicit publication surfaces admit child routes.
+The assessment does not retime model or publication observations.
+
+Actual historical 53/44-file and canonical Akashic custom-link exports pass both
+the review CLI and retained publisher owner snapshot, yielding identical native
+receipts with deployment denied and original model time intact. Fresh 30 export
+qualification and actual published flow remain separate. See the
+[source record](../reviews/2026-12-08-connected-navigation-owner.json) and
+[proposed ADR-0007](../decisions/ADR-0007-bind-navigation-sources-outside-reviewed-exports.md).
 
 The [complete declaration](../../publication/organization-site-surfaces.json)
 uses the narrowly scoped v2 hosting profile and the same 36-surface registry.

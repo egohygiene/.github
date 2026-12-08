@@ -12,3 +12,4 @@ dispositions; this index does not migrate or re-ratify them.
 | ADR-0004 | [Trust policy before enforcement](../../DECISIONS.md#adr-0004-define-trust-policy-before-reusable-enforcement) | Existing inline accepted-direction claim preserved | 2026-08-21 |
 | ADR-0005 | [Canonical organization labels](../../DECISIONS.md#adr-0005-keep-organization-label-meaning-canonical-in-github) | Existing inline accepted-direction claim preserved | 2026-09-02 |
 | ADR-0006 | [Primary organization Intelligence entry point](ADR-0006-organization-intelligence-entrypoint.md) | Proposed; approval null | 2026-11-10 |
+| ADR-0007 | [Independent navigation source selection](ADR-0007-bind-navigation-sources-outside-reviewed-exports.md) | Proposed; approval null | 2026-12-07 |

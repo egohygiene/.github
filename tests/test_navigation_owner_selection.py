@@ -3,6 +3,7 @@ import copy
 import importlib.util
 import json
 from pathlib import Path
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -62,6 +63,18 @@ class NavigationOwnerSelection(unittest.TestCase):
         with self.assertRaises(ValueError): self.selected()
         path.unlink(); path.symlink_to(self.root / "docs/intelligence/repository-directory.json")
         with self.assertRaises(ValueError): self.selected()
+
+    def test_review_action_and_retained_publisher_bind_the_same_inputs(self):
+        value = json.loads((ROOT / "publication/organization-intelligence-selection.json").read_text())
+        workflow = (ROOT / ".github/workflows/organization-intelligence-review.yml").read_text()
+        selected = value["navigation"]
+        self.assertIn("repository-intelligence-static-intake@" + value["owners"]["relay"]["revision"], workflow)
+        for kind in ("directory", "publications"):
+            source = selected[kind]
+            self.assertRegex(workflow, r"(?m)^          navigation-" + kind + ": " + re.escape(source["local_path"]) + "$")
+            self.assertRegex(workflow, r"(?m)^          navigation-" + kind + "-sha256: " + source["sha256"] + "$")
+            self.assertIn(source["revision"], workflow)
+        self.assertIn('navigation-as-of: "' + selected["assessed_at"] + '"', workflow)
 
 
 if __name__ == "__main__":
