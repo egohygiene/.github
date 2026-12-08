@@ -119,6 +119,21 @@ evidence-backed unknown applicability and delivery state. Unavailable model
 inputs do not imply that a rendered UI is unimplemented or that an audit passed.
 Actual live evidence is separate and recorded below.
 
+### Current retained-model companion inventory
+
+The companion receipt verifier uses the exact current30 controller inventory
+`7576065e2e946aeb2f35be0dceecd3536956fc20333377cd4f844c72aaef9e86`.
+The old `c4e41` pin became inconsistent when the reviewed directory inventory
+was merged. This narrow source alignment leaves the selected old artifact,
+owner hashes, target, declaration, main-only provider/lifetime checks and
+publication gates unchanged. It does not grant a candidate its own allowlist.
+
+Six regression methods include a full isolated CLI synthetic companion with a
+newly admitted public source, and no-output negatives for stale/unknown pins,
+altered bytes, nonpublic/protected sources and crossed bindings. The
+[source proof](../reviews/2026-12-08-model-selection-inventory.json) distinguishes
+those controls from the pending real hosted review and publication sequence.
+
 ## Manual preparation and publication
 
 Use `.github/workflows/organization-intelligence-pages.yml` on canonical main.

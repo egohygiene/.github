@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-08T13:33:50.421889+00:00",
+  "scope": "Exact trusted inventory pin alignment for existing retained-model companion review; no new artifact selection or publication",
+  "base_revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+  "functional_revision": "03b4f86bc2d254fecbbae26a43f68a4d7f538d44",
+  "before": {
+    "inventory_pin": "c4e41df201500c5a00aa7b0e5e30cc4d8054f33eb39c842718266c70530175a9",
+    "current_checked_in_inventory_sha256": "7576065e2e946aeb2f35be0dceecd3536956fc20333377cd4f844c72aaef9e86",
+    "result": "Model selection receipt binding denied before output"
+  },
+  "after": {
+    "inventory_sha256": "7576065e2e946aeb2f35be0dceecd3536956fc20333377cd4f844c72aaef9e86",
+    "public_names": 30,
+    "actual_python_isolated_cli_synthetic_companion": "passed",
+    "unknown_or_protected_sources": "denied",
+    "nonpublic_before_inventory_and_provenance": "denied"
+  },
+  "checks": {
+    "companion_methods": 6,
+    "existing_navigation_methods": 6,
+    "existing_publisher_methods": 11,
+    "total": 23,
+    "passed": true,
+    "whitespace": "passed"
+  },
+  "source_files": {
+    "scripts/verify_intelligence_model_selection.py": "160023be234fb899d96e5439c118c65b17c265e70578709b3d51a39f037a3b27",
+    "tests/test_verify_intelligence_model_selection.py": "98402364c1563124600b4f01dde97f4a31dae405a7ce29dcb5b094fed5caf7cd"
+  },
+  "decision_impact": "ADR not required: align the existing exact controller-owned inventory pin with the already reviewed merged public30 source; no authority, schema, workflow or hosting change.",
+  "limits": [
+    "Positive receipt is an explicitly synthetic binder control, not provider or fleet execution evidence.",
+    "New actual hosted export/review/selection/publication and live recovery remain pending their exact artifact bindings.",
+    "Existing main-only provider checks, clock/lifetime/provenance/visibility guards, selected old artifact, target, owner resources and proposed ADR dispositions remain unchanged."
+  ]
+}
