@@ -17,16 +17,16 @@
   },
   "owners": {
     "relay": {
-      "revision": "d15cacd987ef1f98a6b94b051a42925eb91f8cc7",
+      "revision": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
       "files": {
-        "actions/repository-intelligence-static-intake/scripts/static_intake.py": "eaf0910f11be2ec212570adc8a4c9047d3582abdfdcd55de5f4e6ed2bff1f0e8",
+        "actions/repository-intelligence-static-intake/scripts/static_intake.py": "d9f642a8b2509425918931f45b8028adb314418de2e8bad85173938421f59ccf",
         "actions/repository-intelligence-static-intake/contracts/export-owner.v1.lock.json": "77b0086a0a67bad2cfbe3827b38f233daab6b6ff2e429e43a669ee44e44b4827",
         "actions/repository-intelligence-static-intake/contracts/organization-intelligence-export.v1.schema.json": "1e1214aa0d16c50397eb9dbb3ddf5c507a4ade1ec7a1787dfd7b7979f684fc36",
         "actions/repository-intelligence-static-intake/contracts/organization-routes.v1.json": "ee34306a5124dad52a0dfb01ac4a6f3edef6989856afe239e8680c23ab4c4391",
         "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json": "a2e55c8a0ba4e4b5a546a0bc1ac75c8d4b705c517adca60e11fbf2fb99cca405",
-        "actions/repository-intelligence/scripts/public_catalog_admission.py": "032f943f567caf6dee0b56e1bc17e3f3f1b44719af2097ba4d5000e92a98f5a2",
-        "actions/repository-intelligence/contracts/public-catalog-admission.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32",
-        "actions/repository-intelligence/contracts/public-repositories.hygiene-49639c1.json": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26"
+        "actions/repository-intelligence/scripts/public_catalog_admission.py": "3e0c1be5be2f7239a20bbcfeacbbed335140f8f3ba1cf1d7d5220db698fed692",
+        "actions/repository-intelligence/contracts/public-repositories.hygiene-49639c1.json": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+        "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-49639c1.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32"
       }
     },
     "hygiene": {

@@ -1,0 +1,152 @@
+{
+  "observed_at_utc": "2026-12-08T03:08:16.758140+00:00",
+  "base": "d120a7f1550461ad4edcff84c8158e11f796f853",
+  "branch": "feat/intelligence-identity-receiver-20261208",
+  "relay": {
+    "revision": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
+    "files": {
+      "actions/repository-intelligence-static-intake/scripts/static_intake.py": "d9f642a8b2509425918931f45b8028adb314418de2e8bad85173938421f59ccf",
+      "actions/repository-intelligence-static-intake/contracts/export-owner.v1.lock.json": "77b0086a0a67bad2cfbe3827b38f233daab6b6ff2e429e43a669ee44e44b4827",
+      "actions/repository-intelligence-static-intake/contracts/organization-intelligence-export.v1.schema.json": "1e1214aa0d16c50397eb9dbb3ddf5c507a4ade1ec7a1787dfd7b7979f684fc36",
+      "actions/repository-intelligence-static-intake/contracts/organization-routes.v1.json": "ee34306a5124dad52a0dfb01ac4a6f3edef6989856afe239e8680c23ab4c4391",
+      "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json": "a2e55c8a0ba4e4b5a546a0bc1ac75c8d4b705c517adca60e11fbf2fb99cca405",
+      "actions/repository-intelligence/scripts/public_catalog_admission.py": "3e0c1be5be2f7239a20bbcfeacbbed335140f8f3ba1cf1d7d5220db698fed692",
+      "actions/repository-intelligence/contracts/public-repositories.hygiene-49639c1.json": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
+      "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-49639c1.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32"
+    }
+  },
+  "selection_sha256": "23e47f315c0579cd72e51e0fefe521796114b684551029308aa437b1a6028d72",
+  "preserved": [
+    "historical selected review and producer/artifact/run/receipts",
+    "target",
+    "Hygiene pin/resources",
+    "declaration and its digest",
+    "assessment clock",
+    "publisher source and entire Pages workflow",
+    "review job graph/permissions/triggers apart from immutable verifier pin"
+  ],
+  "retained_context_results": [
+    {
+      "label": "new",
+      "producer": "04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead",
+      "manifest_sha256": "3e48f0fb709f96701f5f120d993826aa7e7a2535742e8ed6a0ea5e90de0713cd",
+      "site_files": 53,
+      "routes": 39,
+      "as_of": "2026-12-08T00:16:30Z",
+      "models": {
+        "audits": {
+          "contract_version": "1.0.0-alpha.1",
+          "presentation_sha256": "480c4f0fee01dc68ff215b6a52f5d7e5b7c2a71954d732d0285518ef5a80e240",
+          "schema": "egohygiene.observatory.fleet-audits/v1",
+          "state": "available"
+        },
+        "core": {
+          "contract_version": "1.0.0-alpha.2",
+          "presentation_sha256": "177825d6fb6aff2d95b510d9e94becea85b4577800c9f699864d9165699aae0c",
+          "schema": "egohygiene.observatory.repository-intelligence-fleet/v1",
+          "state": "available"
+        },
+        "sanity": {
+          "contract_version": "1.0.0-alpha.1",
+          "presentation_sha256": "ce1d3241f9e3a0eb923cf970ed6a7bd487407d481672ed42dcd2e29279eac5f7",
+          "schema": "egohygiene.observatory.fleet-sanity/v1",
+          "state": "available"
+        }
+      },
+      "retained_owner_native_validation": "passed",
+      "retained_owner_native_cli": "passed",
+      "intake_receipt_sha256": "8ef175ffab8773b370285d32018d7889b843a8c00ccb378798d62c888b3a0ed6",
+      "deployment_authorized": false
+    },
+    {
+      "label": "historical",
+      "producer": "a40fa42bd4b012ad1f43b2f056a9434d94da2eaf",
+      "manifest_sha256": "c1ec2ce58acfab2eaa715dc47124de853387afb2e855461d0d332c984ba4203d",
+      "site_files": 44,
+      "routes": 39,
+      "as_of": "2026-12-08T00:16:30Z",
+      "models": {
+        "audits": {
+          "contract_version": "1.0.0-alpha.1",
+          "presentation_sha256": "480c4f0fee01dc68ff215b6a52f5d7e5b7c2a71954d732d0285518ef5a80e240",
+          "schema": "egohygiene.observatory.fleet-audits/v1",
+          "state": "available"
+        },
+        "core": {
+          "contract_version": "1.0.0-alpha.2",
+          "presentation_sha256": "177825d6fb6aff2d95b510d9e94becea85b4577800c9f699864d9165699aae0c",
+          "schema": "egohygiene.observatory.repository-intelligence-fleet/v1",
+          "state": "available"
+        },
+        "sanity": {
+          "contract_version": "1.0.0-alpha.1",
+          "presentation_sha256": "ce1d3241f9e3a0eb923cf970ed6a7bd487407d481672ed42dcd2e29279eac5f7",
+          "schema": "egohygiene.observatory.fleet-sanity/v1",
+          "state": "available"
+        }
+      },
+      "retained_owner_native_validation": "passed",
+      "retained_owner_native_cli": "passed",
+      "intake_receipt_sha256": "002b7fb1ade4ee5726a66eefec520b67d0f09d93f468f773bac74b58872d640a",
+      "deployment_authorized": false
+    }
+  ],
+  "hygiene_registry_declaration": "passed, unchanged36-surface source",
+  "models_unchanged_across_exports": true,
+  "shared_default_admission_lock_not_retained": true,
+  "source_blockers": [],
+  "limits": [
+    "No full selected-archive publisher prepare; historical14130741714 acquisition remains unavailable",
+    "No new provider export/receipt/run/upload or publication selection replacement",
+    "New source04 export is local mixed-state proof with original model clocks; historical review/producer selection remainsd573",
+    "Custom-host/query compatibility remains separate",
+    "No helper commit/push/PR/merge/manualdispatch/deploy"
+  ],
+  "publisher_tests": {
+    "command": "python -m unittest discover -s tests -p test_organization_intelligence_pages.py -v",
+    "tests": 11,
+    "result": "passed"
+  },
+  "proof_stage": "source-qualified local owner admission only",
+  "continuity": {
+    "schema_sha256": "a725e004fe0db2bf96a968c6e3f300d37ecf8b00b9a0923be5c5f4c529655916",
+    "validator": "jsonschema[format]==4.26.0 Draft202012Validator/FormatChecker",
+    "status": "passed",
+    "negative_controls": [
+      {
+        "kind": "date-time",
+        "rejected": true,
+        "validators": [
+          "format"
+        ]
+      },
+      {
+        "kind": "URI",
+        "rejected": true,
+        "validators": [
+          "format"
+        ]
+      },
+      {
+        "kind": "closed-reference",
+        "rejected": true,
+        "validators": [
+          "additionalProperties"
+        ]
+      }
+    ],
+    "bytes": 9381,
+    "lines": 188,
+    "headings": 12,
+    "local_links_checked": 13
+  },
+  "files": [
+    ".github/workflows/organization-intelligence-review.yml",
+    "publication/organization-intelligence-selection.json",
+    "docs/intelligence/organization-pages.md",
+    "docs/reviews/2026-12-08-identity-receiver-adoption.md",
+    "docs/reviews/2026-12-08-identity-receiver-adoption.json",
+    "CONTINUITY.md"
+  ],
+  "ready_for_root_review": true
+}
