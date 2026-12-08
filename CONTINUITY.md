@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T13:44:28Z'
+  updated_at: '2026-12-08T13:49:43Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -18,9 +18,11 @@ scope:
   - New immutable report/sidecar and sanitized source/execution record for three explicit public source canaries.
   - Audit-only committed selector, actual local native model proof, strict report validation and precise integration
     handoff.
+  - Reconcile only continuity with merged publisher guard84; all other tracked blobs retain the exact reviewed source
+    union.
   excludes: &id001
   - No new engine, registry, normalizer, browser report parser, automated issue creation or human ratification.
-  - No provider dispatch, upload, publication, deployment, merge or broad CI claim by this checkpoint.
+  - No provider dispatch, upload, publication, deployment, GitHub merge or broad CI claim by this checkpoint.
   - Full organization audit coverage, canonical-main artifact and live/recovery acceptance stay separately owned.
   precedence:
   - user-and-runtime-instructions
@@ -44,6 +46,7 @@ work:
   - Exact public source subjects, profile/owner pins and source/command evidence are explicit.
   - Report and sidecar validate; local Git-only normalization emits one current partial report with three findings.
   - Canonical-main production and publication remain downstream, with separately authored Sanity joined by root.
+  - Current main publisher inventory guard84 and frozen Audit report bytes remain exact through local integration.
   active_issue:
     provider: github
     id: egohygiene/.github#35
@@ -61,9 +64,9 @@ work:
     depends_on: []
 state:
   base:
-    revision: 03eefc75ab9b7f761390a7d7418eefb040a28455
+    revision: efc8eea9068be081a6b9254e3c640c95b66221c7
     ref: refs/heads/main
-    verified_at: '2026-12-08T13:44:28Z'
+    verified_at: '2026-12-08T13:48:50Z'
   candidate:
     branch: feat/35-current-audit-canaries-20261208
     revision: null
@@ -71,13 +74,13 @@ state:
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T13:42:22Z'
+    observed_at: '2026-12-08T13:48:50Z'
     default_branch_revision: efc8eea9068be081a6b9254e3c640c95b66221c7
     issue_state: open
     pull_request_state: not-applicable
-    notes: 'Fresh issue35/main/branch-PR search: issue open, no PR for this branch, main nowefc8 after publisher
-      guard84. This report assessed the explicit03eef/7c5/a629 subjects; root reconciles the parallel main change
-      before PR/publication.'
+    notes: 'Fresh remote main/issue35/branch-PR readback: mainefc8 contains publisher guard84; issue35 open and
+      no PR for this branch. The authored report still assesses03eef/7c5/a629. This local integration has not been
+      pushed or merged and cannot name its containing revision.'
   parallel_changes:
   - provider: github
     id: egohygiene/.github#84
@@ -93,7 +96,7 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-08T13:44:28Z'
+  reviewed_at: '2026-12-08T13:49:43Z'
   reviewed_by: Codex
   evidence:
   - command: Four scoped native-control suites on immutable public source canaries
@@ -114,6 +117,11 @@ review:
     outcome: not-run
     observed_at: '2026-12-08T13:44:28Z'
     notes: Root owns the real subsequent dispatch, source integration and provider/host proof.
+  - command: Exact three-way source-union and immutable Audit hash verification
+    outcome: passed
+    observed_at: '2026-12-08T13:49:43Z'
+    notes: 218 non-continuity blobs equal the reviewed Audit/current-main union; only root continuity is resolved.
+      Report MD/JSON/execution record and Audit-only plan bytes retain their original values.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -145,11 +153,11 @@ Deliver one new partial contract-drift assessment over explicit public sources, 
 
 ## State snapshot
 
-Functional sourcef927 selects new Audit data from a branch based on03eef. Current main was independently observed asefc8 after publisher guard84. No PR exists for this branch at13:42 readback; containing handoff revision remains null.
+Functional sourcef927 selects the frozen new Audit records. This candidate locally integrates mainefc8/publisher guard84, preserving its code and every immutable Audit byte. No PR exists at13:48 readback; containing merge revision remains null.
 
 ## Completed and material changes
 
-New immutable report and typed sidecar retain exact source, profile, findings and original clocks. The plan changes only its Audit selector. The guide and bounded proof explain projection counts and independent age policies.
+New immutable report and typed sidecar retain exact source, profile, findings and original clocks. The plan changes only its Audit selector. The guide and bounded proof explain projection counts and independent age policies. Only continuity required semantic reconciliation against current main; all other blobs are the exact reviewed union.
 
 ## Validation and review evidence
 
@@ -157,15 +165,15 @@ New immutable report and typed sidecar retain exact source, profile, findings an
 
 ## Blockers, risks, unknowns, and deferred work
 
-Sanity in this branch is still the historical predecessor until root combines the separately authored new sidecar. Current-main integration and actual hosted canary/export/publication/recovery remain required. Broad CI, scanners and human decisions were not performed.
+Sanity in this branch is still the historical predecessor until root combines the separately authored new sidecar. Local current-main integration is complete; root push/merge and actual hosted canary/export/publication/recovery remain required. Broad CI, scanners and human decisions were not performed.
 
 ## Next dependency-ready work
 
-Root combines both new report selectors after current-main reconciliation, dispatches the existing canonical canary, then uses real run/attempt/artifact and companion receipts through the existing website/publisher.
+Root combines both new report selectors after reviewing this local integration, dispatches the existing canonical canary, then uses real run/attempt/artifact and companion receipts through the existing website/publisher.
 
 ## Parallel changes and reconciliation
 
-Publisher guard84 is already on current main; preserve it. Sanity28 and website27 are parallel owning slices, not permission to copy their code or alter human disposition. Reconcile one root handoff semantically.
+Publisher guard84 is preserved exactly from current main in this local integration. Sanity28 and website27 are parallel owning slices, not permission to copy their code or alter human disposition. Reconcile one root handoff semantically.
 
 ## Privacy and redaction
 
