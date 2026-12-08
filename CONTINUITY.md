@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T13:56:11Z'
+  updated_at: '2026-12-08T14:01:25Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -69,15 +69,15 @@ state:
   base:
     revision: b5b543c5105f489b8f64603717d276a01b447aa6
     ref: refs/heads/main
-    verified_at: '2026-12-08T13:56:11Z'
+    verified_at: '2026-12-08T14:01:25Z'
   candidate:
     branch: feat/28-fresh-sanity-20261208
-    revision: 7867555eb1788f035430b42b9befba76037c1e48
+    revision: 769630e26f0b7dc824d197ad3bd663a87f67b554
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T13:56:11Z'
+    observed_at: '2026-12-08T14:01:25Z'
     default_branch_revision: b5b543c5105f489b8f64603717d276a01b447aa6
     issue_state: open
     pull_request_state: not-applicable
@@ -102,7 +102,7 @@ state:
     url: https://github.com/egohygiene/relay/issues/152
 review:
   status: partial
-  reviewed_at: '2026-12-08T13:56:11Z'
+  reviewed_at: '2026-12-08T14:01:25Z'
   reviewed_by: Codex
   evidence:
   - command: Authenticated public Git source capture and selected source assessment
@@ -118,11 +118,17 @@ review:
   - command: Exact Relay5d27 review-feed and existing native Sanity renderer
     outcome: passed
     observed_at: '2026-12-08T13:45:03Z'
-    notes: 'Local selection commit8d6762: one.githubrow,8components/9relationships/17dimensions/4concerns/5strengths/4questions;
-      all IDs render and native page validation passes. No hosted producer claim.'
+    notes: 'Historical standalone selection8d6762: one .github row with8 components/9 relationships/17 dimensions/4
+      concerns/5 strengths/4 questions; every ID passes the native view. No hosted producer claim.'
+  - command: Exact Relay5d27 combined Git-only feed and both native views at committed769630e
+    outcome: passed
+    observed_at: '2026-12-08T13:58:55Z'
+    notes: Five outputs; Audit partial with3 findings (2 positive/1 risk), Sanity partial with8 components/17 dimensions/4
+      questions. Wrong Sanity hash denies REPORT only; valid outputs unchanged. Original clocks/revision differences/human
+      absence retained.
   - command: Actual hosted producer/publication, complete runtime/fleet and human ratification
     outcome: not-run
-    observed_at: '2026-12-08T13:56:11Z'
+    observed_at: '2026-12-08T14:01:25Z'
     notes: Root coordinates actual publication separately. This record grants no acceptance to other sources or
       human decisions.
   environment_limitations: *id001
@@ -156,7 +162,7 @@ Make the selected owner chain understandable and challenge current-summary, form
 
 ## State snapshot
 
-Functional source7867555 is separate from this metadata. The review represents eight actual public heads including.github03eefc; local normalization uses unpublished selection8d6762. Neither is a claimed hosted producer. Main advanced through publisher84 and Audit85 after the capture. The Audit sidecar remains50fcdc, partial with three findings; the source targets and13:39:50 completion clock remain original.
+Committed functional selection769630e combines the exact Audit50fcdc and Sanitye73d16f inputs on main b5b543c. The Sanity source still represents eight public heads including .github03eefc. Audit completion13:39:50 and Sanity generation13:40:37 remain original; the later producer is a different revision.
 
 ## Completed and material changes
 
@@ -164,11 +170,11 @@ Functional source7867555 is separate from this metadata. The review represents e
 
 ## Validation and review evidence
 
-[Qualification](docs/reviews/2026-12-08-foundation-sanity.json) binds native owner/schema and the original13:40:37 report. One normalized.githubrow preserves every record ID in validated nativeHTML. Application/runtime and actual provider acceptance are separate.
+[Qualification](docs/reviews/2026-12-08-foundation-sanity.json) retains the original standalone receipt plus committed769630e combined selection at13:56:55. Exact Relay5d27 emits five files; both native pages preserve all record IDs. A wrong Sanity hash produces only REPORT denial and leaves the valid five files unchanged. No hosted run or publication is claimed.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Raw governance isnull. Effective reviewnot-reviewed/absent differs from aggregatehumanunavailable because the report source differs from its later producer; no stale clock or failed architecture is inferred. Independent challenge and complete runtime/private/multi-org/fleet acceptance remain open.
+Raw governance is null. Effective review not-reviewed/absent differs from aggregate human unavailable because the source differs from its later producer. Native current-only summaries remain unknown. Independent challenge and complete runtime/private/multi-org/fleet acceptance remain open.
 
 ## Next dependency-ready work
 

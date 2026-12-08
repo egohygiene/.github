@@ -254,5 +254,181 @@
     "One.githubmodelrow projects an eight-repository organization review; this is not eight independently collected repository models.",
     "Raw review source.github03eefc differs from its report-containing producer; no represented revision or human state was rewritten.",
     "No hosted run/artifact, provider publication, runtime conformance, private/alternate-organization profile or human ratification is inferred."
-  ]
+  ],
+  "combined_selection_qualification": {
+    "status": "passed",
+    "observed_at": "2026-12-08T13:58:55Z",
+    "scope": "Exact existing5d27 native Git-only local projection from committed merged source; no hosted run/upload/publication proof",
+    "source_commit": "769630e26f0b7dc824d197ad3bd663a87f67b554",
+    "as_of": "2026-12-08T13:56:55Z",
+    "relay_source": "5d27be5ce1599df883e31f14cd894eb18622c18c",
+    "plan": {
+      "schema": "egohygiene.relay.typed-review-plan/v1",
+      "contract_version": "1.0.0-alpha.1",
+      "visibility": "public",
+      "repository": "egohygiene/.github",
+      "audits": [
+        {
+          "path": "audits/organization-intelligence-boundaries-20261208T133356Z.json",
+          "sha256": "50fcdc07b5f55dfe9755d1d0fbc83330ad59904c37b0386d16470d992a1b7097"
+        }
+      ],
+      "sanity": [
+        {
+          "path": "audits/organization-foundation-sanity-20261208.sanity.json",
+          "sha256": "e73d16f06cc26543e04f6eb406cfdd80cc87ff62acadf64dc41c15770fb8cb62"
+        }
+      ]
+    },
+    "models": {
+      "fleet-audits.json": {
+        "sha256": "c56c5d6ed8d344f5cb3cefd447173379a726016a1bef5389f2fb3629ea970fc4",
+        "bytes": 33121
+      },
+      "fleet-sanity.json": {
+        "sha256": "7d4706e5efee3deff0aa265459f503f795b43f1c5ffbdbf590626562d248c8ba",
+        "bytes": 65224
+      },
+      "repository-audits.json": {
+        "sha256": "edc153b52c2e7a06e1ca84fec8bcc20d3c419978279cb7f9f051b61c5cfa6b46",
+        "bytes": 27591
+      },
+      "repository-sanity.json": {
+        "sha256": "f19c90f234ef06aa55bf074e42fa7fc3e6976e6329b1f83bdb8241357d30cf43",
+        "bytes": 58405
+      },
+      "review-feed-receipt.json": {
+        "sha256": "b3efef16744373a6fb40759c4b4df93321535897ab864e9371efb3f7c9bf938a",
+        "bytes": 5703
+      }
+    },
+    "audit": {
+      "run_count": 1,
+      "completion": "partial",
+      "finding_count": 3,
+      "completed_at": "2026-12-08T13:39:50Z",
+      "revision_status": "different",
+      "classifications": {
+        "architectural-concern": 0,
+        "confirmed-defect": 0,
+        "documentation-gap": 0,
+        "future-enhancement": 0,
+        "intentional-trade-off": 0,
+        "maintainability-risk": 1,
+        "needs-human-clarification": 0,
+        "optimization-opportunity": 0,
+        "positive-observation": 2,
+        "probable-issue": 0
+      }
+    },
+    "sanity": {
+      "review_count": 1,
+      "components": 8,
+      "relationships": 9,
+      "dimensions": 17,
+      "concerns": 4,
+      "strengths": 5,
+      "questions": 4,
+      "generated_at": "2026-12-08T13:40:37Z",
+      "execution": "partial",
+      "raw_governance": null,
+      "review_governance": "not-reviewed",
+      "aggregate_human_state": "unavailable",
+      "human_evidence": "absent",
+      "revision_status": "different"
+    },
+    "views": {
+      "audits": {
+        "html_sha256": "9fcdb3a33abd1f7d6160ab2541e2c9d1268b62b45157076ccb33c1964508a40a",
+        "all_record_ids_present": true,
+        "native_page": "passed",
+        "receipt": {
+          "schema": "egohygiene.relay.audit-evidence-receipt/v1",
+          "repository": "egohygiene/.github",
+          "source_commit": "769630e26f0b7dc824d197ad3bd663a87f67b554",
+          "as_of": "2026-12-08T13:56:55Z",
+          "owner": {
+            "repository": "egohygiene/observatory",
+            "revision": "7b857de2424f90de519fbc2e24332a7c0a89991b",
+            "schema": "egohygiene.observatory.repository-audits/v1",
+            "contract_version": "1.0.0-alpha.1"
+          },
+          "input_sha256": "edc153b52c2e7a06e1ca84fec8bcc20d3c419978279cb7f9f051b61c5cfa6b46",
+          "model_sha256": "2ebf969701826297efe277028cf0d94f8362ecc9ef8b93154d37cdd107a728ee",
+          "implementation": {
+            "renderer_sha256": "666c3f75796303f646fb63112ebcfdaa9017e007f54aacbdfd1bf02146a61ed0",
+            "support_sha256": "7b21c2918de69c53198b04df0164e1ee5cf48b92b117cd57ce04e38b819ba1e6",
+            "lock_sha256": "d760b86167589b9f9f3bad959f2b6c0d4feb5b7e14ea3a2d5fe78595d3a541f8"
+          },
+          "freshness": "unknown",
+          "counts": {
+            "run": 1,
+            "finding": 3,
+            "candidate": 0
+          },
+          "current_runs": 0,
+          "other_revision_runs": 1,
+          "current_freshness": {
+            "current": 0,
+            "stale": 0,
+            "unknown": 0
+          }
+        }
+      },
+      "sanity": {
+        "html_sha256": "74717c05b7d0ea79b418d631f012da3d83b814eec8c2196a302b3d4d859934d9",
+        "all_record_ids_present": true,
+        "native_page": "passed",
+        "receipt": {
+          "schema": "egohygiene.relay.architecture-coherence-receipt/v1",
+          "repository": "egohygiene/.github",
+          "source_commit": "769630e26f0b7dc824d197ad3bd663a87f67b554",
+          "as_of": "2026-12-08T13:56:55Z",
+          "owner": {
+            "repository": "egohygiene/observatory",
+            "revision": "7b857de2424f90de519fbc2e24332a7c0a89991b",
+            "schema": "egohygiene.observatory.repository-sanity/v1",
+            "contract_version": "1.0.0-alpha.1"
+          },
+          "input_sha256": "f19c90f234ef06aa55bf074e42fa7fc3e6976e6329b1f83bdb8241357d30cf43",
+          "model_sha256": "6da2461adbaef0e1df74243b19c78d440d78c12ae566ac941de0f2f0a5901f35",
+          "implementation": {
+            "renderer_sha256": "d7ac47ffc8bfb60bd03b86682394e746add85677b0fe57d97fb28e1d52ef8e33",
+            "support_sha256": "7b21c2918de69c53198b04df0164e1ee5cf48b92b117cd57ce04e38b819ba1e6",
+            "lock_sha256": "6ea910e509ce49231ca50d3ff1c4e7c2eeb54ac171e1fd39cd87cea80f135d1b"
+          },
+          "freshness": "unknown",
+          "human_state": "unavailable",
+          "human_evidence": "absent",
+          "counts": {
+            "review": 1,
+            "governance": 0,
+            "change": 0
+          },
+          "current_reviews": 0,
+          "other_revision_reviews": 1,
+          "current_governance_records": 0,
+          "other_revision_governance_records": 0,
+          "current_freshness": {
+            "current": 0,
+            "stale": 0,
+            "unknown": 0
+          }
+        }
+      }
+    },
+    "negative_control": {
+      "kind": "ExactSanityhashchangedtozero inprivateGitselection",
+      "native_exit_code": 1,
+      "output_files": [
+        "review-feed-denial.json"
+      ],
+      "diagnostic": "REPORT",
+      "no_model_paths_or_files": true,
+      "prior_valid_five_files_unchanged": true,
+      "scope": "Synthetic local selection control using unchanged real report bytes; not a provider failure or historical refresh event"
+    },
+    "no_source_or_human_clock_rewrite": true,
+    "workflow_changed": false
+  }
 }
