@@ -20,7 +20,9 @@ import sys
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-INVENTORY_SHA256 = "c4e41df201500c5a00aa7b0e5e30cc4d8054f33eb39c842718266c70530175a9"
+# The reviewed current30 source is an independent controller input. A
+# candidate receipt cannot expand this exact public producer allowlist.
+INVENTORY_SHA256 = "7576065e2e946aeb2f35be0dceecd3536956fc20333377cd4f844c72aaef9e86"
 TARGET = {"origin": "https://egohygiene.github.io", "base_path": "/.github/"}
 SHA = re.compile(r"[a-f0-9]{64}")
 REVISION = re.compile(r"[a-f0-9]{40}")
