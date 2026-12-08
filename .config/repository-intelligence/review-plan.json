@@ -11,8 +11,8 @@
   ],
   "sanity": [
     {
-      "path": "audits/organization-source-sanity-20261113T022735Z.sanity.json",
-      "sha256": "87128a2a27e4f7b1611b4b62712175ec2d087f4610436d8d9716d49ece72d80d"
+      "path": "audits/organization-foundation-sanity-20261208.sanity.json",
+      "sha256": "e73d16f06cc26543e04f6eb406cfdd80cc87ff62acadf64dc41c15770fb8cb62"
     }
   ]
 }
