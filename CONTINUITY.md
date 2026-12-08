@@ -7,31 +7,27 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-06T17:23:57Z'
+  updated_at: '2026-12-08T00:38:16Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Record the completed first foundation batch and selected next five owner checkpoints, preserving
-    finite M1/M2 scope, historical proof and independent native ownership.
+  purpose: Repair immutable publisher-owner execution during the public-fleet source handoff, preserving current
+    selection and deployment authority.
   includes:
-  - Original November30 audit and December6 early census bytes and clocks retained.
-  - Fresh public23-issue snapshot and six merged-PR readbacks use separate observation clocks; first five issues
-    and Relay15 are completed.
-  - 'Current selected batch: Relay15/102, EgoLint29, Holon41 and Realm26, with bounded owner work and draft
-    review gates.'
+  - Verified owner-source retention, helper import isolation, pinned native resources and bounded guard qualification.
+  - Four public-fleet owner changes are coordinated by existing issues; this repository keeps its current publication
+    target.
   excludes: &id001
-  - This is a coordination proposal, not policy ratification, complete foundation publication, native integration
-    or private-consumer adoption.
-  - Source/fixture qualification, actual artifact availability, authentic owner decisions and actual adoption
-    remain separate. Holon41 and other broad programs retain unproven criteria.
-  - Empathy110 remains behind its documented91/92 hold and actual owner-runtime/artifact path. Identity116
-    precedes Hygiene128 rollout; held attributes and broad release migration remain unchanged.
-  - The unrelated earlier organization PR queue is outside this selected batch. Proposed coordination and new
-    source work stay in draft PRs for review.
-  - Public status covers23 referenced issues at its recorded clock, not a new organization census or exhaustive
-    source-readiness audit.
+  - New fleet collection, website export and publication reconciliation have separate owner branches and proof
+    subjects.
+  - This source candidate changes no selected artifact, owner pin, schema, job graph, permissions or live site.
+  - Historical selected review artifact14130741714 returned404 through the connector; no cause or new full selected-archive
+    preparation is inferred.
+  - No merge, manual workflow dispatch, deployment, release, private inventory or human decision ratification.
+  - Keep Identity116 before Hygiene128, the active Identity audit lane, Empathy110 holds and parked broad release
+    migration separate.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -42,125 +38,100 @@ scope:
   - AGENTS.md
   - ARCHITECTURE.md
   - docs/issue-routing.md
-  - docs/coordination/README.md
-  - docs/coordination/reviews/2026-12-06-core-integration-milestone.md
-  - docs/coordination/reviews/2026-11-30-foundation-audit.md
-  - docs/coordination/reviews/2026-11-30-foundation-architecture.md
+  - docs/intelligence/organization-pages.md
+  - docs/reviews/2026-12-07-publisher-owner-source.md
+  - docs/reviews/2026-12-07-publisher-owner-source.json
+  - publication/organization-intelligence-selection.json
+  - publication/organization-site-surfaces.json
   - docs/coordination/reviews/2026-11-30-foundation-execution-plan.md
-  - docs/coordination/reviews/2026-11-30-three-consumer-architecture.md
-  - docs/coordination/reviews/foundation-audit-2026-11-30/public-inventory.json
-  - https://github.com/egohygiene/hygiene/blob/e296539a8891ba75ebe3f9816fb7aec5c7c1fc21/organization/roadmap.v1.json
-  - https://github.com/egohygiene/hygiene/issues/42
-  - https://github.com/egohygiene/hygiene/issues/43
-  - docs/coordination/reviews/2026-12-06-foundation-batch-status.json
 work:
-  objective: Record the completed first foundation batch and selected next five owner checkpoints, preserving
-    finite M1/M2 scope, historical proof and independent native ownership.
+  objective: Repair immutable publisher-owner execution during the public-fleet source handoff, preserving current
+    selection and deployment authority.
   success_conditions:
-  - Prior completed work is referenced by immutable source and actual closed/merged provider state.
-  - Each selected checkpoint has a finite result, canonical owner and genuine remaining gates; no optional
-    capability becomes universal.
-  - Original public/private and historical/qualification boundaries remain truthful.
+  - Verified retained code/resources are the inputs actually executed or parsed.
+  - Caller bytecode, preloaded selected helpers and later original source/resource changes cannot replace the
+    snapshot.
+  - Current native owner resources/declaration and existing deployment denial/recovery checks remain valid.
   active_issue:
     provider: github
-    id: egohygiene/.github#23
-    url: https://github.com/egohygiene/.github/issues/23
+    id: egohygiene/.github#41
+    url: https://github.com/egohygiene/.github/issues/41
   next:
     kind: action
-    id: review-next-foundation-source-batch
-    description: Review Relay102, EgoLint29, Holon41 and Realm26 owner drafts plus this updated coordination
-      proposal; keep broad parent criteria and actual artifact prerequisites visible.
+    id: review-public-fleet-source-handoff
+    description: Review this publisher guard and the four public-fleet owner drafts; qualify a real retained provider
+      export before any separately authorized selection or publication.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/pull/79
-    - https://github.com/egohygiene/relay/issues/102
-    - https://github.com/egohygiene/egolint/issues/29
-    - https://github.com/egohygiene/holon/issues/41
-    - https://github.com/egohygiene/realm/issues/26
+    - https://github.com/egohygiene/.github/issues/41
+    - https://github.com/egohygiene/hygiene/issues/36
+    - https://github.com/egohygiene/relay/issues/153
+    - https://github.com/egohygiene/egohygiene.io/issues/27
+    - https://github.com/egohygiene/relay/issues/106
     depends_on: []
 state:
   base:
-    revision: c8d9e34e89f98ebdf9c2d1dd645ca8d93973ef1f
+    revision: 6c48782301199457bfea49b3af51ee15c3bc47cd
     ref: refs/heads/main
-    verified_at: '2026-12-06T17:23:57Z'
+    verified_at: '2026-12-08T00:29:50Z'
   candidate:
-    branch: docs/core-integration-milestone-20261206
+    branch: docs/public-fleet-integration-20261208
     revision: null
-    pull_request:
-      provider: github
-      id: egohygiene/.github#79
-      url: https://github.com/egohygiene/.github/pull/79
-    handoff_state: review-reference-recorded
+    pull_request: null
+    handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-06T17:23:57Z'
-    default_branch_revision: c8d9e34e89f98ebdf9c2d1dd645ca8d93973ef1f
+    observed_at: '2026-12-08T00:29:50Z'
+    default_branch_revision: 6c48782301199457bfea49b3af51ee15c3bc47cd
     issue_state: open
-    pull_request_state: draft
-    notes: Current main and draft79 checked. The dated status file records23 public issue observations and
-      separately timed six merged-PR readbacks; their clocks are not rewritten. Relay15 completed through existing95/193
-      proof. Four new owner worktrees are in progress, not merged or adopted.
+    pull_request_state: not-applicable
+    notes: Native provider readback confirms main6c48782 and issue41open. The new publisher guard is functional
+      commit0b71bbf with docs/handoff pending; no new PR or provider publication was claimed.
   parallel_changes:
   - provider: github
-    id: egohygiene/relay#102
-    url: https://github.com/egohygiene/relay/issues/102
+    id: egohygiene/hygiene#36
+    url: https://github.com/egohygiene/hygiene/issues/36
   - provider: github
-    id: egohygiene/egolint#29
-    url: https://github.com/egohygiene/egolint/issues/29
+    id: egohygiene/relay#153
+    url: https://github.com/egohygiene/relay/issues/153
   - provider: github
-    id: egohygiene/holon#41
-    url: https://github.com/egohygiene/holon/issues/41
+    id: egohygiene/egohygiene.io#27
+    url: https://github.com/egohygiene/egohygiene.io/issues/27
   - provider: github
-    id: egohygiene/realm#26
-    url: https://github.com/egohygiene/realm/issues/26
+    id: egohygiene/relay#106
+    url: https://github.com/egohygiene/relay/issues/106
 review:
   status: partial
-  reviewed_at: '2026-12-06T17:23:57Z'
+  reviewed_at: '2026-12-08T00:38:16Z'
   reviewed_by: Codex
   evidence:
-  - command: Fully paginated GitHub organization/per-repository issue, PR, default-ref and release reads
+  - command: python3 -m unittest discover -s tests -p test_organization_intelligence_pages.py -v
     outcome: passed
-    observed_at: '2026-11-30T05:55:03.544000+00:00'
-    notes: 30 public repositories,582 issues and40 PRs; exact ID/head/PR-exclusion and scope coverage retained.
-      Raw bodies/nonpublic material excluded from public projection.
-  - command: Six bounded owner source/issue reviews and selected historical evidence/asset inspection
+    observed_at: '2026-12-08T00:35:22Z'
+    notes: Inspected11passed results:8existing and3new cache/helper/resource controls; code hash8a3e5f73 is unchanged
+      in functional0b71bbf.
+  - command: Exact clean Relay d15cacd and Hygiene6aa97ae retained-owner contexts, native resources and declaration
+      replay
+    outcome: passed
+    observed_at: '2026-12-08T00:35:22Z'
+    notes: Actual Git identities/pins, native Relay resources/public admission and Hygiene registry/declaration
+      pass; historical28rows and36surfaces remain their own subjects.
+  - command: Independent source and focused guard review
+    outcome: passed
+    observed_at: '2026-12-08T00:35:22Z'
+    notes: Separate read-only peer confirmed retained bytes, helper import isolation, registry snapshot and11focused
+      tests at8a3e5f73; final documentation/head attribution follows.
+  - command: Selected historical review artifact acquisition
     outcome: limited
-    observed_at: '2026-11-30T06:25:50Z'
-    notes: 286 foundation/fleet issue records reviewed; remaining296 individual issues inventoried without
-      source-readiness assertion. Source presence, historical proof, current-head execution, released artifact
-      and adoption remain separate. No tests/builds/workflows run.
-  - command: Independent architecture and inventory/privacy/source-reference review
+    observed_at: '2026-12-08T00:35:22Z'
+    notes: Connector returned404 for14130741714. No expiry/deletion/access cause, full selected-archive prepare,
+      deployment or new live proof inferred.
+  - command: Pinned Aether continuity schema with jsonschema[format]4.26.0; twelve headings, budgets, local links
+      and four negative controls
     outcome: passed
-    observed_at: '2026-11-30T06:25:50Z'
-    notes: Existing owners/work orders/proposed strategy preserved.249 immutable source URL existence checks
-      pass; counts/IDs and original review limits checked. Final publication metadata and checkpoint validation
-      are separate from domain execution.
-  - command: Public Hygiene42/43 reference-consumer and planned pilot boundary review
-    outcome: passed
-    observed_at: '2026-11-30T06:35:32Z'
-    notes: Three consumers, one first private canary, full three-shape scope and separate execution credentials
-      retained; no actual private inventory/adoption or I004 completion claimed.
-  - command: Three-consumer public contract/source design and separate read-only namespace assessments
-    outcome: limited
-    observed_at: '2026-11-30T06:46:54Z'
-    notes: Organization/User coordinate support exists; provider/profile extension, conformance matrix and
-      finite gates are proposed. Private inventories/candidate assessments remain outside public artifacts;
-      no actual adoption or release qualification.
-  - command: Bounded fresh public issue readback
-    outcome: passed
-    observed_at: '2026-12-06T17:19:50Z'
-    notes: 23 unique referenced public issues:16open/7closed. Selected Relay15closed,102/EgoLint29/Holon41/Realm26open.
-      This is not an org-wide census.
-  - command: Fresh readback of the six prior foundation PRs
-    outcome: passed
-    observed_at: '2026-12-06T17:22:13Z'
-    notes: Allsix merged; exact source/merge commits and merge clocks are retained. This does not supply release
-      or adoption proof.
-  - command: Coordination local links, JSON, whitespace and pinned continuity schema/formats
-    outcome: passed
-    observed_at: '2026-12-06T17:23:57Z'
-    notes: 'Documentation-only checks; original audit bytes unchanged. ADR not required: refreshes coordination
-      status/work order under existing owners without a new schema, authority or engine.'
+    observed_at: '2026-12-08T00:38:16Z'
+    notes: Schemaa725e004, actual date-time/URI/unknown-reference-field/handoff-state refusal; metadata validation
+      is not released EgoLint conformance.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -180,48 +151,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime and scoped instructions, live observations and canonical owner records outrank this coordination handoff.
+User/runtime and scoped instructions, live evidence and canonical owners outrank this handoff. The existing website UI/export and organization publisher remain separate.
 
 ## Resume protocol
 
-Read AGENTS, architecture/routing and the finite milestone proposal. Refresh selected issue/PR/source state; never reuse historical clocks as current proof.
+Read AGENTS, architecture/routing and the publisher runbook. Verify mutable source/issue/PR state before using the next action; dated records retain their own clocks.
 
 ## Current objective and success conditions
 
-Record the completed first foundation batch and selected next five owner checkpoints, preserving finite M1/M2 scope, historical proof and independent native ownership.
+Repair publisher owner execution so checked source/resources remain the inputs actually used. Preserve the selected artifact and all publication boundaries.
 
 ## State snapshot
 
-Draft79 remains a coordination proposal on base`c8d9e34e89f98ebdf9c2d1dd645ca8d93973ef1f`. The first six PRs are merged and first five issues closed; Relay15 is now also reconciled. Four selected implementation tracks are in progress.
+Main6c48782 and issue41open were read from the provider. Functional0b71bbf changes the loader and its focused controls; this candidate adds the review and handoff. No new review artifact or live deployment is claimed.
 
 ## Completed and material changes
 
-Relay95/193, Observatory24/36, Hygiene42/130, Hygiene64/129 plus Empathy160, and Holon32/111 completed. Hygiene source gate32/419 passes; private candidates remain outside public source. Relay15 acceptance is reconciled using existing evidence, with no new dispatch. Source definition and actual release/adoption differ.
+`owner_source` retains verified inputs in a private snapshot, compiles checked entry bytes and isolates selected helper imports. The registry uses the retained tree. Context exit restores selected import state and removes the tree.
 
 ## Validation and review evidence
 
-The status snapshot records23 public issues and separately timed six-PR readbacks. Existing domain receipts retain their original proof clocks. Current local document links, JSON, whitespace and pinned continuity structure/formats are checked; these are not native runtime acceptance for the new batch. ADR not required: no durable owner, policy or contract change.
+All11focused controls and actual selected-native-owner resources/declaration pass. Independent source review agrees. The qualification receipt retains exact code/owner hashes and scope; strict continuity/links/whitespace are checked before draft handoff.
 
 ## Blockers, risks, unknowns, and deferred work
 
-This is a coordination proposal, not policy ratification, complete foundation publication, native integration or private-consumer adoption. Source/fixture qualification, actual artifact availability, authentic owner decisions and actual adoption remain separate. Holon41 and other broad programs retain unproven criteria. Empathy110 remains behind its documented91/92 hold and actual owner-runtime/artifact path. Identity116 precedes Hygiene128 rollout; held attributes and broad release migration remain unchanged. The unrelated earlier organization PR queue is outside this selected batch. Proposed coordination and new source work stay in draft PRs for review. Public status covers23 referenced issues at its recorded clock, not a new organization census or exhaustive source-readiness audit.
+The selected historical review download returned404; its cause is unknown and full selected-archive preparation is not claimed. New public-fleet source proof, retained provider acquisition and actual publication remain distinct. Existing held Identity/Empathy/release lanes are preserved.
 
 ## Next dependency-ready work
 
-Complete and review the selected Relay102, EgoLint29, Holon41 and Realm26 drafts. Preserve historical missing checks, unavailable artifacts, broad parent acceptance and native owner rules. Later Aether77/Observatory17/Pace24/Realm36 follow their actual inputs.
+Review this guard together with Hygiene36, Relay153, site27 and Relay106 drafts. A genuinely retained provider export and explicit operator publication remain later stages.
 
 ## Parallel changes and reconciliation
 
-Owner work stays in isolated checkouts. Holon and Realm align exact consumer/profile/distribution/repository bindings while native class/security/preserve/parameters remain native intent. This repository coordinates without copying their engines or private catalogs.
+Hygiene owns the fresh public catalog; Relay collection feeds the existing Observatory model; the website keeps UI/export; `.github` keeps its selected-artifact publisher. Relay106 reconciles existing public canaries. Their source/proof branches stay separate.
 
 ## Privacy and redaction
 
-Only public issue/source metadata and previously named consumer boundaries. Private inventories/counts/configuration, personal topology, raw logs, machine paths and credentials remain outside this proposal.
+Only public-safe source metadata and bounded synthetic controls. Private inventory, counts, paths, credentials, temporary signed URLs and raw transport records remain outside this handoff.
 
 ## Handoff update protocol
 
-Refresh after checks and before draft handoff. Record actual immutable source, observed provider state and real limitations; a current pass never rewrites historical failures or supplies approval/publication.
+Refresh after scoped validation, preserve source/base/candidate/live distinctions, validate the pinned schema with formats and retain truthful gaps. ADR not required: repairs existing immutable source admission without a new contract or authority.
 
 ## Compaction and supersession
 
-Keep12 sections under240 lines/16,384bytes. Dated artifacts and Git preserve history; this checkpoint supplies current navigation without a second backlog.
+Keep twelve sections below240lines/16,384bytes. Git and dated owner receipts retain history; this file supplies current navigation.

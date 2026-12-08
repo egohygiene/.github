@@ -1,0 +1,58 @@
+{
+  "scope": "Publisher immutable owner execution; local source qualification, no merge, workflow dispatch or deployment",
+  "observed_at": "2026-12-08T00:31:27Z",
+  "repository": "egohygiene/.github",
+  "base_revision": "6c48782301199457bfea49b3af51ee15c3bc47cd",
+  "functional_revision": "0b71bbf1660e236684e5a7830cd115dcbbe08877",
+  "runtime_sha256": "8a3e5f7394ce352ac237b9408070664542724b33667b2a8dc0d0d2f9e8a69f46",
+  "before": {
+    "scope": "Synthetic local fixture, source Git identity seam mocked",
+    "checked_source_sha256": "3a6a81183aa8373bbef3e73e74fa02b56f87817d5614f87a864b1f566cfcce5e",
+    "timestamp_valid_unverified_cache_executed": true
+  },
+  "after": {
+    "focused_tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "new_controls": [
+      "Timestamp-valid main/helper bytecode and preloaded helper module cannot replace checked source",
+      "Later changes to caller source/helper/resource cannot replace retained input",
+      "Changed resource pin denies admission before owner execution"
+    ],
+    "original_owner_import_state_restored": "Selected helper module names and import path",
+    "private_snapshot_cleanup": true
+  },
+  "native_replay": {
+    "owner_revisions": {
+      "relay": "d15cacd987ef1f98a6b94b051a42925eb91f8cc7",
+      "hygiene": "6aa97ae2bf44abacb83e698281c1fffdba8eaf49"
+    },
+    "git_identity_and_cleanliness": "verified",
+    "relay_static_resources_and_public_admission": "passed",
+    "selected_historical_public_rows": 28,
+    "hygiene_registry_and_declaration": "passed",
+    "declared_surfaces": 36
+  },
+  "unchanged": [
+    "Production selection and selected owner pins/resources",
+    "Schemas, receiver CLI, target, public producer bytes and source/model clocks",
+    "Deployment/recovery job graph, permissions and manual authority boundary"
+  ],
+  "remaining": {
+    "new_export_pipeline": "Qualified separately in the public-fleet source batch; this receipt does not relabel that work",
+    "selected_historical_review_download": "Connector returned404 for artifact14130741714 during this session; full selected archive preparation not rerun and no expiration/deletion/access cause inferred",
+    "publication": "No new retained provider review, selected artifact change, Pages deployment or live-byte qualification"
+  },
+  "decision_impact": "ADR not required: repairs execution of the existing immutable-source admission contract without changing ownership, contracts or publication authority",
+  "checks_observation": "Review records inspected at observed_at; execution binds the listed code bytes. Native runtime and public discovery have separate subjects/clocks.",
+  "handoff_validation": {
+    "schema_sha256": "a725e004fe0db2bf96a968c6e3f300d37ecf8b00b9a0923be5c5f4c529655916",
+    "validator": "jsonschema[format]4.26.0",
+    "negative_controls": 4,
+    "headings": 12,
+    "local_links": 9,
+    "continuity_bytes": 9336,
+    "continuity_lines": 198,
+    "official_released_conformer": "not claimed"
+  }
+}
