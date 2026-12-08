@@ -3,8 +3,12 @@ import argparse
 import importlib.util
 import io
 import json
+import marshal
 from pathlib import Path
+import struct
+import sys
 import tempfile
+import types
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -141,6 +145,70 @@ class PagesBoundaries(unittest.TestCase):
         self.save()
         with self.assertRaises(ValueError):
             PAGES.checked_site(self.args)
+
+    def owner_fixture(self):
+        owner = self.root / "owner"
+        (owner / "tools").mkdir(parents=True)
+        (owner / "schemas").mkdir()
+        files = {
+            "tools/owner.py": b"from pathlib import Path\nimport pages_bound_helper\nVALUE = pages_bound_helper.VALUE\nROOT = Path(__file__).resolve().parents[1]\ndef resource():\n    return (ROOT / 'schemas/scope.json').read_bytes()\n",
+            "tools/pages_bound_helper.py": b"VALUE = 'verified-source'\n",
+            "schemas/scope.json": b'{"scope":"verified-resource"}',
+        }
+        for name, raw in files.items():
+            (owner / name).write_bytes(raw)
+        selected = {"revision": "a" * 40, "files": {name: PAGES.digest(raw) for name, raw in files.items()}}
+        return owner, selected
+
+    def test_owner_executes_checked_source_not_timestamp_valid_cache_or_loaded_helper(self):
+        owner, selected = self.owner_fixture()
+        for name in ("owner.py", "pages_bound_helper.py"):
+            path = owner / "tools" / name
+            cache = Path(importlib.util.cache_from_source(str(path)))
+            cache.parent.mkdir(exist_ok=True)
+            poison = compile("raise RuntimeError('unchecked-owner-cache')", str(path), "exec")
+            header = importlib.util.MAGIC_NUMBER + struct.pack("<III", 0, int(path.stat().st_mtime), path.stat().st_size)
+            cache.write_bytes(header + marshal.dumps(poison))
+        # Establish that ordinary source loading would execute this valid cache.
+        spec = importlib.util.spec_from_file_location("pages_poison_control", owner / "tools/owner.py")
+        with self.assertRaisesRegex(RuntimeError, "unchecked-owner-cache"):
+            spec.loader.exec_module(importlib.util.module_from_spec(spec))
+        prior = types.ModuleType("pages_bound_helper")
+        prior.VALUE = "unchecked-memory-module"
+        original_path = list(sys.path)
+        with patch.dict(sys.modules, {"pages_bound_helper": prior}):
+            with patch.object(PAGES, "source_revision", return_value="a" * 40):
+                with PAGES.owner_source(owner, selected, "pages_verified_owner", "tools/owner.py") as (module, snapshot):
+                    self.assertEqual(module.VALUE, "verified-source")
+                    self.assertEqual(module.resource(), b'{"scope":"verified-resource"}')
+                    self.assertNotEqual(snapshot, owner)
+            self.assertIs(sys.modules["pages_bound_helper"], prior)
+            self.assertNotIn("pages_verified_owner", sys.modules)
+        self.assertEqual(sys.path, original_path)
+        self.assertFalse(snapshot.exists())
+
+    def test_owner_resources_and_code_are_retained_before_later_caller_changes(self):
+        owner, selected = self.owner_fixture()
+        with patch.object(PAGES, "source_revision", return_value="a" * 40):
+            with PAGES.owner_source(owner, selected, "pages_retained_owner", "tools/owner.py") as (module, snapshot):
+                (owner / "tools/owner.py").write_text("raise RuntimeError('swapped source')")
+                (owner / "tools/pages_bound_helper.py").write_text("VALUE = 'swapped helper'")
+                (owner / "schemas/scope.json").write_text('{"scope":"swapped-resource"}')
+                self.assertEqual(module.VALUE, "verified-source")
+                self.assertEqual(module.resource(), b'{"scope":"verified-resource"}')
+                self.assertEqual((snapshot / "schemas/scope.json").read_bytes(), b'{"scope":"verified-resource"}')
+        self.assertFalse(snapshot.exists())
+
+    def test_owner_rejects_changed_resource_before_any_source_execution(self):
+        owner, selected = self.owner_fixture()
+        (owner / "schemas/scope.json").write_text('{"scope":"unverified"}')
+        original_path = list(sys.path)
+        with patch.object(PAGES, "source_revision", return_value="a" * 40):
+            with self.assertRaises(ValueError):
+                with PAGES.owner_source(owner, selected, "pages_denied_owner", "tools/owner.py"):
+                    self.fail("Unverified owner was admitted")
+        self.assertEqual(sys.path, original_path)
+        self.assertNotIn("pages_denied_owner", sys.modules)
 
 
 if __name__ == "__main__":

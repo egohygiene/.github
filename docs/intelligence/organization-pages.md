@@ -38,6 +38,13 @@ The selection includes their required raw source/resource hashes. Git identity,
 clean owner checkouts and hashes must all agree before owner code is loaded.
 No source is loaded from a candidate artifact or a mutable branch.
 
+Owner admission retains every selected source/resource file once and verifies
+its hash before execution. A private snapshot supplies code, imported helpers,
+schemas and the registry for the complete validation call. Caller bytecode,
+preloaded helper modules and later changes to the original checkout cannot
+replace those checked inputs. The selected helper import state is restored and
+the snapshot removed afterward. See the [source qualification](../reviews/2026-12-07-publisher-owner-source.md).
+
 The [complete declaration](../../publication/organization-site-surfaces.json)
 uses the narrowly scoped v2 hosting profile and the same 36-surface registry.
 It names the actual website renderer and exact producer commit. Its semantic
