@@ -7,17 +7,17 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T13:51:35Z'
+  updated_at: '2026-12-08T13:56:11Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Refresh Sanity with a bounded source-based foundation architecture review, existing normalized projection
-    and explicit human decision queue.
+  purpose: Integrate the fresh Audit and Sanity source records through the existing typed review plan and preserve
+    source-bound human posture.
   includes:
-  - Eight immutable public owner sources,48 authenticated blobs/selected sections, existing Aether closed review
-    record, source inventory and native model/view proof.
+  - Eight immutable public Sanity owner sources,48 authenticated blobs/selected sections and an existing Aether
+    closed review; fresh partial Audit over three public canaries stays separately owned.
   - Structured/text owner map,17 dimensions and evidence-linked strengths,concerns,alternatives and human questions.
   excludes: &id001
   - Partial selected-section source assessment of eight public owners; not all30 public repositories, complete code,
@@ -41,9 +41,12 @@ scope:
   - audits/organization-foundation-sanity-20261208.md
   - audits/organization-foundation-sanity-20261208.sanity.json
   - docs/reviews/2026-12-08-foundation-sanity.json
+  - docs/intelligence/current-audit-canaries.md
+  - docs/reviews/2026-12-08-current-audit-canaries.json
+  - .config/repository-intelligence/review-plan.json
 work:
-  objective: Supply fresh partial architecture evidence through the existing Aether/Observatory/Relay owners without
-    changing governance.
+  objective: Join the fresh authored Audit/Sanity selections and qualify existing owner normalization without changing
+    clocks, model meaning, governance or publication authority.
   success_conditions:
   - Keep exact reviewed source/public admission and original report clocks inspectable.
   - Validate17 dimensions and linked component/relationship/concern/question metadata with the existing owner.
@@ -55,8 +58,8 @@ work:
   next:
     kind: action
     id: join-fresh-audit-sanity-inputs
-    description: Compose the frozen Sanity binding and fresh Audit binding in the existing review plan, then qualify
-      the existing main-only report canary and consumer-owned export/publication chain.
+    description: Execute the existing main-only review canary after source review/merge, verify its exact five-file
+      model artifact, then continue the existing website export and organization publication chain.
     readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/28
@@ -64,9 +67,9 @@ work:
     depends_on: []
 state:
   base:
-    revision: efc8eea9068be081a6b9254e3c640c95b66221c7
+    revision: b5b543c5105f489b8f64603717d276a01b447aa6
     ref: refs/heads/main
-    verified_at: '2026-12-08T13:51:35Z'
+    verified_at: '2026-12-08T13:56:11Z'
   candidate:
     branch: feat/28-fresh-sanity-20261208
     revision: 7867555eb1788f035430b42b9befba76037c1e48
@@ -74,12 +77,13 @@ state:
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T13:51:35Z'
-    default_branch_revision: efc8eea9068be081a6b9254e3c640c95b66221c7
+    observed_at: '2026-12-08T13:56:11Z'
+    default_branch_revision: b5b543c5105f489b8f64603717d276a01b447aa6
     issue_state: open
     pull_request_state: not-applicable
-    notes: 'Fresh main/issue/open-PR readback: issue28 open, no PR for this branch. Current main includes publisher84;
-      the assessment retains its separately captured eight-repository source tuple and original clock.'
+    notes: 'Fresh main/issue/open-PR readback: issue28 open, no PR for this branch. Current main includes publisher84
+      and merged Audit85/b5b543c. This local branch integrates that source and adds the frozen Sanity binding; both
+      assessments retain their original source tuples and clocks.'
   parallel_changes:
   - provider: github
     id: egohygiene/.github#35
@@ -98,7 +102,7 @@ state:
     url: https://github.com/egohygiene/relay/issues/152
 review:
   status: partial
-  reviewed_at: '2026-12-08T13:51:35Z'
+  reviewed_at: '2026-12-08T13:56:11Z'
   reviewed_by: Codex
   evidence:
   - command: Authenticated public Git source capture and selected source assessment
@@ -118,7 +122,7 @@ review:
       all IDs render and native page validation passes. No hosted producer claim.'
   - command: Actual hosted producer/publication, complete runtime/fleet and human ratification
     outcome: not-run
-    observed_at: '2026-12-08T13:51:35Z'
+    observed_at: '2026-12-08T13:56:11Z'
     notes: Root coordinates actual publication separately. This record grants no acceptance to other sources or
       human decisions.
   environment_limitations: *id001
@@ -152,7 +156,7 @@ Make the selected owner chain understandable and challenge current-summary, form
 
 ## State snapshot
 
-Functional source7867555 is separate from this metadata. The review represents eight actual public heads including.github03eefc; local normalization uses unpublished selection8d6762. Neither is a claimed hosted producer. Main advanced to publisher84 after the capture.
+Functional source7867555 is separate from this metadata. The review represents eight actual public heads including.github03eefc; local normalization uses unpublished selection8d6762. Neither is a claimed hosted producer. Main advanced through publisher84 and Audit85 after the capture. The Audit sidecar remains50fcdc, partial with three findings; the source targets and13:39:50 completion clock remain original.
 
 ## Completed and material changes
 
@@ -168,11 +172,11 @@ Raw governance isnull. Effective reviewnot-reviewed/absent differs from aggregat
 
 ## Next dependency-ready work
 
-Root combines the exact frozen Sanity row with fresh Audit input in the existing plan and executes the existing main-only canary. Preserve source clocks, immutable pins and the single consumer publisher; add no second model/renderer/registry.
+The existing plan preserves Audit50fcdc and selects Sanitye73d16f. Root executes the existing main-only canary after review/merge. Preserve source clocks, immutable pins and the single consumer publisher; add no second model/renderer/registry.
 
 ## Parallel changes and reconciliation
 
-Audit35 owns separate report files and its binding; portal15 owns selected publication; website27 and Relay153/152 retain export/fleet/Compare. Reconcile only shared plan/CONT on integration and do not overwrite another source slice.
+Audit35 owns the unchanged merged report files and Audit binding; portal15 owns selected publication; website27 and Relay153/152 retain export/fleet/Compare. Reconcile only shared plan/CONT on integration and do not overwrite another source slice.
 
 ## Privacy and redaction
 
