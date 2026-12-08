@@ -1,0 +1,258 @@
+{
+  "scope": "Fresh partial eight-owner foundation architecture assessment, exact existing Aether/Observatory/Relay format and local model/view qualification; no provider or publication claims",
+  "report": {
+    "status": "passed",
+    "method": "Existing exact native Aether review validation only",
+    "review_path": "audits/organization-foundation-sanity-20261208.sanity.json",
+    "review_sha256": "e73d16f06cc26543e04f6eb406cfdd80cc87ff62acadf64dc41c15770fb8cb62",
+    "markdown_path": "audits/organization-foundation-sanity-20261208.md",
+    "markdown_sha256": "b9427e1cf985f78e37e1a356d60c1781541455be0c2293eeb8cc5d98f208535d",
+    "subject": {
+      "id": "organization-foundation-sanity-20261208",
+      "assessment_sha256": "e085d8cd356e5cd1436a84a5098606a3f58f0a9c8e5e7481c25f81c3a03a382c",
+      "scope": {
+        "key": "egohygiene",
+        "kind": "organization",
+        "repositories": [
+          "egohygiene/.github",
+          "egohygiene/aether",
+          "egohygiene/egohygiene.io",
+          "egohygiene/egolint",
+          "egohygiene/hygiene",
+          "egohygiene/identity",
+          "egohygiene/observatory",
+          "egohygiene/relay"
+        ]
+      },
+      "represented_revisions": [
+        {
+          "repository": "egohygiene/.github",
+          "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455"
+        },
+        {
+          "repository": "egohygiene/aether",
+          "revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139"
+        },
+        {
+          "repository": "egohygiene/egohygiene.io",
+          "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a"
+        },
+        {
+          "repository": "egohygiene/egolint",
+          "revision": "aa06a09f2706f03bd3f032301fe498a03702494b"
+        },
+        {
+          "repository": "egohygiene/hygiene",
+          "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed"
+        },
+        {
+          "repository": "egohygiene/identity",
+          "revision": "35965fa3dda4bb6dbb533232eaad05fda16bdd8f"
+        },
+        {
+          "repository": "egohygiene/observatory",
+          "revision": "485c12bc8d0f829b9bdbe7ca2bab194476876faa"
+        },
+        {
+          "repository": "egohygiene/relay",
+          "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9"
+        }
+      ],
+      "completed_at": null
+    },
+    "generated_at": "2026-12-08T13:40:37Z",
+    "scope_repositories": 8,
+    "source_blobs_captured": 48,
+    "components": 8,
+    "relationships": 9,
+    "dimensions": 17,
+    "concerns": 4,
+    "strengths": 5,
+    "questions": 4,
+    "execution": "partial",
+    "governance": null,
+    "admission": "Selected scope/source repositories are in the existing checked-in public catalog; fresh GitHub public metadata and current source bytes captured separately",
+    "native_owner": "egohygiene/aether@74490907bf3979ac45594d97fb1bb5fa7071346d"
+  },
+  "native_validation": {
+    "status": "passed",
+    "observed_at": "2026-12-08T13:42:42Z",
+    "review_sha256": "e73d16f06cc26543e04f6eb406cfdd80cc87ff62acadf64dc41c15770fb8cb62",
+    "owner_revision": "74490907bf3979ac45594d97fb1bb5fa7071346d",
+    "owner_helper_sha256": "d3e751bff903a11c0d01e2b5476836d9c1f9c28df77d7d03f50f8200595521ee",
+    "schema_sha256": "5875e2563bac3a0d987781aef69742598cd5d840b838759e8abca1efeb61f810",
+    "schema_with_formats": "passed",
+    "native_closed_record": "passed",
+    "native_invalid_gregorian_date_rejected": true,
+    "public_admission": {
+      "owner": "egohygiene/hygiene",
+      "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+      "catalog_sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+      "selected_scope": 8,
+      "all_source_owners_admitted": true
+    },
+    "evaluation": {
+      "schema": "egohygiene.architecture-coherence-review/v1",
+      "contract_version": "1.0.0-alpha.1",
+      "subject": {
+        "id": "organization-foundation-sanity-20261208",
+        "assessment_sha256": "e085d8cd356e5cd1436a84a5098606a3f58f0a9c8e5e7481c25f81c3a03a382c",
+        "scope": {
+          "key": "egohygiene",
+          "kind": "organization",
+          "repositories": [
+            "egohygiene/.github",
+            "egohygiene/aether",
+            "egohygiene/egohygiene.io",
+            "egohygiene/egolint",
+            "egohygiene/hygiene",
+            "egohygiene/identity",
+            "egohygiene/observatory",
+            "egohygiene/relay"
+          ]
+        },
+        "represented_revisions": [
+          {
+            "repository": "egohygiene/.github",
+            "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455"
+          },
+          {
+            "repository": "egohygiene/aether",
+            "revision": "7abe9b59d3eb98c42a3ce54cf4cfc7b55474e139"
+          },
+          {
+            "repository": "egohygiene/egohygiene.io",
+            "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a"
+          },
+          {
+            "repository": "egohygiene/egolint",
+            "revision": "aa06a09f2706f03bd3f032301fe498a03702494b"
+          },
+          {
+            "repository": "egohygiene/hygiene",
+            "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed"
+          },
+          {
+            "repository": "egohygiene/identity",
+            "revision": "35965fa3dda4bb6dbb533232eaad05fda16bdd8f"
+          },
+          {
+            "repository": "egohygiene/observatory",
+            "revision": "485c12bc8d0f829b9bdbe7ca2bab194476876faa"
+          },
+          {
+            "repository": "egohygiene/relay",
+            "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9"
+          }
+        ],
+        "completed_at": null
+      },
+      "execution": "partial",
+      "reviewer_recommendation": "defer",
+      "governance": {
+        "state": "not-reviewed",
+        "applicability": "unknown",
+        "progress": "not-started",
+        "claimed_applicability": "unknown",
+        "human_disposition": null,
+        "claimed_human_disposition": null,
+        "human_evidence": "absent",
+        "applicability_evidence": "absent",
+        "freshness": "unknown",
+        "revision_match": "unknown",
+        "material_change_ids": [],
+        "unverified_change_ids": [],
+        "due_trigger_ids": [],
+        "change_inventory": "unknown"
+      },
+      "evaluated_at": "2026-12-08T13:42:42Z"
+    },
+    "runtime_applications_executed": false
+  },
+  "local_projection": {
+    "status": "passed",
+    "observed_at": "2026-12-08T13:46:25Z",
+    "scope": "Actual local existing pinned review-feed normalization and existing native Sanity renderer; private plan-selection commit is not a hosted producer or public artifact",
+    "relay_source": "5d27be5ce1599df883e31f14cd894eb18622c18c",
+    "source_commit": "8d6762a33bd8162e6e4c42bf28ba0bc72f82538d",
+    "as_of": "2026-12-08T13:45:03Z",
+    "models": {
+      "fleet-audits.json": {
+        "sha256": "3ccb56bd18c63d9d2819aac35579142e9927557a3b39472f2a9de56f3c4d3ccb",
+        "bytes": 7789
+      },
+      "fleet-sanity.json": {
+        "sha256": "2d6a1cb159127c2ef5d1a883d6131d59b5b6b3a5f4d12dd8de383a056021ed8d",
+        "bytes": 65224
+      },
+      "repository-audits.json": {
+        "sha256": "64e3e86911391522afb656790bcdd19708f157964b720de86348fd9497f97584",
+        "bytes": 4156
+      },
+      "repository-sanity.json": {
+        "sha256": "750fbb2e4c0543157fc7d070bc5a6aefb10fea72dbb7fcdc52b78b6e39938caa",
+        "bytes": 58405
+      },
+      "review-feed-receipt.json": {
+        "sha256": "1aa0713c95e1de257a4bee02b889d805de8dedb8a218902dc3f754525ca0fabe",
+        "bytes": 5382
+      }
+    },
+    "view_receipt": {
+      "schema": "egohygiene.relay.architecture-coherence-receipt/v1",
+      "repository": "egohygiene/.github",
+      "source_commit": "8d6762a33bd8162e6e4c42bf28ba0bc72f82538d",
+      "as_of": "2026-12-08T13:45:03Z",
+      "owner": {
+        "repository": "egohygiene/observatory",
+        "revision": "7b857de2424f90de519fbc2e24332a7c0a89991b",
+        "schema": "egohygiene.observatory.repository-sanity/v1",
+        "contract_version": "1.0.0-alpha.1"
+      },
+      "input_sha256": "750fbb2e4c0543157fc7d070bc5a6aefb10fea72dbb7fcdc52b78b6e39938caa",
+      "model_sha256": "459585111f203c538887c3fe2ba8476a828329f82d5503cf025007d1c6079419",
+      "implementation": {
+        "renderer_sha256": "d7ac47ffc8bfb60bd03b86682394e746add85677b0fe57d97fb28e1d52ef8e33",
+        "support_sha256": "7b21c2918de69c53198b04df0164e1ee5cf48b92b117cd57ce04e38b819ba1e6",
+        "lock_sha256": "6ea910e509ce49231ca50d3ff1c4e7c2eeb54ac171e1fd39cd87cea80f135d1b"
+      },
+      "freshness": "unknown",
+      "human_state": "unavailable",
+      "human_evidence": "absent",
+      "counts": {
+        "review": 1,
+        "governance": 0,
+        "change": 0
+      },
+      "current_reviews": 0,
+      "other_revision_reviews": 1,
+      "current_governance_records": 0,
+      "other_revision_governance_records": 0,
+      "current_freshness": {
+        "current": 0,
+        "stale": 0,
+        "unknown": 0
+      }
+    },
+    "rendered_html_sha256": "9b75cae0e64ea2b24e5b942af3bd072da3c09be7fc1ed5bf5c31f18afb098b9c",
+    "report_generated_at": "2026-12-08T13:40:37Z",
+    "row_count": 1,
+    "components": 8,
+    "relationships": 9,
+    "dimensions": 17,
+    "concerns": 4,
+    "strengths": 5,
+    "questions": 4,
+    "all_record_ids_present_in_html": true,
+    "raw_governance": null,
+    "normalized_review_governance": "not-reviewed",
+    "aggregate_human_state": "unavailable",
+    "original_report_revision_status": "different",
+    "initial_invocation": "Denied before output because standalone capsule/absolute output did not follow the existing action layout; corrected to full exact owner checkout and required consumer-local.cache output; no source fix or guard waiver"
+  },
+  "limits": [
+    "One.githubmodelrow projects an eight-repository organization review; this is not eight independently collected repository models.",
+    "Raw review source.github03eefc differs from its report-containing producer; no represented revision or human state was rewritten.",
+    "No hosted run/artifact, provider publication, runtime conformance, private/alternate-organization profile or human ratification is inferred."
+  ]
+}

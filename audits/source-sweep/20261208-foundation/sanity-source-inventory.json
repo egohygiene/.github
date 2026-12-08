@@ -615,5 +615,6 @@
   ],
   "missing_selected_paths": [],
   "capture": "Git blob bytes from exact freshly observed public main revisions, not execution of reviewed code",
-  "semantic_review_scope": "Selected canonical role/interface/decision sections and source-selection, privacy and authority implementation sections; captured bytes are not full-code semantic coverage."
+  "semantic_review_scope": "Selected canonical role/interface/decision sections and source-selection, privacy and authority implementation sections; captured bytes are not full-code semantic coverage.",
+  "observed_at_role": "Actual source-tuple observation boundary; immutable selected blob reads were completed during the bounded review before13:40:37Z report generation."
 }

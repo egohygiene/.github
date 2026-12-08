@@ -1,3 +1,5 @@
+> A fresh bounded [foundation review](../../audits/organization-foundation-sanity-20261208.md) now assesses eight current public architecture owners. Its [native record](../../audits/organization-foundation-sanity-20261208.sanity.json) and [local qualification](../reviews/2026-12-08-foundation-sanity.json) remain partial and unratified. The November13 source sweep below is historical and its source/evaluation clocks remain unchanged.
+
 # Organization source sanity: 2026-11-13
 
 This is an actual bounded source assessment of all 28 repositories admitted by
