@@ -1,3 +1,72 @@
+# Current reviewed repository navigation
+
+This candidate refreshes the existing directory under organization issue #15.
+It contains a frozen, explicitly reviewed public 30 roster from Hygiene source
+`ff4abbb19da40e73aeb0a83a9b0b904ef6faabed`, catalog SHA256
+`3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201`.
+The catalog keeps its original observation `2026-12-08T00:13:07Z`.
+Current source inspections bind each repository's actual main revision, provider
+ID and bounded entry/workflow/configuration paths. An unauthenticated public-only
+provider discovery matched all 30 reviewed names before per-repository source
+access; private metadata is never used as public input.
+
+The immutable input snapshot is `a0152272f7fed5d04cc69ff39be39fb683b4f289`.
+The offline projector reads exact pinned bytes and produces the full directory;
+it performs no discovery, HTTP requests, consumer execution or provider mutation.
+The retained catalog is a byte-exact Hygiene resource, not another registry.
+
+## Separate evidence dimensions
+
+- Three **publication-recorded** rows retain native evidence for the organization
+  hub, Akashic and Empathy. Original publication/source/model clocks remain
+  unchanged; a fresh provider readback or GET does not create a new publication.
+- Four **source-declared** rows are Identity, Optiflow, Hygiene and Civics.
+  A declaration is not successful publication or a normalized snapshot.
+- Twenty-three destinations remain **unknown**, including newly admitted
+  Deckystream and Ethics. Repository existence never creates a dashboard URL.
+- Optional `dashboard.availability` records dated transport only: five endpoints
+  responded 200, Hygiene/Civics responded 404, and all unprobed rows are unchecked.
+  A200 response proves neither model coverage nor clean findings;404 does not
+  establish the cause or erase an existing publication record.
+
+The website may open an exact source-declared URL when its retained transport
+observation is reachable. A recorded404 remains explicit and does not become a
+broken dashboard link. Publication evidence and endpoint evidence are separately
+linked; old capsules without optional availability retain their original states.
+
+The bounded [observation packet](../reviews/2026-12-08-directory-observations.json)
+retains actual public provider/source bindings and normal-TLS, unauthenticated,
+no-redirect HTTP checks. The exact copied
+[consumer publication evidence](../reviews/2026-12-08-consumer-publication-evidence.json)
+comes from Relay `772c7282` and preserves its original proof subjects and limits.
+The [organization publication packet](../reviews/2026-11-14-organization-navigation-live.json)
+retains its actual November14 live receipt. None is a new provider run.
+
+## Native admission and consumers
+
+Run `python3 scripts/project_repository_directory.py --check` and
+`python3 -m unittest discover --start-directory tests --pattern test_repository_directory.py`.
+The semantic projector authenticates all 30 identities/provider IDs against the
+retained public catalog, reproduces source/link/publication/transport bindings,
+and refuses changed clocks, invented success or protected source rows.
+The schema adds only optional dated endpoint availability to the existing v1
+presentation shape. It creates no Core rows, model coverage, health score,
+approval, collection or publication authority.
+
+Consumers must pin the containing reviewed owner revision and every required
+resource as one capsule. Current directory public 30 admission is independent of
+historical Audit/Sanity catalog 496/af9 inputs; those report pins and clocks must
+not be retargeted. The website compositor and `.github` publisher remain the
+existing owners. Full export/native intake, genuine retained artifacts and live
+publication remain separate integration checkpoints.
+
+ADR not required: implement the existing reviewed navigation contract and add
+an optional bounded transport observation without changing registry/model/host
+or publication ownership.
+
+<details>
+<summary>Historical 28-row projection and original integration guidance</summary>
+
 # Reviewed repository navigation
 
 [Directory JSON](repository-directory.json) supplies repository links even when
@@ -105,3 +174,5 @@ No polling results or high-frequency CI state belong in these default-branch
 inputs. Future live observations use retained artifacts or another separately
 reviewed generated-state surface. Website loader/export integration and actual
 organization publication remain separate, reviewed steps.
+
+</details>
