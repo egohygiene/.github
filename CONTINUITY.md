@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T04:55:04.882206Z'
+  updated_at: '2026-12-08T05:06:27.343440Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -23,7 +23,7 @@ scope:
   excludes: &id001
   - No new provider workflow, artifact selection/acquisition, upload, publication preparation, deployment, release
     or merge.
-  - Fresh 30 sealed export and actual published cross-host flow need separate integration qualification.
+  - Actual published cross-host flow and full provider/publisher preparation remain separate.
   - Historical model/publication/recovery and selection assessment clocks stay original; no human ADR acceptance inferred.
   precedence:
   - user-and-runtime-instructions
@@ -46,7 +46,7 @@ work:
     receiver seams.
   success_conditions:
   - Both native seams receive identical independently reviewed source bytes/hashes and assessment.
-  - Selected native owners admit actual old53/44/custom exports without changed model or artifact facts.
+  - Selected native owners admit actual old 53/44/custom exports without changed model or artifact facts.
   - Publisher target, transport, declaration, recovery/manual gates and existing historical selections stay intact.
   active_issue:
     provider: github
@@ -54,9 +54,9 @@ work:
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: qualify-fresh 30-owner-export
-    description: Qualify the parent fresh 30 sealed export through the exact selected review CLI and retained publisher
-      owner; review source before any new artifact/publication selection.
+    id: review-complete-source-stack
+    description: Review the complete source stack and final exact native export qualification before any new artifact
+      selection, provider publication preparation, deployment or live recovery.
     readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/15
@@ -70,16 +70,19 @@ state:
   candidate:
     branch: feat/15-connected-navigation-owner-20261208
     revision: null
-    pull_request: null
-    handoff_state: ready-for-review
+    pull_request:
+      provider: github
+      id: egohygiene/.github#83
+      url: https://github.com/egohygiene/.github/pull/83
+    handoff_state: review-reference-recorded
   live:
     status: verified
-    observed_at: '2026-12-08T04:51:50Z'
+    observed_at: '2026-12-08T05:05:30Z'
     default_branch_revision: d120a7f1550461ad4edcff84c8158e11f796f853
     issue_state: open
-    pull_request_state: not-applicable
-    notes: 'Fresh public main/15/open-PR readback: parent 82 open/draft at20b;81 open/draft. New branch has no PR at
-      this boundary; Relay 200 open/draft at125a.'
+    pull_request_state: draft
+    notes: 'Fresh main/PR83 readback: main d120,83 open/draft at db24. Local source 73a5 receipt fix awaits root push;
+      original selected artifact unchanged.'
   parallel_changes:
   - provider: github
     id: egohygiene/.github#82
@@ -95,7 +98,7 @@ state:
     url: https://github.com/egohygiene/egohygiene.io/issues/27
 review:
   status: partial
-  reviewed_at: '2026-12-08T04:55:04.882206Z'
+  reviewed_at: '2026-12-08T05:06:27.343440Z'
   reviewed_by: Codex
   evidence:
   - command: python -m unittest focused navigation controller and existing publisher methods
@@ -122,6 +125,12 @@ review:
     outcome: passed
     observed_at: '2026-12-08T04:51:50Z'
     notes: Publicmain d120; 15 open;parent 82 draft20b; candidate no PR. Relay 200 draft125a observed separately.
+  - command: Primitive CLI staging and retained owner replay of final fresh30 and actual legacy exports
+    outcome: passed
+    observed_at: '2026-12-08T05:04:03.007701+00:00'
+    notes: Relay 97c receipt schema admits only exact old/current profiles. Final 6ff6/3e53 yields equal ca910540 receipt
+      at both native seams;30scope/53files/39routes,model04:53:24 preserved,deployment denied. 25 static methods independently
+      pass; crossed/unknown profiles produce no output.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -153,7 +162,7 @@ Bind the same independent immutable directory/publications bytes and separate na
 
 ## State snapshot
 
-Selected base 20b17328afe4984e0628e975490caa3ac1f49da9 is draft 82; default main d120a7f1550461ad4edcff84c8158e11f796f853 remains separately observed. Functional a764906476e1e34ec4717583c17119e965be9f7b selects Relay 125aefb25deda5d0544234db4f1da41291127699. This later metadata handoff has null own revision/pre-PR reference.
+Selected base 20b17328afe4984e0628e975490caa3ac1f49da9 is draft 82; default main d120a7f1550461ad4edcff84c8158e11f796f853 remains separately observed. Functional a764906476e1e34ec4717583c17119e965be9f7b selects Relay 125aefb25deda5d0544234db4f1da41291127699. Draft83 exists at db24 when observed; local receipt follow-up 73a5 awaits root push. This metadata handoff has null own revision.
 
 ## Completed and material changes
 
@@ -163,13 +172,15 @@ Selected base 20b17328afe4984e0628e975490caa3ac1f49da9 is draft 82; default main
 
 [Source record](docs/reviews/2026-12-08-connected-navigation-owner.json) binds 6 controller + 11 existing publisher controls, independent peer CLEAR a764 and exact resource/source rehashes. Actual historical 53/44 and genuine custom 4032 exports pass both review CLI and retained 125a owner, with equal native receipts/deployment denied. The old 00:16:30Z model clock stays original. Existing selected review/artifact/producer/target/Hygiene/declaration/assessment fields remain byte-value equal to 20b.
 
+Receipt-only follow-up 73a5ff71fc2d96b340841e977a96ed26420733ad selects Relay 97c9e9dc06e0fc1ed4a933db431b13954c8807cd. True CLI staging exposed the old legacy-only receipt schema after validate() admitted 30; exact old/current alternatives now pass. Final 6ff6/3e53 yields the same ca910540 receipt through CLI and retained owner;30 scope,53files/39routes,model04:53:24 preserved and deployment denied. Actual old 53/44/custom exports also pass. The earlier a249 failure/success boundary stays separately recorded.
+
 ## Blockers, risks, unknowns, and deferred work
 
-Fresh 30 sealed export/native qualification and actual published cross-host flow remain separate. No new artifact is selected and no hosted review, preparation, upload, deployment or recovery execution is claimed. Current raw source compatibility does not refresh older provider/model evidence or accept either proposed hosting/navigation ADR.
+Fresh 30 sealed export is now qualified through both native seams below; actual published cross-host flow remains separate. No new artifact is selected and no hosted review, preparation, upload, deployment or recovery execution is claimed. Current raw source compatibility does not refresh older provider/model evidence or accept either proposed hosting/navigation ADR.
 
 ## Next dependency-ready work
 
-Qualify the parent fresh 30 export through the exact selected CLI and retained native owner, then review source. Any artifact reselection, provider execution, publication and live recovery remain separate maintainer-authorized steps.
+Review the source stack with the exact qualified fresh 30 export and retained native receipts. Any artifact reselection, provider execution, publication and live recovery remain separate maintainer-authorized steps.
 
 ## Parallel changes and reconciliation
 

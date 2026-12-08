@@ -92,6 +92,6 @@ Adopt future owner contract changes through an explicit reviewed immutable pin.
 
 ## Follow-up work
 
-Qualify the fresh 30-repository sealed export through both selected native seams.
-Any new artifact selection, publication and live recovery remain separate
+Review the qualified fresh 30-repository sealed export and both native seam
+receipts. Any new artifact selection, publication and live recovery remain separate
 maintainer-reviewed actions. ADR-0006 and upstream Relay ADR-0011 remain proposed.

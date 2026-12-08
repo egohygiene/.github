@@ -28,7 +28,7 @@ Older qualification/publication sections below remain historical checkpoints.
 
 The exact selected owner sources are:
 
-- Relay `125aefb25deda5d0544234db4f1da41291127699`, adding independently selected
+- Relay `97c9e9dc06e0fc1ed4a933db431b13954c8807cd`, adding independently selected
   canonical navigation and an assessment clock separate from model evidence.
   The prior identity source was `ae37eb5`; the historical successful review used `d15cacd`;
   the [receiver-source qualification](../reviews/2026-12-08-identity-receiver-adoption.md)
@@ -95,6 +95,17 @@ receipts with deployment denied and original model time intact. Fresh 30 export
 qualification and actual published flow remain separate. See the
 [source record](../reviews/2026-12-08-connected-navigation-owner.json) and
 [proposed ADR-0007](../decisions/ADR-0007-bind-navigation-sources-outside-reviewed-exports.md).
+
+The later receipt-only source `97c9e9d` corrects a CLI boundary missed by
+`validate()` alone: the receipt schema now admits exactly the same old/current
+public admission alternatives as the owner export schema. Both seams select
+that verifier and retain its changed receipt-schema hash. Final producer
+`3e533ad9` / manifest `6ff6f23a` stages a valid review directory and identical
+native receipts at both seams (SHA256 `ca9105405dfab07e6fec7c4dddc92d2c845220328d2cd62fe1807387f07c7b6b`).
+Its 30-identity scope, 53 files, 39 routes and original model time remain exact;
+deployment remains denied. The earlier `a249` CLI failure and corrected replay
+are retained separately. No new artifact, publisher preparation or publication
+is selected by this local qualification.
 
 The [complete declaration](../../publication/organization-site-surfaces.json)
 uses the narrowly scoped v2 hosting profile and the same 36-surface registry.

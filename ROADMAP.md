@@ -41,7 +41,8 @@ assessment. The [source review](docs/reviews/2026-12-08-connected-navigation-own
 retains controller controls and actual historical export compatibility; the
 selected artifact, target, Hygiene declaration, historical clocks and publisher
 gates stay intact. [ADR-0007](docs/decisions/ADR-0007-bind-navigation-sources-outside-reviewed-exports.md)
-is proposed. Fresh 30 export qualification and published flow remain separate.
+is proposed. Receipt follow-up `73a5ff7` / Relay `97c9e9d` qualifies the final
+fresh 30 export at both native seams; published flow remains separate.
 
 This is the roadmap for the `.github` repository's own defaults, intake, and
 coordination responsibilities. Hygiene is the accepted owner of ecosystem
