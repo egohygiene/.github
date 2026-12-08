@@ -22,8 +22,10 @@ class RepositoryDirectory(unittest.TestCase):
         raw = (ROOT / DIRECTORY.OUTPUT_PATH).read_bytes()
         self.assertEqual(raw, DIRECTORY.encoded(self.value))
         self.assertEqual(raw, DIRECTORY.encoded(DIRECTORY.build()))
-        self.assertEqual(self.value["catalog"]["observed_at"], "2026-11-09T14:06:57Z")
-        self.assertEqual(self.value["source_inventory"]["observed_at"], "2026-11-10T23:49:35Z")
+        self.assertEqual(self.value["catalog"]["observed_at"], "2026-12-08T00:13:07Z")
+        self.assertEqual(len(self.value["entries"]), 30)
+        self.assertEqual(self.value["source_inventory"]["observed_at"],
+                         DIRECTORY.read(DIRECTORY.INVENTORY_PATH, DIRECTORY.INVENTORY_SHA256)["observed_at"])
         self.assertFalse(self.value["scope"]["model_evidence"])
         self.assertFalse(self.value["scope"]["current_availability_checked"])
 
@@ -33,7 +35,9 @@ class RepositoryDirectory(unittest.TestCase):
         self.assertEqual(dashboard["link_state"], "source-declared")
         self.assertEqual(dashboard["publication"]["state"], "unknown")
         self.assertIsNone(dashboard["publication"]["observed_at"])
-        self.assertIsNone(self.row("optiflow")["dashboard"]["url"])
+        self.assertEqual(self.row("optiflow")["dashboard"]["url"],
+                         "https://optiflow.egohygiene.io/intelligence/")
+        self.assertEqual(self.row("optiflow")["dashboard"]["publication"]["state"], "unknown")
         self.assertIsNone(self.row("antidote")["dashboard"]["url"])
 
     def test_mutating_returned_scope_cannot_rewrite_the_contract(self):
@@ -46,16 +50,56 @@ class RepositoryDirectory(unittest.TestCase):
 
     def test_recorded_receipts_are_distinct_from_historical_source(self):
         row = self.row(".github")
-        self.assertEqual(row["source_observation"]["state"], "not-declared-in-inspected-source")
+        self.assertEqual(row["source_observation"]["state"], "pages-composition-source-declared")
         publication = row["dashboard"]["publication"]
         self.assertEqual(publication["run_url"],
-                         "https://github.com/egohygiene/.github/actions/runs/43372599165")
-        self.assertEqual(publication["observed_at"], "2026-11-13T05:32:30Z")
+                         "https://github.com/egohygiene/.github/actions/runs/43639599345")
+        self.assertEqual(publication["observed_at"], "2026-11-14T20:50:59Z")
         publication = self.row("empathy")["dashboard"]["publication"]
-        self.assertEqual(publication["source_revision"], "41d4c8bdba88cd5cc17318647d542eea57a70364")
-        self.assertEqual(publication["observed_at"], "2026-11-14T06:35:35.745Z")
+        self.assertEqual(publication["source_revision"], "8d9857218236d6bb7065b8663aa5abe7abb8e63f")
+        self.assertEqual(publication["observed_at"], "2026-12-08T00:14:41.360117Z")
         self.assertEqual(sum(row["dashboard"]["publication"]["state"] == "recorded"
-                             for row in self.value["entries"]), 2)
+                             for row in self.value["entries"]), 3)
+
+    def test_transport_checks_do_not_promote_publication_or_refresh_models(self):
+        identity = self.row("identity")["dashboard"]
+        self.assertEqual(identity["link_state"], "source-declared")
+        self.assertEqual(identity["publication"]["state"], "unknown")
+        self.assertEqual(identity["availability"]["state"], "reachable")
+        self.assertEqual(identity["availability"]["status_code"], 200)
+        for name in ("hygiene", "civics"):
+            dashboard = self.row(name)["dashboard"]
+            self.assertEqual(dashboard["publication"]["state"], "unknown")
+            self.assertEqual(dashboard["availability"]["state"], "unavailable")
+            self.assertEqual(dashboard["availability"]["status_code"], 404)
+        unknown = self.row("ethics")["dashboard"]
+        self.assertEqual(unknown["availability"], {"state": "unchecked", "status_code": None,
+                                                 "observed_at": None, "evidence": None})
+        hub = self.row(".github")["dashboard"]
+        self.assertNotEqual(hub["publication"]["observed_at"], hub["availability"]["observed_at"])
+        self.assertEqual(hub["publication"]["observed_at"], "2026-11-14T20:50:59Z")
+
+    def test_transport_status_clock_or_destination_cannot_be_resealed(self):
+        for field, replacement in (("status_code", 200), ("state", "reachable"),
+                                   ("observed_at", "2026-12-09T00:00:00Z")):
+            value = copy.deepcopy(self.value)
+            row = next(row for row in value["entries"] if row["repository"] == "egohygiene/hygiene")
+            row["dashboard"]["availability"][field] = replacement
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                DIRECTORY.validate(value)
+
+    def test_hidden_inventory_never_enters_public_projection_or_diagnostics(self):
+        read = DIRECTORY.read
+        def altered(path, sha):
+            packet = read(path, sha)
+            if path == DIRECTORY.INVENTORY_PATH:
+                packet["repositories"].append({"visibility": "private", "repo": "hidden/protected"})
+            return packet
+        with patch.object(DIRECTORY, "read", side_effect=altered):
+            with self.assertRaises(ValueError) as error:
+                DIRECTORY.build()
+            self.assertNotIn("hidden", str(error.exception))
+            self.assertNotIn("protected", str(error.exception))
 
     def test_duplicate_ids_names_dangling_rows_and_extra_model_fields_fail(self):
         mutations = [lambda value: value["entries"].append(copy.deepcopy(value["entries"][0])),
@@ -151,9 +195,9 @@ class RepositoryDirectory(unittest.TestCase):
     def test_failed_or_changed_publication_record_is_rejected(self):
         read = DIRECTORY.read
         for mutate in (
-            lambda packet: packet["theme_refresh"]["actual_publication"].update(conclusion="failure"),
-            lambda packet: packet["theme_refresh"]["actual_publication"]["hosted_receipt"].update(run_id="1"),
-            lambda packet: packet["theme_refresh"]["actual_publication"]["hosted_receipt"].update(
+            lambda packet: packet.update(conclusion="failure"),
+            lambda packet: packet["actual_native_live_receipt"].update(run_id="1"),
+            lambda packet: packet["actual_native_live_receipt"].update(
                 consumer_revision="0" * 40),
         ):
             def altered(path, sha):

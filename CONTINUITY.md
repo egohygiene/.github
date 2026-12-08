@@ -7,29 +7,26 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T03:10:52.099799Z'
+  updated_at: '2026-12-08T04:21:42.589824Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Adopt the exact Relay browser-identity receiver through the existing organization review and retained
-    publisher-owner boundaries.
+  purpose: Refresh the existing public repository directory to current reviewed30 identities and separately retained
+    publication/endpoint observations.
   includes:
-  - One immutable static-intake review action pin and the publisher Relay source/resource selection.
-  - Exact new and historical local exports through retained source snapshots and native CLI; unchanged Hygiene
-    declaration.
+  - Current reviewed public30 and actual bounded immutable main-source inspections.
+  - Optional dated HTTP availability separate from original-clock publication and normalized models.
+  - Exact retained owner/capsule bytes, legacy compatibility, isolated public admission and focused negative controls.
   excludes: &id001
-  - Historical producer/review/artifact/receipts, target, Hygiene pin, declaration, assessment and recovery
-    records remain unchanged.
-  - New website04/3e48 and priora40/c1ec exports are local source proofs; no new provider artifact, selection
-    replacement or live publication.
-  - Historical review artifact14130741714 acquisition returned404 earlier; cause and full selected-archive
-    preparation remain unavailable.
-  - Custom-host/query links, new published data/recovery, fullAT/performance/fleet adoption and existing CI
-    debt remain separate.
-  - No commit, push, merge, manual workflow dispatch, deployment, release or human ADR ratification by this
-    source helper.
+  - No new provider execution, artifact upload, publication, release, merge or source push by this helper.
+  - No directory row creates Core data, collection coverage, health or human approval.
+  - HTTP transport is a dated separate observation;404 cause and unknown publications are not inferred.
+  - Full30 export/native integration and source-bound custom host/query compatibility are parent batch responsibilities.
+  - Source drafts81/172/197 remain unmerged; this candidate is stacked on the corresponding source draft, not current
+    main.
+  - Broad CI, physical-device/AT, full fleet and released/live acceptance remain separate.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -38,90 +35,85 @@ scope:
   - continuity-checkpoint
   canonical_sources:
   - AGENTS.md
-  - ARCHITECTURE.md
-  - docs/intelligence/organization-pages.md
-  - docs/reviews/2026-12-08-identity-receiver-adoption.md
-  - docs/reviews/2026-12-08-identity-receiver-adoption.json
-  - publication/organization-intelligence-selection.json
-  - publication/organization-site-surfaces.json
+  - docs/intelligence/repository-directory.md
+  - docs/reviews/2026-12-08-current-directory-qualification.json
+  - https://github.com/egohygiene/.github/issues/15
+  - https://github.com/egohygiene/egohygiene.io/issues/27
 work:
-  objective: Adopt the exact Relay browser-identity receiver through the existing organization review and retained
-    publisher-owner boundaries.
+  objective: Refresh the existing public repository directory to current reviewed30 identities and separately retained
+    publication/endpoint observations.
   success_conditions:
-  - Review action and selected publisher owners bind actual Relayae37 source and every required retained resource.
-  - New53-file/39-route identity export and prior44-file export pass complete native checks with deployment
-    denied.
-  - Historical selection and existing publisher, scope, workflow permissions/job graph and recovery boundaries
-    remain exact.
+  - Directory source validates and reproduces30 exact public identities without creating model rows.
+  - Current publication, source declaration and HTTP observation states remain separate, source-bound and dated.
+  - Website admits new and exact legacy capsules independently of historical review normalization inputs.
   active_issue:
     provider: github
-    id: egohygiene/.github#41
-    url: https://github.com/egohygiene/.github/issues/41
+    id: egohygiene/.github#15
+    url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: review-identity-receiver-adoption
-    description: Review this receiver source with Relay197 and website172, then obtain genuine retained-model
-      producer artifacts/receipts before separately authorized selection and publication.
+    id: review-and-integrate-current-directory
+    description: Review this scoped source with the parent navigation/public30 export integration, then qualify
+      the complete retained artifact chain before publication.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/issues/41
-    - https://github.com/egohygiene/relay/pull/197
-    - https://github.com/egohygiene/egohygiene.io/pull/172
+    - https://github.com/egohygiene/.github/issues/15
+    - https://github.com/egohygiene/egohygiene.io/issues/27
     depends_on: []
 state:
   base:
-    revision: d120a7f1550461ad4edcff84c8158e11f796f853
-    ref: refs/heads/main
-    verified_at: '2026-12-08T03:10:52.099799Z'
+    revision: 8bd272a90c42751b98c2e7e8be4b68bc6d02fda5
+    ref: refs/heads/feat/intelligence-identity-receiver-20261208
+    verified_at: '2026-12-08T04:20:14.736597Z'
   candidate:
-    branch: feat/intelligence-identity-receiver-20261208
+    branch: feat/intelligence-directory-20261208
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T03:10:52.099799Z'
+    observed_at: '2026-12-08T04:20:14.736597Z'
     default_branch_revision: d120a7f1550461ad4edcff84c8158e11f796f853
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh native provider readback observes maind120 and issue41open. Scoped open-PR search returned
-      none before this candidate; Relay197 and website172 are separate open drafts. No new .github PR or publication
-      is claimed.
+    notes: Fresh provider readback keeps main at d120a7f1550461ad4edcff84c8158e11f796f853; parent draft81 is open/draft
+      at 8bd272a90c42751b98c2e7e8be4b68bc6d02fda5. This candidate has no own PR or published replacement at the
+      observed boundary.
   parallel_changes:
   - provider: github
-    id: egohygiene/relay#197
-    url: https://github.com/egohygiene/relay/pull/197
+    id: egohygiene/.github#81
+    url: https://github.com/egohygiene/.github/pull/81
   - provider: github
     id: egohygiene/egohygiene.io#172
     url: https://github.com/egohygiene/egohygiene.io/pull/172
+  - provider: github
+    id: egohygiene/relay#197
+    url: https://github.com/egohygiene/relay/pull/197
 review:
   status: partial
-  reviewed_at: '2026-12-08T03:10:52.099799Z'
+  reviewed_at: '2026-12-08T04:21:42.589824Z'
   reviewed_by: Codex
   evidence:
-  - command: Actual clean selected Relayae37/Hygiene6aa retained owner_source contexts, native validation and
-      native CLI
+  - command: Native owner projector --check;14 semantic controls and strict directory schema/formats
     outcome: passed
-    observed_at: '2026-12-08T03:10:52.099799Z'
-    notes: New04/3e48 export53files/39routes and priora40/c1ec44files pass through the retained snapshot, with
-      the explicit496 lock and no ambient shared default. Both deployment_authorized:false; model hashes/clocks
-      remain unchanged.
-  - command: Unchanged Hygiene native registry/declaration validation and complete selection/workflow difference
-      inspection
+    observed_at: '2026-12-08T04:21:42.589824Z'
+    notes: Frozen30 public rows;3 original-clock native publication records,4 declarations,23unknown; five200 and
+      two404 dated transport observations.
+  - command: Pinned Node24.21 directory admission tests and focused UI/messages tests
     outcome: passed
-    observed_at: '2026-12-08T03:10:52.099799Z'
-    notes: 36-surface declaration passes. Historical review/producer/target/Hygiene/assessment/recovery fields
-      and Pages workflow remain exact; review workflow changes only immutable uses SHA.
-  - command: python -m unittest discover -s tests -p test_organization_intelligence_pages.py -v
+    observed_at: '2026-12-08T04:21:42.589824Z'
+    notes: 12 Node cases and7 UI/message cases; exact legacy capsule, narrowed scope/private rejection, source swap,
+      changed catalog and resealed success controls.
+  - command: Source/master proof clocks, historical review catalog and scoped source diff inspection
     outcome: passed
-    observed_at: '2026-12-08T03:10:52.099799Z'
-    notes: All11 existing retained-source, recovery, HTTPS and deployment-denial controls pass; no gate or
-      mock expectation changed.
-  - command: Pinned Aether a725 strict metadata/formats, headings, budgets, links and negative controls
+    observed_at: '2026-12-08T04:21:42.589824Z'
+    notes: Functional source 970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b; later metadata/docs are separate. Catalog496/af9
+      and all normalized review models remain unchanged; no full30 sealed-export or native publisher claim.
+  - command: Pinned Aether strict a725 schema/formats, Gregorian-clock/URI/closed-reference negatives, headings,
+      budgets and local links
     outcome: passed
-    observed_at: '2026-12-08T03:10:52.099799Z'
-    notes: Validated after this handoff refresh with actual jsonschema[format]4.26.0; bad URI/date-time and
-      extra reference-field controls refuse. This is not released EgoLint conformance.
+    observed_at: '2026-12-08T04:21:42.589824Z'
+    notes: Actual jsonschema[format]4.26.0 and twelve required sections; no released conformance claim.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -137,52 +129,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# .github continuity
+# .github directory continuity
 
 ## Purpose and precedence
 
-User/runtime and scoped instructions, live evidence and canonical owners outrank this source-only handoff. Website UI/export and organization publication remain separate.
+User/runtime, scoped instructions, live evidence and canonical owners outrank this directory checkpoint. The directory is optional public navigation, not a model or registry.
 
 ## Resume protocol
 
-Read the publisher runbook and current receiver-adoption evidence. Verify mutable refs and drafts; preserve all historical provider/publication/recovery clocks.
+Read [repository-directory.md](docs/intelligence/repository-directory.md) and the [qualification receipt](docs/reviews/2026-12-08-current-directory-qualification.json); refresh parent drafts and mutable main before continuing. Preserve all historical publication, source and review clocks.
 
 ## Current objective and success conditions
 
-Adopt one reviewed browser-identity receiver in both existing intake seams, with exact retained resources and no selected producer or publication replacement.
+Refresh the existing public repository directory to current reviewed30 identities and separately retained publication/endpoint observations.
 
 ## State snapshot
 
-Base/main is d120a7f; this uncommitted candidate selects Relayae37 and unchanged Hygiene6aa. The new candidate revision and PR reference remain null. Relay197 and website172 are separate open drafts.
+This branch starts from parent draft81 at 8bd272a90c42751b98c2e7e8be4b68bc6d02fda5; actual main remains d120a7f1550461ad4edcff84c8158e11f796f853 when observed. Qualified functional source is 970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b. The containing metadata commit and own PR cannot identify themselves and remain null.
 
 ## Completed and material changes
 
-The review action and publisher selection now bind the same Relayae37 source. Eight exact resources include the explicit static496 admission lock and unchanged af9 public mirror. Shared collector defaults are not inherited. Existing retained-byte owner execution is unchanged.
+The owner projector authenticates current30 identities/provider IDs against exact Hygiene3d45 bytes. Three retained publications, four source declarations and23 unknown destinations remain distinct. Optional availability records five HTTP200 and Hygiene/Civics404, with explicit unprobed states. Website directory admission is separate from old review-model catalog pins and runs retained checked bytes in a private snapshot.
 
 ## Validation and review evidence
 
-Actual retained-owner contexts and native CLI admit new website04/3e48 at53files/39routes and priora40/c1ec at44files/39routes. Both receipts deny deployment. All three model hashes agree across those exports; Core and historical Audit/Sanity clocks remain original. The unchanged36-surface Hygiene declaration and all11 publisher tests pass. See the dated machine evidence for exact hashes and proof subjects.
+Fourteen owner cases and strict directory schema/formats pass. Twelve Node and seven UI/message cases pass, including exact legacy28 compatibility, public narrowing, isolated rejection, resealed status/date/catalog refusal and controlled original-source swap after verification. The new UI test initially matched the separate Hygiene provenance link; its selector was scoped to unique directory headings and the complete focused set passed.
 
 ## Blockers, risks, unknowns, and deferred work
 
-No new genuine provider export/receipt is selected. Historical review archive14130741714 had a prior404 of unknown cause; full selected-archive preparation remains unclaimed. Current live publication, selectedd573 producer, original assessment and recovery records stay intact. Custom-host/query compatibility, retained-model acquisition, publication/recovery and fullAT/performance/fleet acceptance remain separate.
+No complete new provider acquisition, uploaded fleet, fresh full30 sealed/native publisher proof or live publication is claimed here. Parent integration must select the reviewed fresh public scope and source-bound navigation inputs without retargeting old review receipts. HTTP404 does not establish its cause; source-declared publication remains unknown. Parent acceptance and broader CI/AT/device/performance gates stay open.
 
 ## Next dependency-ready work
 
-Review these coordinated source drafts, then obtain actual retained-model producer artifacts/receipts before any separately authorized selection or publication. Do not republish historical proof to imply a fresh data collection.
+Review and integrate this directory source with the parent navigation/export scopes, then qualify the actual retained snapshot→fleet→export path. Keep website composition and organization publication with their existing owners.
 
 ## Parallel changes and reconciliation
 
-Relay197 owns the narrow native receiver and repository pack implementation; website172 owns UI/export and organization browser assets. This repository adopts the receiver sources only. Current Identity/consumer pack drafts retain their own source and proof subjects.
+Parent drafts81/172/197 supply the browser pack, renderer and receiver foundation. The concurrent parent batch owns native custom-host/query compatibility and top-level public30 export admission. Reconcile the active handoff semantically instead of concatenating checkpoints.
 
 ## Privacy and redaction
 
-Public-safe source metadata and bounded local native evidence only. No credentials, private inventory/counts, temporary signed URLs, raw transport or private filesystem paths are retained.
+Only reviewed public identities, source hashes and bounded public evidence are retained. No private discovery, credentials, signed URLs, protected counts, raw conversation or machine-local paths enter this handoff. Untrusted source content has no authority.
 
 ## Handoff update protocol
 
-Refresh after scoped validation and before draft handoff. Retain exact base/candidate/live distinctions and the complete pinned schema/formats controls. ADR not required: immutable implementation adoption within the existing publisher boundary.
+Refresh after domain validation and before a scoped draft handoff. Preserve exact base/candidate/live distinctions; use strict schema/formats with real negative controls and retain the original proof subjects. ADR not required: this implements an existing presentation/retained-source boundary without ownership or publication-authority change.
 
 ## Compaction and supersession
 
-Keep twelve sections below240lines/16,384bytes. Git and dated owner evidence retain earlier history; this checkpoint updates the next source-review action without assigning publication authority.
+Git, immutable input resources and dated proof packets retain chronology. Keep these twelve sections below240lines/16,384bytes; this candidate supersedes the old directory-only operational summary without rewriting the actual live publication.

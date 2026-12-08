@@ -1,0 +1,41 @@
+{
+  "observed_at_utc": "2026-12-08T04:21:42.589824Z",
+  "scope": "Current public directory owner/capsule/source qualification only",
+  "owner_functional": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+  "website_functional": "23aea56437a885484ca051cb07c9389e3716fa85",
+  "input_snapshot": "a0152272f7fed5d04cc69ff39be39fb683b4f289",
+  "payload_sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4",
+  "catalog": {
+    "repository": "egohygiene/hygiene",
+    "revision": "ff4abbb19da40e73aeb0a83a9b0b904ef6faabed",
+    "path": "catalog/public-repositories.json",
+    "sha256": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+    "observed_at": "2026-12-08T00:13:07Z"
+  },
+  "counts": {
+    "public_directory_rows": 30,
+    "retained_publications": 3,
+    "source_declared": 4,
+    "unknown_destinations": 23,
+    "reachable_endpoint_checks": 5,
+    "http404_endpoint_checks": 2,
+    "unchecked_endpoints": 23
+  },
+  "checks": {
+    "owner_semantic_tests": 14,
+    "strict_directory_schema_formats": "passed",
+    "website_node_admission_tests": 12,
+    "website_ui_message_tests": 7,
+    "legacy_capsule": "exact prior6resources admit28 without availability",
+    "source_swap_control": "unchecked original-code marker does not execute after verification",
+    "historical_review_catalog": "496/af9 remains unchanged"
+  },
+  "limits": [
+    "No new provider execution, artifact upload, publication, release, merge or source push by this helper.",
+    "No directory row creates Core data, collection coverage, health or human approval.",
+    "HTTP transport is a dated separate observation;404 cause and unknown publications are not inferred.",
+    "Full30 export/native integration and source-bound custom host/query compatibility are parent batch responsibilities.",
+    "Original publication/model clocks remain unchanged; full parent issues stay open."
+  ],
+  "decision_impact": "ADR not required: extend the existing optional directory presentation and retained owner execution within current ownership; no registry/model/host/publication authority change."
+}
