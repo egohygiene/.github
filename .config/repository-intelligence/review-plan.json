@@ -5,8 +5,8 @@
   "repository": "egohygiene/.github",
   "audits": [
     {
-      "path": "audits/organization-source-sanity-20261113T022735Z.json",
-      "sha256": "a9a7cf5955e69c4f80f7e5b767b87741c6399b68ec2ac47860a5bd1cd1b4e251"
+      "path": "audits/organization-intelligence-boundaries-20261208T133356Z.json",
+      "sha256": "50fcdc07b5f55dfe9755d1d0fbc83330ad59904c37b0386d16470d992a1b7097"
     }
   ],
   "sanity": [

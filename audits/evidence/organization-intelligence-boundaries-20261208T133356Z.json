@@ -1,0 +1,294 @@
+{
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -p test_navigation_owner_selection.py",
+      "completed_at": "2026-12-08T13:33:56Z",
+      "exit_code": 0,
+      "name": "organization-native-selection",
+      "output_bytes": 104,
+      "output_sha256": "b95b5805bef96b568b1b2424b637003cd6f306e6312d682e4f2e4e23f635b26a",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "started_at": "2026-12-08T13:33:56Z",
+      "state": "success"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_organization_intelligence_pages.py",
+      "completed_at": "2026-12-08T13:33:56Z",
+      "exit_code": 0,
+      "name": "organization-publisher-boundaries",
+      "output_bytes": 110,
+      "output_sha256": "1716b47a03188bc918a0e69af2d063dbf3f51ded577934827cd953a60bd6070d",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "started_at": "2026-12-08T13:33:56Z",
+      "state": "success"
+    },
+    {
+      "command": "python -m unittest discover -s tests -p test_static_intake_*.py",
+      "completed_at": "2026-12-08T13:34:00Z",
+      "exit_code": 0,
+      "name": "relay-static-intake",
+      "output_bytes": 124,
+      "output_sha256": "73ede678f95ac9577ddecd7368cd4826344ded5a6d0fbc65b7f1f70dfcb0507b",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "started_at": "2026-12-08T13:33:56Z",
+      "state": "success"
+    },
+    {
+      "command": "python -m unittest discover -s tests/tooling -p intelligence_model_artifacts_test.py",
+      "completed_at": "2026-12-08T13:34:00Z",
+      "exit_code": 0,
+      "name": "website-acquisition-boundaries",
+      "output_bytes": 113,
+      "output_sha256": "f884d7916291287bbc799938f8843cf359ed7952d42c649618f9bd72a180d586",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "started_at": "2026-12-08T13:34:00Z",
+      "state": "success"
+    }
+  ],
+  "completed_at": "2026-12-08T13:39:50Z",
+  "counting": "One organization-owned audit over three named public source canaries; existing typed feed projects one explicit organization row",
+  "not_run": [
+    "Live Pages deployment, provider acquisition and rollback",
+    "Whole-repository lint, build, scanners, accessibility or release qualification",
+    "Independent per-repository audit campaigns or human architecture ratification"
+  ],
+  "old_selected_report_projection": {
+    "as_of": "2026-12-08T13:36:16Z",
+    "audit_completed_at": "2026-11-13T03:09:39Z",
+    "audit_freshness": "current",
+    "audit_freshness_policy_seconds": 2592000,
+    "audit_revision_status": "different",
+    "native_exit_code": 0,
+    "native_owner": "5d27be5ce1599df883e31f14cd894eb18622c18c",
+    "receipt_sha256": "6f91770af9464ee1e98d60e287935e0289c0edfb2a22c8f7f4d01e7c44c845d7",
+    "sanity_generated_at": "2026-11-13T03:09:39Z",
+    "sanity_human_verification": "unavailable-no-authenticated-human-source-context",
+    "source_revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+    "website_selected_artifact_maximum_age_seconds": 86400
+  },
+  "scope": "Fresh bounded source and native-control observations; not whole-repository or hosted acceptance",
+  "sources": [
+    {
+      "path": "README.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "5c97c9c8eb830a157e1d501151415f0132ad161a81db45df97267b8b909e3f2d",
+      "size_bytes": 3729
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "7d8bb69670e5bdc5a4ee3d464119b3da4696d71123aab09f015c86c9f8c9cb7b",
+      "size_bytes": 4497
+    },
+    {
+      "path": "SYSTEM.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "4b426c89b6d138f457dcaec13847e5aac8c290f2f9ca7f9ca571fc24b000d9cb",
+      "size_bytes": 3703
+    },
+    {
+      "path": "DECISIONS.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "41512ed7b30c7dc8bfc224384e07d9f751dbc30f195e2129c0cd0e4bc072ea71",
+      "size_bytes": 7601
+    },
+    {
+      "path": "AGENTS.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "77aac0ed7516779b91c004fe85b61650d39d71688ffdf8d401f8d7bc457eb01d",
+      "size_bytes": 1418
+    },
+    {
+      "path": ".github/workflows/organization-intelligence-pages.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "06e5d165306399367a6e01d80d270319a85dc4ab1d4cc0a6e9772f0732bb2727",
+      "size_bytes": 8558
+    },
+    {
+      "path": ".github/workflows/organization-intelligence-review.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "72709407e81975619444cf6c24c2db5f1b59187ac86d1a04a101ef8268e9796c",
+      "size_bytes": 13107
+    },
+    {
+      "path": ".github/workflows/repository-intelligence-canary.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "d789756bfcd0654cecdc4cac24b4b61ce2789fbc00ef0faf7a009cb9c7781cf1",
+      "size_bytes": 5079
+    },
+    {
+      "path": ".config/repository-intelligence/review-plan.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "8ee16d34762844c29d1b6432ba8c1795e5bd5e823b156b934ea49a63204e60db",
+      "size_bytes": 540
+    },
+    {
+      "path": "docs/intelligence/organization-pages.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "82b1f1fb2aa126cda403b7892a5e33be34e486be4bfa439e22b99ea4e7db0b2a",
+      "size_bytes": 20715
+    },
+    {
+      "path": "publication/organization-intelligence-selection.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "e4419a5ffd75faf6b53c5396840037b5d1abdeb549c50f5a3d1c5483092db38f",
+      "size_bytes": 4746
+    },
+    {
+      "path": "scripts/organization_intelligence_pages.py",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "e9c8004038cc3c88e96b080e01a12f584721e96863de7b3f9944d2bad8fd4e3c",
+      "size_bytes": 23519
+    },
+    {
+      "path": "audits/ri-review-boundary-20261112T234641Z.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "fba14958748b573ce9045417452de470c2054f028aa9100be4eadaf659aefa92",
+      "size_bytes": 7353
+    },
+    {
+      "path": "README.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "de93a7c9342d1f6f268defb0365116c91a5ca63f0d23992bc5ad2b46490bfa39",
+      "size_bytes": 23286
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "2c194d413788c22cb9d5f0be73b9422ff66b30d7888276d53174a2da7bcc4ac8",
+      "size_bytes": 20789
+    },
+    {
+      "path": "SYSTEM.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "2ee7a7890e52d2b08a5c644b74741ef242363ac9012a454c71eb0382361ce5ee",
+      "size_bytes": 4847
+    },
+    {
+      "path": "DECISIONS.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "29e9214119f37cb0e980acea7546e9b1dab349d61e5066ad63a7ea62a1fac3f7",
+      "size_bytes": 13957
+    },
+    {
+      "path": "AGENTS.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "4ff962c96247c62258fa13fa4298186fa0aa7d07fde17adce0df7c713df635ed",
+      "size_bytes": 3969
+    },
+    {
+      "path": "actions/repository-intelligence-review-feed/README.md",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "c3bf74de9aad2e7e4fc6e556c74baa0b6052a7a602bdd66111cf68c7a4339a63",
+      "size_bytes": 8716
+    },
+    {
+      "path": "actions/repository-intelligence-review-feed/contracts/review-feed-owner.v1.lock.json",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "b154af1c6ed281fde5d641e80dec94a5d04939eee701942f0869c958658ade76",
+      "size_bytes": 6069
+    },
+    {
+      "path": "actions/repository-intelligence-review-feed/scripts/review_feed.py",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "c1734d1b1f5814434147f21d2a16e87209ed9501d3f645ea2c160e65a7cc9b35",
+      "size_bytes": 18948
+    },
+    {
+      "path": "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "baa4c21d58f2d653da15b455b880923f2a03621beb06e186c79b734632f5cabb",
+      "size_bytes": 15493
+    },
+    {
+      "path": "actions/repository-intelligence-static-intake/scripts/static_intake.py",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "6d828e2423de23a978c3bf24844e83eaf99a8c9288cf718b9e3d65e1f977ea52",
+      "size_bytes": 59951
+    },
+    {
+      "path": "README.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "c1e469a7491f9a9dd9f897073dde5e0f84cae4797b33053e351d532002c3db1d",
+      "size_bytes": 5377
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "dd62bbddf013ab9b57f34e6f1f44ddbd0997705b9ff2877ba1c3dd5cd7c4372b",
+      "size_bytes": 4067
+    },
+    {
+      "path": "SYSTEM.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "f1474b0b9fb060e4caa647a290f8ce7daaf5ad57bfe1d6a7cf39668637dfddaa",
+      "size_bytes": 3818
+    },
+    {
+      "path": "DECISIONS.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "a705c33710fec304fc47690b4b3ab258ae212ba8ffbcde5258d778037b2fe88a",
+      "size_bytes": 8225
+    },
+    {
+      "path": "AGENTS.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "218de3480f5368eab3382694117b0e691ab928c60f815f23b349e0882f94c7cd",
+      "size_bytes": 44519
+    },
+    {
+      "path": "scripts/intelligence_model_artifacts.py",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "fff7b040641cf91c6e6c4c657181dd86e24b397ed4951fb92cf570722361fe07",
+      "size_bytes": 29233
+    },
+    {
+      "path": "contracts/organization-intelligence/export/selections/organization-sweep-2026-11-13.json",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "6685d535d2738bc1dbf361b78a197e37bce4c0e1e17390b7241d449699c334b9",
+      "size_bytes": 1617
+    },
+    {
+      "path": "docs/development/intelligence-connected-batch.md",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "99eb4843f5c8ba950fad38df95c50ad0634c004a0fb42b4c70ceafce882815c0",
+      "size_bytes": 1706
+    }
+  ],
+  "started_at": "2026-12-08T13:33:56Z"
+}
