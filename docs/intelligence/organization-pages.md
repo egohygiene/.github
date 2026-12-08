@@ -14,17 +14,28 @@ publish dispatch are separate from those human decision records.
 ## Reviewed selection and owner sources
 
 The checked-in [selection](../../publication/organization-intelligence-selection.json)
-binds successful review run `43637764378`, attempt `1`, source
-`834d7fd51c48860b2cc4f1a6a262ce466f2004db`, artifact `14130741714` and
-archive SHA256 `007ea08eec1ca2c6164c56d2bbf9c7d944b6f433c47d2df44b3bc6fafa2fa0ac`.
-It also binds accepted producer `d5730066cf8645a927efcd6ff4f2170627bf4443`,
-sealed manifest and both actual native receipts. Review receipts retain their
-original review-only/deployment-unauthorized state. The separate authorized
-publisher completed at `5f02bfd6353b764513ef57a41bcf79db0f3c2e72` through
-[43639599345/1](https://github.com/egohygiene/.github/actions/runs/43639599345).
-The [current live closeout](../reviews/2026-11-14-organization-navigation-live.md)
-records exact bytes, canonical browser review and complete previous4814 recovery.
-Older qualification/publication sections below remain historical checkpoints.
+binds the final enriched review [48080377088/1](https://github.com/egohygiene/.github/actions/runs/48080377088)
+at source `c4f843ad6aa30a178cf9407d1bb600843986fdc4`, artifact `16175038739`,
+ZIP `bacc4da42b5ce3b50a508018d33c44264b1fe67f289a7d6c0da2920c182ca591`.
+Actual main website producer `25be364f96b8f175cabc1817598fd857ef246f3d`
+created manifest `fcf598ed242bc669424e81d808ec5aaa6aa53fce0e372189f4660aed7949f14f`:
+53 files/39 routes, with exact native intake and model-selection receipts.
+The [immutable current source packet](../../publication/sources/organization-current-2026-12-08.json)
+is committed first at `67af9410b38c2d0a016a5a0fd5c9ea74e4747858`; the complete
+Hygiene declaration references that existing blob and the actual renderer.
+
+All three models are admitted: one partial Relay Core row, a partial authored
+three-repository audit, and an eight-owner partial Sanity review. Model
+availability does not establish clean findings or human architecture ratification;
+governance remains unavailable. Public30 navigation is an independent scope.
+The earlier Core-only review48075124025 is not selected for publication.
+
+At source assessment, the prior `5f02bfd6`/`d5730066` publication remains live.
+This selector does not itself publish. Preparation, complete prior-site recovery,
+actual Pages deployment and canonical live-byte proof remain the existing manual
+workflow stages. The [current selection verification](../reviews/2026-12-08-current-publication-selection.json)
+keeps those states explicit. Older qualification/publication sections below are
+historical checkpoints with their original clocks and receipts.
 
 The exact selected owner sources are:
 
@@ -111,7 +122,7 @@ The [complete declaration](../../publication/organization-site-surfaces.json)
 uses the narrowly scoped v2 hosting profile and the same 36-surface registry.
 It names the actual website renderer and exact producer commit. Its semantic
 source is this repository's immutable
-[composition reference](../../publication/sources/organization-navigation-2026-11-14.json),
+[composition reference](../../publication/sources/organization-current-2026-12-08.json),
 which points to upstream evidence without claiming ownership of its models.
 The declaration preserves its dated predeployment assessment: twenty UI
 surfaces were implemented/unpublished candidates, while the other sixteen retain
