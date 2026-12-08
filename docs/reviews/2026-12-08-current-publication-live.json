@@ -176,10 +176,10 @@
       ]
     },
     "features": [
-      "Immediate charts/open graph/current30 roster and approved identity resources",
+      "Immediate charts/open graph/current 30 roster and approved identity resources",
       "Light/dark/system modes",
       "Keyboard module navigation with query/evidence context",
-      "Mobile320/390/desktop1440,SanityRTL200percent",
+      "Mobile 320/390 and desktop 1440; Sanity RTL at 200 percent",
       "No-JavaScript overview/Audit/Sanity authored evidence"
     ]
   },
@@ -289,7 +289,12 @@
     "human_ratification": "unavailable; no human record supplied",
     "export_evaluated_at": "2026-12-08T14:08:34Z",
     "publication_at_assessment": "selected-enriched-candidate-unpublished",
-    "operator_assessed_at": "2026-12-08T14:24:47Z"
+    "operator_assessed_at": "2026-12-08T14:24:47Z",
+    "original_report_clocks": {
+      "audit_completed_at": "2026-12-08T13:39:50Z",
+      "sanity_assessment_generated_at": "2026-12-08T13:40:37Z"
+    },
+    "module_source_as_of_role": "Normalized model as_of; it does not replace original authored report completion or assessment generation clocks."
   },
   "proof_receipts": {
     "independent_provider_recovery_sha256": "ff68a4793565633176c7514a7085f6fa7da215bc22a272c68f277c72f6c447e3",
@@ -299,8 +304,8 @@
   },
   "decision_impact": "ADR not required: record observed results of the already authorized existing publisher. No source selection, declaration, owner, workflow, hosting design or ADR disposition changes.",
   "remaining": [
-    "Complete prior bytes are retained through2027-03-08; a restore was not exercised.",
-    "One partial Core repository, a partial three-repository authored audit and an eight-owner partial architecture assessment remain separate from30 navigation identities.",
+    "Complete prior bytes are retained through 2027-03-08; a restore was not exercised.",
+    "One partial Core repository, a partial three-repository authored audit and an eight-owner partial architecture assessment remain separate from 30 navigation identities.",
     "Human architecture ratification is absent; no ADR or human decision is accepted by deployment.",
     "A live cross-repository return roundtrip, full fleet/private/multi-organization/AT/performance/release and broad parent closure remain separate.",
     "The separate real repository Compare artifact/preview does not populate organization fleet Compare in this selected export."

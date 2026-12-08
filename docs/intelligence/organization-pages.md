@@ -16,39 +16,41 @@ publish dispatch are separate from those human decision records.
 [Organization Intelligence](https://egohygiene.github.io/.github/intelligence/),
 [Audits](https://egohygiene.github.io/.github/audits/) and
 [Sanity](https://egohygiene.github.io/.github/sanity/) are now served by the
-actual enriched publication. [Publisher48084288432/1](https://github.com/egohygiene/.github/actions/runs/48084288432)
+actual enriched publication. [Publisher 48084288432/1](https://github.com/egohygiene/.github/actions/runs/48084288432)
 at `9d38309d5a3d5eff263779e70a2adf5fec245ee3` succeeded through every prepare
 and deploy step; deployment `8381493160` succeeded. The public publication
 SHA256 is `030b49198c53f5add097e086dd06fcb4db183bb01667c1b0cd09bc1ee50d69a3`.
-The separate prepare-only run48082728337 succeeded with deployment skipped.
+The separate prepare-only run 48082728337 succeeded with deployment skipped.
 
-The original53 producer inventory files include an empty `.nojekyll` marker.
-The verified handoff retains54 site files including that marker and separate
-consumer publication metadata. The official pinned Pages packager emits53
-served files:52 producer content files plus the publication record. The marker
-is verified locally; neither tar inclusion nor an HTTP200 response is claimed.
-Independent normal-TLS reads matched every52 producer content file and the
-publication record, including40 HTML documents; before/after publication reads
-were stable. The native live receipt verified at14:41:41Z and has SHA256
+The original 53 producer inventory files include an empty `.nojekyll` marker.
+The verified handoff retains 54 site files including that marker and separate
+consumer publication metadata. The official pinned Pages packager emits 53
+served files: 52 producer content files plus the publication record. The marker
+is verified locally; neither tar inclusion nor an HTTP 200 response is claimed.
+Independent normal-TLS reads matched all 52 producer content files and the
+publication record, including 40 HTML documents; before/after publication reads
+were stable. The native live receipt verified at 14:41:41Z and has SHA256
 `e26f648d4ec19f43c4ac7060a756010b60763c4501cf39a5008287a4f06a8217`.
 
 Before packaging/deployment, the workflow captured and retained the complete
-prior `0fcf249a` publication. Recovery artifact16178171637 retains44 old producer
+prior `0fcf249a` publication. Recovery artifact 16178171637 retains 44 old producer
 inventory files (43 served content files plus the empty marker), the prior
-publication and recovery metadata. It expires2027-03-08T14:40:53Z. Exact old
+publication and recovery metadata. It expires 2027-03-08T14:40:53Z. Exact old
 bytes and the native recovery check passed; a restore was not exercised.
 
 Actual anonymous HTTPS browser checks used no interception or TLS waiver.
-Charts, the current30 directory, approved icons, theme modes, keyboard module
-context, mobile/RTL200percent and no-JavaScript evidence passed without primary
+Charts, the current 30 directory, approved icons, theme modes, keyboard module
+context, mobile/RTL at 200 percent and no-JavaScript evidence passed without primary
 page/console/request/HTTP errors. Four real Sanity questions are visible with
 not-reviewed/absent human disposition. A bounded settled Identity observation
 did not establish a live cross-repository return roundtrip; the initial unsettled
 transition is not a consumer-control defect claim.
 
-The selected clocks remain unchanged: partial Core13:34:35Z, authored Audit and
-Sanity14:05:24Z, export evaluation14:08:34Z. Publication does not make the one
-Core row into30 models or ratify the partial three-repository audit/eight-owner
+The selected clocks remain unchanged: partial Core model as_of 13:34:35Z,
+normalized Audit and Sanity model as_of 14:05:24Z, and export evaluation
+14:08:34Z. Original authored Audit completion 13:39:50Z and Sanity assessment
+generation 13:40:37Z remain separate. Publication does not make the one
+Core row into 30 models or ratify the partial three-repository audit/eight-owner
 architecture assessment. The selected fleet Compare remains separate from the
 real repository Compare artifact/preview. See the
 [bounded live/recovery proof](../reviews/2026-12-08-current-publication-live.json).
@@ -71,8 +73,8 @@ Hygiene declaration references that existing blob and the actual renderer.
 All three models are admitted: one partial Relay Core row, a partial authored
 three-repository audit, and an eight-owner partial Sanity review. Model
 availability does not establish clean findings or human architecture ratification;
-governance remains unavailable. Public30 navigation is an independent scope.
-The earlier Core-only review48075124025 is not selected for publication.
+governance remains unavailable. Public 30 navigation is an independent scope.
+The earlier Core-only review 48075124025 is not selected for publication.
 
 At source assessment, the prior `5f02bfd6`/`d5730066` publication remains live.
 This selector does not itself publish. Preparation, complete prior-site recovery,
@@ -107,13 +109,13 @@ the snapshot removed afterward. See the [source qualification](../reviews/2026-1
 
 The review action and selected publisher owner now name the same immutable
 Relay `ae37eb5` source. Its retained resource set includes the explicit static
-Hygiene496 admission lock and unchanged af9 public mirror. The unrelated shared
+Hygiene 496 admission lock and unchanged af9 public mirror. The unrelated shared
 collector's newer default is not used by this receiver. The original selected
 producer/run/attempt/artifact/receipts, target, Hygiene owner, declaration,
 assessment and recovery records remain unchanged.
 
 This profile supports the website's existing approved Ego Hygiene ICO/PNG,
-Apple180, manifest192/512 and notice assets. It accepts only the closed local
+Apple 180, manifest 192/512 and notice assets. It accepts only the closed local
 browser manifest and the exact CSP addition `manifest-src 'self'`; other
 network, worker, object and script limits remain. Custom-host/query links
 remain a separate compatibility gate.
@@ -176,7 +178,7 @@ Actual live evidence is separate and recorded below.
 
 ### Current retained-model companion inventory
 
-The companion receipt verifier uses the exact current30 controller inventory
+The companion receipt verifier uses the exact current 30 controller inventory
 `7576065e2e946aeb2f35be0dceecd3536956fc20333377cd4f844c72aaef9e86`.
 The old `c4e41` pin became inconsistent when the reviewed directory inventory
 was merged. This narrow source alignment leaves the selected old artifact,
@@ -199,7 +201,7 @@ hash from an older historical checkpoint:
 sha256sum publication/organization-intelligence-selection.json
 ```
 
-Pass that value as `selection_sha256`. At the November14 navigation delivery
+Pass that value as `selection_sha256`. At the November 14 navigation delivery
 it was `1a1d18a87a7ac2b5dc586426c8d9255ec41d11a01c7185ae30f7d5c833f8e385`.
 The completed delivery above should not be redispatched merely to update docs.
 

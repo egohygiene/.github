@@ -19,11 +19,11 @@ scope:
   - Actual canonical-main export/review/prepare/publication chain and independently verified deployment, bytes,
     browser and recovery.
   - Docs-only closeout; the dated operational selection/declaration/source packet and publisher code remain byte-identical
-    to9d.
+    to 9d.
   excludes: &id001
-  - Complete prior bytes are retained through2027-03-08; a restore was not exercised.
+  - Complete prior bytes are retained through 2027-03-08; a restore was not exercised.
   - One partial Core repository, a partial three-repository authored audit and an eight-owner partial architecture
-    assessment remain separate from30 navigation identities.
+    assessment remain separate from 30 navigation identities.
   - Human architecture ratification is absent; no ADR or human decision is accepted by deployment.
   - A live cross-repository return roundtrip, full fleet/private/multi-organization/AT/performance/release and
     broad parent closure remain separate.
@@ -85,7 +85,7 @@ state:
     default_branch_revision: 9d38309d5a3d5eff263779e70a2adf5fec245ee3
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh main9d/open-PR GET and actual48084288432/1 success/deployment8381493160, independent TLS/recovery
+    notes: Fresh main 9d/open-PR GET and actual 48084288432/1 success/deployment 8381493160, independent TLS/recovery
       and actual anonymous browser receipts verified. This containing docs-only revision is null; no broad issue
       or ADR acceptance is inferred.
   parallel_changes:
@@ -106,21 +106,21 @@ review:
   reviewed_at: '2026-12-08T14:51:47.094691+00:00'
   reviewed_by: Codex
   evidence:
-  - command: Actual main publisher48084288432/1 and deployment8381493160
+  - command: Actual main publisher 48084288432/1 and deployment 8381493160
     outcome: passed
     observed_at: '2026-12-08T14:51:47.094691+00:00'
-    notes: All prepare/deploy steps succeed. Source9d/selection740e/publication030b, verified/recovery/evidence/Pages
+    notes: All prepare/deploy steps succeed. Source 9d / selection 740e / publication 030b, verified/recovery/evidence/Pages
       artifacts and ordered predeploy recovery are independently bound.
   - command: Independent same-run handoff, native recovery/live receipt and canonical TLS inventory
     outcome: passed
     observed_at: '2026-12-08T14:51:47.094691+00:00'
-    notes: 52 producer HTTP content files plus publication53unique;53producer inventory includes empty local marker.
-      Pages tar53 exact served files. Native live receipt e26f verified14:41:41Z. Old44inventory and prior0fc
-      recovery pass, retained through2027-03-08; no restore exercise.
+    notes: 52 producer HTTP content files plus publication total 53 unique files; the 53-file producer inventory includes the empty local marker.
+      Pages tar contains 53 exact served files. Native live receipt e26f verified at 14:41:41Z. Old 44-file inventory and prior 0fc
+      recovery pass, retained through 2027-03-08; no restore exercise.
   - command: Actual anonymous normal-TLS browser and bounded settled consumer followup
     outcome: passed
     observed_at: '2026-12-08T14:51:47.094691+00:00'
-    notes: 5groups/6layouts,40HTML, charts/icons/theme/context/mobileRTL/noJS and4realSanityquestions; zero primary
+    notes: 5 groups / 6 layouts, 40 HTML documents, charts/icons/theme/context/mobile/RTL/noJS and 4 real Sanity questions; zero primary
       app/network errors. Human state not-reviewed/absent. No live cross-repository return roundtrip established.
   - command: Docs-only protected operational bytes, whitespace and strict continuity
     outcome: passed
@@ -158,19 +158,19 @@ Retain precise actual publication/recovery/UI evidence and a bounded next action
 
 ## State snapshot
 
-Observed main/publisher source `9d38309d5a3d5eff263779e70a2adf5fec245ee3` deployed the current030b publication. The containing docs-only revision is deliberately null. Native receipt verified at14:41:41Z; later independent TLS/browser observations retain their own clocks.
+Observed main/publisher source `9d38309d5a3d5eff263779e70a2adf5fec245ee3` deployed the current 030b publication. The containing docs-only revision is deliberately null. Native receipt verified at 14:41:41Z; later independent TLS/browser observations retain their own clocks.
 
 ## Completed and material changes
 
-The actual final25be/fcf export traversed review480803, prepare-only480827 and publish480842. Deployment8381493160 succeeded, current53servedfiles match and full prior0fc recovery is retained. The prepublication packet67af remains unchanged.
+The actual final 25be/fcf export traversed review 480803, prepare-only 480827 and publish 480842. Deployment 8381493160 succeeded, current 53 served files match and full prior 0fc recovery is retained. The prepublication packet 67af remains unchanged.
 
 ## Validation and review evidence
 
-See [bounded live proof](docs/reviews/2026-12-08-current-publication-live.json). Actual artifact/runtime/source/order/native/normal-TLS and anonymous browser evidence pass. Inventory53/retainedsite54/Pages53/uniqueHTTP53 have explicitly different contents; the empty marker is local.
+See [bounded live proof](docs/reviews/2026-12-08-current-publication-live.json). Actual artifact/runtime/source/order/native/normal-TLS and anonymous browser evidence pass. Inventory 53 / retained site 54 / Pages 53 / unique HTTP 53 have explicitly different contents; the empty marker is local.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Recovery is retained but not restored in a drill. Current30 navigation, one partial Core repository, three-repository partial authored audit and eight-owner unratified architecture assessment are distinct. Full consumer/fleet/private/release/AT/performance and broad parent acceptance remain open.
+Recovery is retained but not restored in a drill. Current 30 navigation, one partial Core repository, three-repository partial authored audit and eight-owner unratified architecture assessment are distinct. Full consumer/fleet/private/release/AT/performance and broad parent acceptance remain open.
 
 ## Next dependency-ready work
 
@@ -178,7 +178,7 @@ Review the live overview, authored Audit/Sanity and four real architecture quest
 
 ## Parallel changes and reconciliation
 
-PR87 owns the operational selector; website27 owns compositor/export; Relay152 owns separate real Compare evidence; organization35/28 own the authored reports. No broad parent is closed by this evidence handoff.
+PR 87 owns the operational selector; website 27 owns compositor/export; Relay 152 owns separate real Compare evidence; organization 35/28 own the authored reports. No broad parent is closed by this evidence handoff.
 
 ## Privacy and redaction
 
