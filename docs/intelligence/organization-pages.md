@@ -11,6 +11,50 @@ live verification. ADR-0006 and Hygiene ADR-0020 remain proposed with null
 approval. Explicit repository-owner publication authorization and a manual
 publish dispatch are separate from those human decision records.
 
+## Current live publication — 2026-12-08
+
+[Organization Intelligence](https://egohygiene.github.io/.github/intelligence/),
+[Audits](https://egohygiene.github.io/.github/audits/) and
+[Sanity](https://egohygiene.github.io/.github/sanity/) are now served by the
+actual enriched publication. [Publisher48084288432/1](https://github.com/egohygiene/.github/actions/runs/48084288432)
+at `9d38309d5a3d5eff263779e70a2adf5fec245ee3` succeeded through every prepare
+and deploy step; deployment `8381493160` succeeded. The public publication
+SHA256 is `030b49198c53f5add097e086dd06fcb4db183bb01667c1b0cd09bc1ee50d69a3`.
+The separate prepare-only run48082728337 succeeded with deployment skipped.
+
+The original53 producer inventory files include an empty `.nojekyll` marker.
+The verified handoff retains54 site files including that marker and separate
+consumer publication metadata. The official pinned Pages packager emits53
+served files:52 producer content files plus the publication record. The marker
+is verified locally; neither tar inclusion nor an HTTP200 response is claimed.
+Independent normal-TLS reads matched every52 producer content file and the
+publication record, including40 HTML documents; before/after publication reads
+were stable. The native live receipt verified at14:41:41Z and has SHA256
+`e26f648d4ec19f43c4ac7060a756010b60763c4501cf39a5008287a4f06a8217`.
+
+Before packaging/deployment, the workflow captured and retained the complete
+prior `0fcf249a` publication. Recovery artifact16178171637 retains44 old producer
+inventory files (43 served content files plus the empty marker), the prior
+publication and recovery metadata. It expires2027-03-08T14:40:53Z. Exact old
+bytes and the native recovery check passed; a restore was not exercised.
+
+Actual anonymous HTTPS browser checks used no interception or TLS waiver.
+Charts, the current30 directory, approved icons, theme modes, keyboard module
+context, mobile/RTL200percent and no-JavaScript evidence passed without primary
+page/console/request/HTTP errors. Four real Sanity questions are visible with
+not-reviewed/absent human disposition. A bounded settled Identity observation
+did not establish a live cross-repository return roundtrip; the initial unsettled
+transition is not a consumer-control defect claim.
+
+The selected clocks remain unchanged: partial Core13:34:35Z, authored Audit and
+Sanity14:05:24Z, export evaluation14:08:34Z. Publication does not make the one
+Core row into30 models or ratify the partial three-repository audit/eight-owner
+architecture assessment. The selected fleet Compare remains separate from the
+real repository Compare artifact/preview. See the
+[bounded live/recovery proof](../reviews/2026-12-08-current-publication-live.json).
+The source packet and declaration below retain their dated prepublication
+assessment; actual delivery is recorded by this separate provider evidence.
+
 ## Reviewed selection and owner sources
 
 The checked-in [selection](../../publication/organization-intelligence-selection.json)
