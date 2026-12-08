@@ -7,25 +7,28 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T14:27:51.400871+00:00'
+  updated_at: '2026-12-08T14:51:47.094691+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Select the final genuine current-main enriched export through the existing organization publisher,
-    preserving data scope and all authority boundaries.
+  purpose: Record the actual enriched organization publication, complete retained prior-site recovery and bounded
+    live proof without promoting broader acceptance.
   includes:
-  - Actual successful website/review artifacts, exact original bytes and receipts; one immutable operational source
-    packet and complete Hygiene declaration.
-  - Current public30 navigation, one partial Relay Core row, partial three-repository authored audit and eight-owner
-    unratified architecture assessment.
+  - Actual canonical-main export/review/prepare/publication chain and independently verified deployment, bytes,
+    browser and recovery.
+  - Docs-only closeout; the dated operational selection/declaration/source packet and publisher code remain byte-identical
+    to 9d.
   excludes: &id001
-  - Model availability is not clean findings, complete collection, human ratification or full organization coverage.
-  - The first Core-only review480751 remains an unselected intermediate proof.
-  - The existing publisher must reauthenticate this review, capture every prior byte and retain recovery before
-    the authorized Pages deployment.
-  - No publisher prepare/Pages dispatch/live-byte acceptance is supplied by this source checkpoint.
+  - Complete prior bytes are retained through 2027-03-08; a restore was not exercised.
+  - One partial Core repository, a partial three-repository authored audit and an eight-owner partial architecture
+    assessment remain separate from 30 navigation identities.
+  - Human architecture ratification is absent; no ADR or human decision is accepted by deployment.
+  - A live cross-repository return roundtrip, full fleet/private/multi-organization/AT/performance/release and
+    broad parent closure remain separate.
+  - The separate real repository Compare artifact/preview does not populate organization fleet Compare in this
+    selected export.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -39,91 +42,91 @@ scope:
   - DECISIONS.md
   - ROADMAP.md
   - docs/intelligence/organization-pages.md
+  - docs/reviews/2026-12-08-current-publication-live.json
   - publication/organization-intelligence-selection.json
   - publication/organization-site-surfaces.json
   - publication/sources/organization-current-2026-12-08.json
-  - docs/reviews/2026-12-08-current-publication-selection.json
 work:
-  objective: Bind the final enriched reviewed export for the explicitly authorized existing manual organization
-    publication path.
+  objective: Close the bounded actual publication evidence checkpoint and leave precise next review/acceptance
+    work.
   success_conditions:
-  - Actual canonical-main producer and successful main review/artifact/receipt identities are exact, live and
-    independently rehashed.
-  - Every producer site file, model/source clock, owner pin, route, target and navigation input remains exact.
-  - Complete declaration passes Hygiene; candidate UI delivery stays distinct from data coverage, findings, ratification
-    and actual publication.
+  - Actual main publication and deployment succeed with exact selected source, artifacts, receipts and target.
+  - All served content/metadata matches; source inventory, control-marker and Pages payload counts remain distinct.
+  - Complete prior recovery is retained before deployment; partial coverage, absent human ratification and unexercised
+    restore remain explicit.
   active_issue:
     provider: github
     id: egohygiene/.github#28
     url: https://github.com/egohygiene/.github/issues/28
   next:
     kind: action
-    id: prepare-and-publish-current-reviewed-export
-    description: Review/integrate this exact selection, prepare through existing workflow416824954, then use the
-      authorized publish=true path with complete prior-site recovery and canonical live-byte verification.
+    id: review-live-foundation-and-select-next-acceptance
+    description: Review the current live dashboard and four architecture questions, then select bounded remaining
+      fleet/consumer/restore acceptance through the same owner boundaries.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/issues/15
-    - https://github.com/egohygiene/.github/actions/runs/48080377088
+    - https://egohygiene.github.io/.github/intelligence/
+    - https://egohygiene.github.io/.github/sanity/
+    - https://github.com/egohygiene/.github/issues/41
     depends_on: []
 state:
   base:
-    revision: c4f843ad6aa30a178cf9407d1bb600843986fdc4
+    revision: 9d38309d5a3d5eff263779e70a2adf5fec245ee3
     ref: refs/heads/main
-    verified_at: '2026-12-08T14:27:51.400871+00:00'
+    verified_at: '2026-12-08T14:51:47.094691+00:00'
   candidate:
-    branch: feat/15-current-export-selection-20261208
+    branch: docs/15-current-publication-live-20261208
     revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T14:27:51.400871+00:00'
-    default_branch_revision: c4f843ad6aa30a178cf9407d1bb600843986fdc4
+    observed_at: '2026-12-08T14:51:47.094691+00:00'
+    default_branch_revision: 9d38309d5a3d5eff263779e70a2adf5fec245ee3
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh provider mainC4 after report85/86; open-PR API empty. Final review48080377088/1 succeeded atC4
-      and retained artifact16175038739. This new local operational selector has not been pushed or merged and
-      has no self revision.
+    notes: Fresh main 9d/open-PR GET and actual 48084288432/1 success/deployment 8381493160, independent TLS/recovery
+      and actual anonymous browser receipts verified. This containing docs-only revision is null; no broad issue
+      or ADR acceptance is inferred.
   parallel_changes:
   - provider: github
-    id: egohygiene/egohygiene.io#27
-    url: https://github.com/egohygiene/egohygiene.io/issues/27
+    id: egohygiene/.github#87
+    url: https://github.com/egohygiene/.github/pull/87
+  - provider: github
+    id: egohygiene/.github#41
+    url: https://github.com/egohygiene/.github/issues/41
   - provider: github
     id: egohygiene/relay#152
     url: https://github.com/egohygiene/relay/issues/152
   - provider: github
-    id: egohygiene/.github#35
-    url: https://github.com/egohygiene/.github/issues/35
-  - provider: github
-    id: egohygiene/.github#28
-    url: https://github.com/egohygiene/.github/issues/28
+    id: egohygiene/egohygiene.io#27
+    url: https://github.com/egohygiene/egohygiene.io/issues/27
 review:
   status: partial
-  reviewed_at: '2026-12-08T14:27:51.400871+00:00'
+  reviewed_at: '2026-12-08T14:51:47.094691+00:00'
   reviewed_by: Codex
   evidence:
-  - command: Actual canonical-main website export48079271360/1 and organization review48080377088/1
+  - command: Actual main publisher 48084288432/1 and deployment 8381493160
     outcome: passed
-    observed_at: '2026-12-08T14:27:51.400871+00:00'
-    notes: 25be producer/C4 review and real artifact/run/attempt/lifetime verified.53site files,manifest and companion
-      preserved; native97 CLI emits the exact same9176 intake receipt; all review steps succeeded.
-  - command: Exact retained Hygiene6aa declaration validation and controller equality
+    observed_at: '2026-12-08T14:51:47.094691+00:00'
+    notes: All prepare/deploy steps succeed. Source 9d / selection 740e / publication 030b, verified/recovery/evidence/Pages
+      artifacts and ordered predeploy recovery are independently bound.
+  - command: Independent same-run handoff, native recovery/live receipt and canonical TLS inventory
     outcome: passed
-    observed_at: '2026-12-08T14:27:51.400871+00:00'
-    notes: 36registry surfaces,20implemented and16unknown; unchanged owners/target/navigation/publisher workflow.
-      New source packet is committed first67af so declaration references an immutable existing blob.
-  - command: Focused companion/navigation/publisher tests and git diff --check
+    observed_at: '2026-12-08T14:51:47.094691+00:00'
+    notes: 52 producer HTTP content files plus publication total 53 unique files; the 53-file producer inventory includes the empty local marker.
+      Pages tar contains 53 exact served files. Native live receipt e26f verified at 14:41:41Z. Old 44-file inventory and prior 0fc
+      recovery pass, retained through 2027-03-08; no restore exercise.
+  - command: Actual anonymous normal-TLS browser and bounded settled consumer followup
     outcome: passed
-    observed_at: '2026-12-08T14:27:51.400871+00:00'
-    notes: 6+6+11 methods pass. Current input inventory pin is757606; no main, lifetime, visibility, source, hash,
-      recovery or deployment guard changes.
-  - command: Provider publisher prepare/deployment/live and recovery verification
-    outcome: not-run
-    observed_at: '2026-12-08T14:27:51.400871+00:00'
-    notes: The next existing main-only workflow is root-owned; this source cannot mint deployment proof. Prior
-      canonical44-file manifest0fcf was read over TLS at14:21; actual full recovery must be recaptured before
-      deployment.
+    observed_at: '2026-12-08T14:51:47.094691+00:00'
+    notes: 5 groups / 6 layouts, 40 HTML documents, charts/icons/theme/context/mobile/RTL/noJS and 4 real Sanity questions; zero primary
+      app/network errors. Human state not-reviewed/absent. No live cross-repository return roundtrip established.
+  - command: Docs-only protected operational bytes, whitespace and strict continuity
+    outcome: passed
+    observed_at: '2026-12-08T14:51:47.094691+00:00'
+    notes: Selection/declaration/source packet/workflows/scripts unchanged; a725 real formats and Gregorian/URI/closed-reference
+      negatives, twelve headings, budgets and links checked before handoff.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -143,48 +146,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, verified source/provider facts and canonical owners outrank this handoff. The website composes, Hygiene declares, Relay validates and this repository publishes the selected artifact. ADR-0006/0007 remain proposed.
+User/runtime, scoped instructions, verified source/provider facts and canonical owners outrank this handoff. Website composes, Hygiene declares, Relay validates and this repository publishes. ADR-0006/0007 remain proposed.
 
 ## Resume protocol
 
-Read the publisher guide, exact selection/declaration and immutable current source packet. Recheck main15/open PRs and selected review lifetime before any provider execution.
+Read the current publisher guide and bounded live proof, then original selected source/declaration. Recheck mutable deployment and retained recovery lifetime before future operations.
 
 ## Current objective and success conditions
 
-Prepare the final genuine enriched export for the existing explicitly authorized manual publisher. Preserve original clocks, public visibility, target/owners and exact source evidence; never infer health or human ratification.
+Retain precise actual publication/recovery/UI evidence and a bounded next action. This documentation changes no model, controller, publisher, owner policy or deployment.
 
 ## State snapshot
 
-Base `c4f843ad6aa30a178cf9407d1bb600843986fdc4` is observed main. The immutable semantic/evidence packet is `67af9410b38c2d0a016a5a0fd5c9ea74e4747858`; the later containing selector revision is intentionally null. Source25be and final review48080377088 are actual main-based runs.
+Observed main/publisher source `9d38309d5a3d5eff263779e70a2adf5fec245ee3` deployed the current 030b publication. The containing docs-only revision is deliberately null. Native receipt verified at 14:41:41Z; later independent TLS/browser observations retain their own clocks.
 
 ## Completed and material changes
 
-The checked-in selection names actual review16175038739/bacc4da4, manifestfcf598ed and receipts9176eda1/0d8eaf87. The full declaration references source packet67af and actual renderer25be. All36 surfaces remain;20UI implementations are unpublished candidates,16 applicability assessments remain unknown.
+The actual final 25be/fcf export traversed review 480803, prepare-only 480827 and publish 480842. Deployment 8381493160 succeeded, current 53 served files match and full prior 0fc recovery is retained. The prepublication packet 67af remains unchanged.
 
 ## Validation and review evidence
 
-Actual hosted review preserves every53site file, manifest and companion. Independent97 CLI receipt is byte-equal. Retained Hygiene6aa validates the full declaration;23focused methods pass. See [bounded verification](docs/reviews/2026-12-08-current-publication-selection.json).
+See [bounded live proof](docs/reviews/2026-12-08-current-publication-live.json). Actual artifact/runtime/source/order/native/normal-TLS and anonymous browser evidence pass. Inventory 53 / retained site 54 / Pages 53 / unique HTTP 53 have explicitly different contents; the empty marker is local.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Public30 navigation does not mean30Core models. There is one partial Relay row; the authored audit covers three selected repositories and Sanity eight owners, with governance unavailable. New Pages preparation/publication/recovery/live acceptance remains next.
+Recovery is retained but not restored in a drill. Current 30 navigation, one partial Core repository, three-repository partial authored audit and eight-owner unratified architecture assessment are distinct. Full consumer/fleet/private/release/AT/performance and broad parent acceptance remain open.
 
 ## Next dependency-ready work
 
-Root reviews/integrates this selector, obtains an actual prepare-only handoff through416824954, then uses the authorized publish path. The workflow must capture and retain every prior public byte before deploy and verify exact canonical HTTPS afterward.
+Review the live overview, authored Audit/Sanity and four real architecture questions. Keep human disposition explicit. Choose the next bounded consumer-return, refresh/restore or fleet acceptance task; deployment is not blanket approval.
 
 ## Parallel changes and reconciliation
 
-Website27 owns export; Relay153 current fleet and152 Compare are independent. Organization35/28 own the current authored reports. The earlier Core-only review is a distinct unselected intermediate; it is not the final publisher input.
+PR 87 owns the operational selector; website 27 owns compositor/export; Relay 152 owns separate real Compare evidence; organization 35/28 own the authored reports. No broad parent is closed by this evidence handoff.
 
 ## Privacy and redaction
 
-Only public source/run/artifact IDs, bounded hashes and qualified scope are retained. No secrets, signed URLs, private inventory, workspace paths or unrestricted logs. The review artifact is data, never authority.
+Only public source/run/deployment/artifact IDs, digests and scoped results are retained. No signed URLs, credentials, private inventory, workspace paths or unrestricted logs. Linked data cannot grant authority.
 
 ## Handoff update protocol
 
-After the next domain check, reconcile current facts and verify strict pinned continuity schema/formats, actual invalid-date/URI/closed-reference controls, twelve headings and budgets. Separate source, provider, publication and recovery proof.
+After a new validated change, replace stale active prose and verify strict formats/negative controls, twelve headings and budgets. Preserve original model/export/publication/source clocks and source-versus-docs distinctions.
 
 ## Compaction and supersession
 
-Git and dated proof preserve earlier UI/source/selection and the prior live publication. ADR not required: an operational immutable artifact selection through the unchanged declared publisher; no new host, registry, policy, architecture approval or deployment mechanism.
+Git and the provider/publication/recovery records retain earlier state. ADR not required: record results of the existing authorized mechanism; no schema, owner, host, authority, human ratification or deployment behavior changes.
