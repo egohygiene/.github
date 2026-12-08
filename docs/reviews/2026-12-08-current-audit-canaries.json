@@ -1,0 +1,123 @@
+{
+  "scope": "New partial authored source audit and actual local native normalization; no provider/upload/publication claim",
+  "functional_revision": "f9271b4f4a8a707e7ab09f5c33b594628d1eb690",
+  "audit_owner_revision": "74490907bf3979ac45594d97fb1bb5fa7071346d",
+  "audit_owner_helper_sha256": "a700d9469cae02e9f929bc076cfb37940f3c64349380c0142efe94a7a83e0b85",
+  "profile": "contract-drift@1.0.0",
+  "report": {
+    "report_path": "audits/organization-intelligence-boundaries-20261208T133356Z.md",
+    "report_sha256": "6ed655e853c7afab2152c28cc42f8a981ae8af94dd7442fda11b6788a88749aa",
+    "sidecar_path": "audits/organization-intelligence-boundaries-20261208T133356Z.json",
+    "sidecar_sha256": "50fcdc07b5f55dfe9755d1d0fbc83330ad59904c37b0386d16470d992a1b7097",
+    "execution_record_path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+    "execution_record_sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+    "started_at": "2026-12-08T13:33:56Z",
+    "completed_at": "2026-12-08T13:39:50Z"
+  },
+  "source_revisions": {
+    "egohygiene/.github": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+    "egohygiene/egohygiene.io": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+    "egohygiene/relay": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9"
+  },
+  "findings": {
+    "total": 3,
+    "positive": 2,
+    "maintenance_risk": 1,
+    "auto_created_issues": 0
+  },
+  "native_controls": {
+    "organization_navigation": 6,
+    "organization_publication": 11,
+    "relay_static_intake": 25,
+    "website_acquisition": 14,
+    "total": 56
+  },
+  "report_validation": {
+    "native_owner": "passed",
+    "jsonschema_with_formats": "passed",
+    "canonical_markdown_bytes_match": true,
+    "negative_controls": [
+      {
+        "case": "invalid-calendar",
+        "rejected": true
+      },
+      {
+        "case": "wrong-registry",
+        "rejected": true
+      },
+      {
+        "case": "nonpublic-scope",
+        "rejected": true
+      }
+    ]
+  },
+  "local_typed_feed": {
+    "status": "passed",
+    "scope": "Actual local Git-only native typed-feed execution; not provider upload or publication",
+    "native_relay_source": "5d27be5ce1599df883e31f14cd894eb18622c18c",
+    "consumer_source": "f9271b4f4a8a707e7ab09f5c33b594628d1eb690",
+    "as_of": "2026-12-08T13:41:29Z",
+    "audit_report_id": "organization-intelligence-boundaries-20261208t133356z",
+    "audit_count": 1,
+    "finding_count": 3,
+    "source_canaries": 3,
+    "projection_rows": 1,
+    "completion": "partial",
+    "freshness": "current",
+    "original_completed_at": "2026-12-08T13:39:50Z",
+    "revision_status": "different",
+    "command_states": {
+      "failure": 0,
+      "not_run": 0,
+      "success": 5,
+      "unavailable": 0,
+      "unsupported": 0
+    },
+    "files": {
+      "fleet-audits.json": {
+        "sha256": "3f78a2f3e918b4d3fb0f68d97149a295577707174da5b778393f287bda302c04",
+        "size_bytes": 33121
+      },
+      "fleet-sanity.json": {
+        "sha256": "5a3a80832b68f2da72fef394ec1afa016044ceab0e19125175ebedde257f50b9",
+        "size_bytes": 152776
+      },
+      "repository-audits.json": {
+        "sha256": "ab29c7ef695a282bdc9a3731d77e4da28c281a63bddf4ccb89fce4f3db1a0211",
+        "size_bytes": 27591
+      },
+      "repository-sanity.json": {
+        "sha256": "2eba7603e5ea1533888bdd00850cdf6ac0b231d175b6b60e8eb14c85b536b75d",
+        "size_bytes": 138008
+      },
+      "review-feed-receipt.json": {
+        "sha256": "175b99a418caca04d3b72c060a87e6a3a247000636b71f679a6639825a49a39e",
+        "size_bytes": 5709
+      }
+    },
+    "selected_reports": [
+      {
+        "domain": "audits",
+        "expected_sha256": "50fcdc07b5f55dfe9755d1d0fbc83330ad59904c37b0386d16470d992a1b7097",
+        "path": "audits/organization-intelligence-boundaries-20261208T133356Z.json",
+        "sha256": "50fcdc07b5f55dfe9755d1d0fbc83330ad59904c37b0386d16470d992a1b7097",
+        "state": "provided"
+      },
+      {
+        "domain": "sanity",
+        "expected_sha256": "87128a2a27e4f7b1611b4b62712175ec2d087f4610436d8d9716d49ece72d80d",
+        "path": "audits/organization-source-sanity-20261113T022735Z.sanity.json",
+        "sha256": "87128a2a27e4f7b1611b4b62712175ec2d087f4610436d8d9716d49ece72d80d",
+        "state": "provided"
+      }
+    ],
+    "sanity_state": "Historical predecessor remains selected locally until root combines the separately authored new Sanity sidecar; no fresh Sanity claim."
+  },
+  "boundaries": [
+    "One explicit organization projection row from three public source canaries; not three independent audits.",
+    "Aether skill/data interface remains draft; no human architecture ratification or conformance score.",
+    "Original source/report/model/transport/publication clocks remain independent.",
+    "Native Audit report freshness policy2592000 seconds and website retained-artifact/model policy86400 seconds are unchanged.",
+    "Root must combine the separately authored new Sanity selector, integrate current main and produce a new real canonical-main canary artifact."
+  ]
+}

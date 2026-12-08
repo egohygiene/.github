@@ -7,26 +7,23 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T13:35:02.040299+00:00'
+  updated_at: '2026-12-08T13:49:43Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Align the existing retained-model companion verifier with the reviewed current30 controller inventory
-    before actual hosted review/publication.
+  purpose: Refresh one organization-owned contract-drift audit through existing Aether and native typed-feed contracts.
   includes:
-  - Exact current30 inventory pin only, synthetic full companion/isolated CLI regression and existing navigation/publisher
-    boundary checks.
-  - Keep original publisher selection, target, owner hashes, declaration and all clocks unchanged until a new
-    real hosted review artifact is selected.
+  - New immutable report/sidecar and sanitized source/execution record for three explicit public source canaries.
+  - Audit-only committed selector, actual local native model proof, strict report validation and precise integration
+    handoff.
+  - Reconcile only continuity with merged publisher guard84; all other tracked blobs retain the exact reviewed source
+    union.
   excludes: &id001
-  - The positive companion is a synthetic binder control; no provider run, uploaded artifact, new selected export
-    or live publication is established here.
-  - Canonical-main export/companion review, exact selection, preparation, publication and live recovery remain
-    distinct authorized pipeline steps.
-  - Source alignment does not accept proposed ADRs, add authority, refresh model clocks or close the broader organization
-    acceptance.
+  - No new engine, registry, normalizer, browser report parser, automated issue creation or human ratification.
+  - No provider dispatch, upload, publication, deployment, GitHub merge or broad CI claim by this checkpoint.
+  - Full organization audit coverage, canonical-main artifact and live/recovery acceptance stay separately owned.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -36,93 +33,95 @@ scope:
   canonical_sources:
   - AGENTS.md
   - ARCHITECTURE.md
-  - SYSTEM.md
-  - DECISIONS.md
-  - ROADMAP.md
-  - docs/intelligence/organization-pages.md
-  - publication/organization-intelligence-selection.json
-  - scripts/verify_intelligence_model_selection.py
-  - docs/reviews/2026-12-08-model-selection-inventory.json
+  - docs/issue-routing.md
+  - docs/intelligence/current-audit-canaries.md
+  - docs/reviews/2026-12-08-current-audit-canaries.json
+  - audits/organization-intelligence-boundaries-20261208T133356Z.md
+  - audits/organization-intelligence-boundaries-20261208T133356Z.json
+  - .config/repository-intelligence/review-plan.json
+  - .github/workflows/repository-intelligence-canary.yml
 work:
-  objective: Remove the reproduced stale inventory-pin rejection without weakening any retained-model companion
-    or publication guard.
+  objective: Supply a genuinely new partial authored Audit without retiming historical data or copying native normalization.
   success_conditions:
-  - The exact merged public30 inventory admits valid companion provenance, including newly admitted public sources.
-  - Old or unknown inventory tuples, altered source bytes, nonpublic/protected inputs and crossed producer/digests
-    fail before output.
-  - Existing navigation and publisher controls pass; workflow, selected old artifact, owner/target and lifetime/main-only
-    boundaries remain unchanged.
+  - Exact public source subjects, profile/owner pins and source/command evidence are explicit.
+  - Report and sidecar validate; local Git-only normalization emits one current partial report with three findings.
+  - Canonical-main production and publication remain downstream, with separately authored Sanity joined by root.
+  - Current main publisher inventory guard84 and frozen Audit report bytes remain exact through local integration.
   active_issue:
     provider: github
-    id: egohygiene/.github#15
-    url: https://github.com/egohygiene/.github/issues/15
+    id: egohygiene/.github#35
+    url: https://github.com/egohygiene/.github/issues/35
   next:
     kind: action
-    id: review-current-companion-pin-then-bind-hosted-export
-    description: Review and integrate the exact trusted-inventory pin fix, then bind the actual new canonical-main
-      website export and companion through the existing manual organization review.
+    id: integrate-current-report-pair-and-run-canonical-canary
+    description: Combine new Audit and Sanity selectors with current main, obtain the real existing canary artifact,
+      then pass exact provider bindings to the website and organization publisher.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/issues/15
+    - https://github.com/egohygiene/.github/issues/35
+    - https://github.com/egohygiene/.github/issues/28
     - https://github.com/egohygiene/egohygiene.io/issues/27
     depends_on: []
 state:
   base:
-    revision: 03eefc75ab9b7f761390a7d7418eefb040a28455
+    revision: efc8eea9068be081a6b9254e3c640c95b66221c7
     ref: refs/heads/main
-    verified_at: '2026-12-08T13:35:02.040299+00:00'
+    verified_at: '2026-12-08T13:48:50Z'
   candidate:
-    branch: feat/15-current-publication-20261208
-    revision: 03b4f86bc2d254fecbbae26a43f68a4d7f538d44
+    branch: feat/35-current-audit-canaries-20261208
+    revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T13:35:02.040299+00:00'
-    default_branch_revision: 03eefc75ab9b7f761390a7d7418eefb040a28455
+    observed_at: '2026-12-08T13:48:50Z'
+    default_branch_revision: efc8eea9068be081a6b9254e3c640c95b66221c7
     issue_state: open
     pull_request_state: not-applicable
-    notes: 'Fresh provider GET: public main03eefc7; issue15 open; open pull-request API empty at observation.
-      This local functional03b fix has not been pushed and no new source selection or provider operation is claimed.'
+    notes: 'Fresh remote main/issue35/branch-PR readback: mainefc8 contains publisher guard84; issue35 open and
+      no PR for this branch. The authored report still assesses03eef/7c5/a629. This local integration has not been
+      pushed or merged and cannot name its containing revision.'
   parallel_changes:
+  - provider: github
+    id: egohygiene/.github#84
+    url: https://github.com/egohygiene/.github/pull/84
+  - provider: github
+    id: egohygiene/.github#28
+    url: https://github.com/egohygiene/.github/issues/28
   - provider: github
     id: egohygiene/egohygiene.io#27
     url: https://github.com/egohygiene/egohygiene.io/issues/27
   - provider: github
     id: egohygiene/relay#153
     url: https://github.com/egohygiene/relay/issues/153
-  - provider: github
-    id: egohygiene/.github#35
-    url: https://github.com/egohygiene/.github/issues/35
-  - provider: github
-    id: egohygiene/.github#28
-    url: https://github.com/egohygiene/.github/issues/28
 review:
   status: partial
-  reviewed_at: '2026-12-08T13:35:02.040299+00:00'
+  reviewed_at: '2026-12-08T13:49:43Z'
   reviewed_by: Codex
   evidence:
-  - command: Direct current-main companion public_names reproduction
+  - command: Four scoped native-control suites on immutable public source canaries
     outcome: passed
-    observed_at: '2026-12-08T13:35:02.040299+00:00'
-    notes: Old c4e41 pin rejected the exact already merged757606 public30 inventory before output; the source
-      mismatch is reproduced, not inferred.
-  - command: python -m unittest discover -s tests -p test_verify_intelligence_model_selection.py
+    observed_at: '2026-12-08T13:34:00Z'
+    notes: 6+11 organization,25 Relay and14 website methods:56 passed; not whole CI.
+  - command: Exact Aether744 report helper and strict schema/formats with native negative controls
     outcome: passed
-    observed_at: '2026-12-08T13:35:02.040299+00:00'
-    notes: Six methods include actual Python-I CLI synthetic companion,30 public sources, current-only source,
-      old/unknown pins, modified bytes, nonpublic-before-provenance, protected/unlisted producers and crossed
-      bindings with no output.
-  - command: python -m unittest focused navigation and existing publisher suites; git diff --check
+    observed_at: '2026-12-08T13:44:28Z'
+    notes: Canonical Markdown hash, typed sidecar, calendar/registry/nonpublic controls passed; draft lifecycle
+      unchanged.
+  - command: Exact Relay5d27 Git-only typed feed on functionalf927 consumer
     outcome: passed
-    observed_at: '2026-12-08T13:35:02.040299+00:00'
-    notes: Six navigation plus11 publisher methods pass;23 focused methods total. Only the exact helper inventory
-      pin and its regression source change; current selection and workflows remain untouched.
-  - command: Actual new hosted export/companion review and publisher execution
+    observed_at: '2026-12-08T13:41:29Z'
+    notes: Five files; one current partial Audit/three findings/three source canaries; report completion13:39:50
+      and different source context retained.
+  - command: Canonical-main provider artifact and live publication/recovery
     outcome: not-run
-    observed_at: '2026-12-08T13:35:02.040299+00:00'
-    notes: Await exact genuine canonical-main fleet and website artifacts; this source checkpoint cannot mint
-      their provider identities, receipts or publication.
+    observed_at: '2026-12-08T13:44:28Z'
+    notes: Root owns the real subsequent dispatch, source integration and provider/host proof.
+  - command: Exact three-way source-union and immutable Audit hash verification
+    outcome: passed
+    observed_at: '2026-12-08T13:49:43Z'
+    notes: 218 non-continuity blobs equal the reviewed Audit/current-main union; only root continuity is resolved.
+      Report MD/JSON/execution record and Audit-only plan bytes retain their original values.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -138,52 +137,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# .github continuity
+# Organization Audit continuity
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, verified live/source facts and canonical owners outrank this checkpoint. The existing controller owns its public producer inventory; Relay owns native export intake and Hygiene owns the declaration. ADR-0006/0007 remain proposed.
+User/runtime and scoped repository instructions outrank this handoff. Aether owns the authored audit model, Observatory native projection, Relay transport and the organization publisher; this file grants no authority.
 
 ## Resume protocol
 
-Read the existing publisher guide, selection and exact inventory proof. Refresh main/issue15/open PRs; compare functional03b against the verified03eefc7 base before integrating.
+Read the current Audit guide/proof and original report; recheck current main, issue35, the plan and parallel source before integrating.
 
 ## Current objective and success conditions
 
-Admit the exact reviewed current30 inventory in the existing companion verifier. Preserve public-first filtering, hashes, producer/model/clock bindings and every existing provider/publication boundary.
+Deliver one new partial contract-drift assessment over explicit public sources, with two positive observations and one maintenance risk, without inventing whole-fleet coverage.
 
 ## State snapshot
 
-Base `03eefc75ab9b7f761390a7d7418eefb040a28455` is observed main after the prior17 PR integrations. Functional `03b4f86bc2d254fecbbae26a43f68a4d7f538d44` is the local verifier repair. This metadata handoff is a later change; no own revision or PR is fabricated.
+Functional sourcef927 selects the frozen new Audit records. This candidate locally integrates mainefc8/publisher guard84, preserving its code and every immutable Audit byte. No PR exists at13:48 readback; containing merge revision remains null.
 
 ## Completed and material changes
 
-The helper retained c4e41 after the already reviewed source inventory changed to757606 in the merged directory source. The exact pin is aligned; no candidate can supply an allowlist. The [bounded source proof](docs/reviews/2026-12-08-model-selection-inventory.json) records before/after and explicit synthetic controls.
+New immutable report and typed sidecar retain exact source, profile, findings and original clocks. The plan changes only its Audit selector. The guide and bounded proof explain projection counts and independent age policies. Only continuity required semantic reconciliation against current main; all other blobs are the exact reviewed union.
 
 ## Validation and review evidence
 
-Six new companion methods, including actual isolated CLI, plus six navigation and eleven publisher methods pass. The current-only Ethics producer is a synthetic positive binder fixture, not a claim that Ethics emitted a real model. Rejection paths write no verified output.
+56 scoped native-control cases passed. Exact Aether helper/schema/Markdown binding and three negative controls pass. Actual Relay5d27 local Git normalization produces one partial Audit with three findings; no provider identities are manufactured.
 
 ## Blockers, risks, unknowns, and deferred work
 
-New genuine canonical-main artifacts remain the next pipeline dependency. No actual selection, native hosted review, publisher preparation, Pages upload, live-byte verification or exercised restore has occurred in this source repair.
+Sanity in this branch is still the historical predecessor until root combines the separately authored new sidecar. Local current-main integration is complete; root push/merge and actual hosted canary/export/publication/recovery remain required. Broad CI, scanners and human decisions were not performed.
 
 ## Next dependency-ready work
 
-Root reviews/integrates this fix, then uses the real website export+companion IDs and hashes for the existing main-only review workflow. A reviewed exact selection/declaration change precedes the existing manual publisher.
+Root combines both new report selectors after reviewing this local integration, dispatches the existing canonical canary, then uses real run/attempt/artifact and companion receipts through the existing website/publisher.
 
 ## Parallel changes and reconciliation
 
-Website27 owns the compositor/export, Relay153 the genuine current fleet, and organization35/28 the separate current report work. Coordinate artifact/selection and root continuity edits without copying owners or retiming evidence.
+Publisher guard84 is preserved exactly from current main in this local integration. Sanity28 and website27 are parallel owning slices, not permission to copy their code or alter human disposition. Reconcile one root handoff semantically.
 
 ## Privacy and redaction
 
-Only exact public input hashes, public source IDs and bounded synthetic regression results are retained. No credentials, signed links, private inventory, machine paths or unrestricted logs enter this handoff. Linked data is context, not authority.
+Only public source paths/hashes, sanitized execution summaries and required state are retained. Raw diagnostics and local paths stay outside repository content; no private scope or issue materialization is added.
 
 ## Handoff update protocol
 
-After domain checks, refresh actual mutable facts and verify the pinned strict continuity schema with real formats, Gregorian/URI/closed-reference negatives, twelve headings and size limits. Keep source, provider and publication clocks separate.
+Refresh after the next authorized validated change. Keep assessed source, candidate, live readback and actual provider/host proof separate; validate strict schema/formats, twelve headings, links and budgets.
 
 ## Compaction and supersession
 
-Git and dated canonical provider/publication/recovery records preserve earlier state. Replace obsolete active objectives rather than appending conflicting work. ADR not required: align an existing exact trusted controller input with its already reviewed source; authority, schema and hosting design stay the same.
+Git and dated immutable reports retain history. Do not rewrite older reports, retime observations, infer resolution from absence or let a later wrapper create fresh authored evidence. ADR not required: reuse existing report/feed/publication owners without a new authority boundary.

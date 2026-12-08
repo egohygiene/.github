@@ -1,0 +1,529 @@
+{
+  "audit_id": "organization-intelligence-boundaries-20261208t133356z",
+  "candidate_issues": [],
+  "canonical_report": {
+    "path": "audits/organization-intelligence-boundaries-20261208T133356Z.md",
+    "sha256": "6ed655e853c7afab2152c28cc42f8a981ae8af94dd7442fda11b6788a88749aa",
+    "uri": null
+  },
+  "completed_at": "2026-12-08T13:39:50Z",
+  "completion": {
+    "continuation": [
+      "Use these new authored records through the existing typed feed and actual provider artifact lane.",
+      "Qualify canonical-main export, publication, live bytes and recovery separately."
+    ],
+    "profiles": [
+      {
+        "profile": {
+          "id": "contract-drift",
+          "version": "1.0.0"
+        },
+        "reason": "Three explicit public source canaries and their selected native controls only; no whole-repository or organization-wide conformance claim.",
+        "state": "partial"
+      }
+    ],
+    "reason": "The selected source boundaries and finite native controls were assessed; broad implementation, operational and human-governed conclusions remain uninspected.",
+    "state": "partial"
+  },
+  "contract_version": "1.0.0",
+  "evidence": [
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-1",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": ".github/workflows/organization-intelligence-pages.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "06e5d165306399367a6e01d80d270319a85dc4ab1d4cc0a6e9772f0732bb2727",
+      "summary": "Exact immutable source inspected: only manual dispatch; publish defaults false; prepare retains read permissions and deploy alone declares Pages write permissions.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/.github/workflows/organization-intelligence-pages.yml"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-2",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": ".github/workflows/organization-intelligence-review.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "72709407e81975619444cf6c24c2db5f1b59187ac86d1a04a101ef8268e9796c",
+      "summary": "Exact immutable source inspected: manual main-only review job, read-only top-level permissions, no Pages deployment step.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/.github/workflows/organization-intelligence-review.yml"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-3",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": "ARCHITECTURE.md",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "7d8bb69670e5bdc5a4ee3d464119b3da4696d71123aab09f015c86c9f8c9cb7b",
+      "summary": "Exact publisher/compositor ownership section inspected: website owns static export, organization owns selected review artifact and consumer-owned project Pages publication.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/ARCHITECTURE.md"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-4",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": ".config/repository-intelligence/review-plan.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "8ee16d34762844c29d1b6432ba8c1795e5bd5e823b156b934ea49a63204e60db",
+      "summary": "Actual current-main typed plan selects the historical November13 audit and Sanity sidecars by exact path and raw hash.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/.config/repository-intelligence/review-plan.json"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-5",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": ".github/workflows/repository-intelligence-canary.yml",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "d789756bfcd0654cecdc4cac24b4b61ce2789fbc00ef0faf7a009cb9c7781cf1",
+      "summary": "Existing manual main-only canary selects exact Relay5d27 feed and builder; retains five model/receipt files before the separate repository dashboard artifact.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/.github/workflows/repository-intelligence-canary.yml"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-6",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": "scripts/intelligence_model_artifacts.py",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "fff7b040641cf91c6e6c4c657181dd86e24b397ed4951fb92cf570722361fe07",
+      "summary": "Current main producer admission and independent age checks inspected: exact public scope precedes provider lookup; successful producing branch must match default branch; known-old artifact is rejected before ZIP download.",
+      "uri": "https://github.com/egohygiene/egohygiene.io/blob/a629b4fd7d3b482000671966caf7bcdf7950b88a/scripts/intelligence_model_artifacts.py"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-7",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": "contracts/organization-intelligence/export/selections/organization-sweep-2026-11-13.json",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "6685d535d2738bc1dbf361b78a197e37bce4c0e1e17390b7241d449699c334b9",
+      "summary": "Existing retained selection still names the historical November13 run/artifact and one-day maximum artifact/model age; this does not rewrite the report owner's separate thirty-day freshness policy.",
+      "uri": "https://github.com/egohygiene/egohygiene.io/blob/a629b4fd7d3b482000671966caf7bcdf7950b88a/contracts/organization-intelligence/export/selections/organization-sweep-2026-11-13.json"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-8",
+      "kind": "source",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "baa4c21d58f2d653da15b455b880923f2a03621beb06e186c79b734632f5cabb",
+      "summary": "Current main receipt schema inspected: exact historical and current public-admission alternatives are bounded; no arbitrary caller catalog authority is granted.",
+      "uri": "https://github.com/egohygiene/relay/blob/7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9/actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-9",
+      "kind": "prior-audit",
+      "observed_at": "2026-12-08T13:39:50Z",
+      "path": "audits/ri-review-boundary-20261112T234641Z.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "fba14958748b573ce9045417452de470c2054f028aa9100be4eadaf659aefa92",
+      "summary": "Prior immutable partial audit and its AUDIT-001 positive publication-boundary observation inspected; this exact narrow invariant is reassessed below.",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/audits/ri-review-boundary-20261112T234641Z.json"
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-10",
+      "kind": "command",
+      "observed_at": "2026-12-08T13:33:56Z",
+      "path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+      "summary": "python -m unittest discover -s tests -p test_navigation_owner_selection.py executed against the recorded immutable source: exit 0. This path/hash names the organization-owned sanitized execution record; individual raw diagnostic hashes are retained there.",
+      "uri": null
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-11",
+      "kind": "command",
+      "observed_at": "2026-12-08T13:33:56Z",
+      "path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+      "summary": "python -m unittest discover -s tests -p test_organization_intelligence_pages.py executed against the recorded immutable source: exit 0. This path/hash names the organization-owned sanitized execution record; individual raw diagnostic hashes are retained there.",
+      "uri": null
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-12",
+      "kind": "command",
+      "observed_at": "2026-12-08T13:34:00Z",
+      "path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+      "repository": "egohygiene/relay",
+      "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+      "sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+      "summary": "python -m unittest discover -s tests -p test_static_intake_*.py executed against the recorded immutable source: exit 0. This path/hash names the organization-owned sanitized execution record; individual raw diagnostic hashes are retained there.",
+      "uri": null
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-13",
+      "kind": "command",
+      "observed_at": "2026-12-08T13:34:00Z",
+      "path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+      "sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+      "summary": "python -m unittest discover -s tests/tooling -p intelligence_model_artifacts_test.py executed against the recorded immutable source: exit 0. This path/hash names the organization-owned sanitized execution record; individual raw diagnostic hashes are retained there.",
+      "uri": null
+    },
+    {
+      "classification": "observed",
+      "id": "EVIDENCE-14",
+      "kind": "command",
+      "observed_at": "2026-12-08T13:36:16Z",
+      "path": "audits/evidence/organization-intelligence-boundaries-20261208T133356Z.json",
+      "repository": "egohygiene/.github",
+      "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+      "sha256": "f1fa4453dc4816cb0aaadf73fa52bb15b25f33bed95a6ce14a67567afbd74472",
+      "summary": "Exact Relay5d27 Git-only typed feed actually executed on the existing committed plan at the recorded actual evaluation clock; all five files and a normalized receipt were produced. Original November13 completion and different revision remained; native Audit freshness was current under its thirty-day policy. No provider upload occurred.",
+      "uri": null
+    }
+  ],
+  "findings": [
+    {
+      "area": "Organization Intelligence publication boundary",
+      "classification": "positive-observation",
+      "confidence": "high",
+      "dependencies": [
+        "egohygiene/.github#35",
+        "egohygiene/egohygiene.io#27"
+      ],
+      "effort": "small",
+      "evidence_classification": "observed",
+      "evidence_refs": [
+        "EVIDENCE-1",
+        "EVIDENCE-2",
+        "EVIDENCE-3",
+        "EVIDENCE-10",
+        "EVIDENCE-11",
+        "EVIDENCE-9"
+      ],
+      "history": {
+        "delta": "unchanged",
+        "evidence_classification": "observed",
+        "evidence_refs": [
+          "EVIDENCE-1",
+          "EVIDENCE-2",
+          "EVIDENCE-9"
+        ],
+        "prior_audit_id": "ri-review-boundary-20261112t234641z",
+        "prior_finding_id": "AUDIT-001"
+      },
+      "id": "AUDIT-001",
+      "impact": "high",
+      "missing_evidence": [
+        "Live publication, provider transport and recovery were not executed by this audit."
+      ],
+      "nature": "positive-observation",
+      "observation": "At the named current main, the review workflow is manual and main-only with read permissions. The Pages publisher is separately manual, publish defaults false, and Pages write permissions appear only on its deploy job. Six navigation-selection and eleven publisher-boundary controls passed against that exact source.",
+      "recommendation": "Preserve this existing separation while selecting fresh artifacts through the same owner path.",
+      "repository": "egohygiene/.github",
+      "severity": "informational",
+      "source_profile": {
+        "id": "contract-drift",
+        "version": "1.0.0"
+      },
+      "status": "confirmed",
+      "suggested_validation": [
+        "Qualify the exact hosted export and companion receipt separately.",
+        "Verify live served bytes and retained recovery before broader publication acceptance."
+      ],
+      "title": "Consumer-owned review and publication remain separate",
+      "visibility": "public",
+      "why_it_matters": "The organization can review a sealed export without silently granting the review job deployment authority or duplicating the website compositor."
+    },
+    {
+      "area": "Authored evidence refresh and independent clocks",
+      "classification": "maintainability-risk",
+      "confidence": "high",
+      "dependencies": [
+        "egohygiene/.github#35",
+        "egohygiene/egohygiene.io#27"
+      ],
+      "effort": "small",
+      "evidence_classification": "observed",
+      "evidence_refs": [
+        "EVIDENCE-4",
+        "EVIDENCE-5",
+        "EVIDENCE-7",
+        "EVIDENCE-6",
+        "EVIDENCE-14"
+      ],
+      "history": {
+        "delta": "not-compared",
+        "evidence_classification": "unverified",
+        "evidence_refs": [],
+        "prior_audit_id": null,
+        "prior_finding_id": null
+      },
+      "id": "AUDIT-002",
+      "impact": "medium",
+      "missing_evidence": [
+        "Live publication, provider transport and recovery were not executed by this audit."
+      ],
+      "nature": "risk",
+      "observation": "The current-main typed plan still selects the November13 organization report and review. Actual native replay retains Audit completed_at 2026-11-13T03:09:39Z and revision_status different. Its native thirty-day report policy still calls that record current at this audit's December8 evaluation; the website's separate historical artifact selection uses a one-day age bound. A new evaluation or artifact alone cannot be described as a newly authored audit.",
+      "recommendation": "Select newly authored immutable report sidecars, then obtain new native model artifacts through the existing canary and update the website artifact selection with actual provider identities. Preserve both original policies and every historical report.",
+      "repository": "egohygiene/.github",
+      "severity": "medium",
+      "source_profile": {
+        "id": "contract-drift",
+        "version": "1.0.0"
+      },
+      "status": "confirmed",
+      "suggested_validation": [
+        "Inspect original report completion time and represented source in the new models.",
+        "Require exact new report paths and raw hashes in the committed typed plan.",
+        "Keep website artifact/model expiry distinct from the native report freshness policy."
+      ],
+      "title": "Committed review selection still names November authored evidence",
+      "visibility": "public",
+      "why_it_matters": "The new dashboard needs genuinely reassessed source evidence, and users need the distinct report, model, transport and publication clocks to avoid mistaking a refreshed wrapper for a fresh review."
+    },
+    {
+      "area": "Pinned public admission and native artifact intake",
+      "classification": "positive-observation",
+      "confidence": "high",
+      "dependencies": [
+        "egohygiene/.github#35",
+        "egohygiene/egohygiene.io#27"
+      ],
+      "effort": "small",
+      "evidence_classification": "observed",
+      "evidence_refs": [
+        "EVIDENCE-6",
+        "EVIDENCE-8",
+        "EVIDENCE-12",
+        "EVIDENCE-13"
+      ],
+      "history": {
+        "delta": "not-compared",
+        "evidence_classification": "unverified",
+        "evidence_refs": [],
+        "prior_audit_id": null,
+        "prior_finding_id": null
+      },
+      "id": "AUDIT-003",
+      "impact": "high",
+      "missing_evidence": [
+        "Live publication, provider transport and recovery were not executed by this audit."
+      ],
+      "nature": "positive-observation",
+      "observation": "Twenty-five current Relay static-intake controls and fourteen website acquisition controls passed at their named merged-main sources. These include exact old/current receipt staging, crossed or unknown profile no-write rejection, malformed owner/source and bytecode controls, visibility-before-provider checks, stale artifact rejection before download and unchanged default-branch admission.",
+      "recommendation": "Keep these finite controls and independently selected owner/source hashes active while promoting new main artifacts. Do not generalize their success into whole-repository or fleet conformance.",
+      "repository": "egohygiene/.github",
+      "severity": "informational",
+      "source_profile": {
+        "id": "contract-drift",
+        "version": "1.0.0"
+      },
+      "status": "confirmed",
+      "suggested_validation": [
+        "Retain actual producing main source, run, attempt, artifact and exact manifest bindings.",
+        "Exercise new output through both native staging seams and preserve the companion selection receipt."
+      ],
+      "title": "Current intake controls reject incoherent public and provenance inputs",
+      "visibility": "public",
+      "why_it_matters": "The upgraded directory and genuine retained fleet can use the existing native boundaries without widening catalog authority or treating a branch artifact as canonical main evidence."
+    }
+  ],
+  "positive_observations": {
+    "absence_reason": null,
+    "finding_ids": [
+      "AUDIT-001",
+      "AUDIT-003"
+    ]
+  },
+  "prior_audits": [
+    {
+      "audit_id": "ri-review-boundary-20261112t234641z",
+      "evidence_classification": "observed",
+      "relationship": "predecessor",
+      "sha256": "fba14958748b573ce9045417452de470c2054f028aa9100be4eadaf659aefa92",
+      "uri": "https://github.com/egohygiene/.github/blob/03eefc75ab9b7f761390a7d7418eefb040a28455/audits/ri-review-boundary-20261112T234641Z.json"
+    }
+  ],
+  "profiles": {
+    "registry_sha256": "58fd660134444c480d16c48c106b1572974fd2243beedfe665962c96fccfe525",
+    "registry_version": "1.0.0",
+    "requested": [
+      {
+        "id": "contract-drift",
+        "version": "1.0.0"
+      }
+    ],
+    "resolved": [
+      {
+        "id": "contract-drift",
+        "version": "1.0.0"
+      }
+    ]
+  },
+  "provenance": {
+    "commands": [
+      {
+        "command": "python -m unittest discover -s tests -p test_navigation_owner_selection.py",
+        "evidence_refs": [
+          "EVIDENCE-10"
+        ],
+        "exit_code": 0,
+        "reason": null,
+        "state": "success"
+      },
+      {
+        "command": "python -m unittest discover -s tests -p test_organization_intelligence_pages.py",
+        "evidence_refs": [
+          "EVIDENCE-11"
+        ],
+        "exit_code": 0,
+        "reason": null,
+        "state": "success"
+      },
+      {
+        "command": "python -m unittest discover -s tests -p test_static_intake_*.py",
+        "evidence_refs": [
+          "EVIDENCE-12"
+        ],
+        "exit_code": 0,
+        "reason": null,
+        "state": "success"
+      },
+      {
+        "command": "python -m unittest discover -s tests/tooling -p intelligence_model_artifacts_test.py",
+        "evidence_refs": [
+          "EVIDENCE-13"
+        ],
+        "exit_code": 0,
+        "reason": null,
+        "state": "success"
+      },
+      {
+        "command": "Exact Relay5d27 Git-only typed review feed against committed predecessor plan",
+        "evidence_refs": [
+          "EVIDENCE-14"
+        ],
+        "exit_code": 0,
+        "reason": null,
+        "state": "success"
+      }
+    ],
+    "execution": "read-only",
+    "limitations": [
+      "One partial organization-owned contract-drift audit over three explicitly named public source canaries; no claim of three independent repository audits or complete fleet coverage.",
+      "Fifty-six focused native-control cases passed; whole-repository CI, builds, scanners, accessibility, dependency advisories, release support and live publication/recovery were not run.",
+      "Source inspection is bounded to the named context, publication, typed-feed and acquisition interfaces; captured files are not a claim that every source line was semantically assessed.",
+      "Aether audit-data1.0 and the selected skill retain their draft lifecycle; no human architecture ratification or accepted finding backlog is created.",
+      "The prior narrow publication-boundary positive is explicitly reassessed; broader historical source sweeps have different scope and are not silently resolved.",
+      "The native Audit owner thirty-day report freshness and website one-day artifact/model age are independent unchanged policies."
+    ],
+    "privacy": {
+      "contains_sensitive_data": false,
+      "redactions": []
+    },
+    "producer": {
+      "name": "Codex bounded source and native-control assessment",
+      "uri": null,
+      "version": "1"
+    },
+    "tools": [
+      {
+        "name": "Git",
+        "version": "git version 2.52.0"
+      },
+      {
+        "name": "Python",
+        "version": "3.12.14"
+      },
+      {
+        "name": "Aether audit owner",
+        "version": "74490907bf3979ac45594d97fb1bb5fa7071346d"
+      }
+    ]
+  },
+  "schema": "aether.repository-audit-report/v1",
+  "scope": {
+    "exclude": [
+      "All other repositories, source modules and private scopes",
+      "Live deployment, authenticated provider acquisition, recovery, broad CI/scanners and human architecture ratification"
+    ],
+    "include": [
+      "Named public source context and existing Organization Intelligence review, publication, typed-feed and acquisition boundaries",
+      "Existing focused native-control suites for those boundaries"
+    ],
+    "inspected": [
+      "egohygiene/.github:README.md",
+      "egohygiene/.github:ARCHITECTURE.md",
+      "egohygiene/.github:SYSTEM.md",
+      "egohygiene/.github:DECISIONS.md",
+      "egohygiene/.github:AGENTS.md",
+      "egohygiene/.github:.github/workflows/organization-intelligence-pages.yml",
+      "egohygiene/.github:.github/workflows/organization-intelligence-review.yml",
+      "egohygiene/.github:.github/workflows/repository-intelligence-canary.yml",
+      "egohygiene/.github:.config/repository-intelligence/review-plan.json",
+      "egohygiene/.github:docs/intelligence/organization-pages.md",
+      "egohygiene/.github:publication/organization-intelligence-selection.json",
+      "egohygiene/.github:scripts/organization_intelligence_pages.py",
+      "egohygiene/.github:audits/ri-review-boundary-20261112T234641Z.json",
+      "egohygiene/relay:README.md",
+      "egohygiene/relay:ARCHITECTURE.md",
+      "egohygiene/relay:SYSTEM.md",
+      "egohygiene/relay:DECISIONS.md",
+      "egohygiene/relay:AGENTS.md",
+      "egohygiene/relay:actions/repository-intelligence-review-feed/README.md",
+      "egohygiene/relay:actions/repository-intelligence-review-feed/contracts/review-feed-owner.v1.lock.json",
+      "egohygiene/relay:actions/repository-intelligence-review-feed/scripts/review_feed.py",
+      "egohygiene/relay:actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json",
+      "egohygiene/relay:actions/repository-intelligence-static-intake/scripts/static_intake.py",
+      "egohygiene/egohygiene.io:README.md",
+      "egohygiene/egohygiene.io:ARCHITECTURE.md",
+      "egohygiene/egohygiene.io:SYSTEM.md",
+      "egohygiene/egohygiene.io:DECISIONS.md",
+      "egohygiene/egohygiene.io:AGENTS.md",
+      "egohygiene/egohygiene.io:scripts/intelligence_model_artifacts.py",
+      "egohygiene/egohygiene.io:contracts/organization-intelligence/export/selections/organization-sweep-2026-11-13.json",
+      "egohygiene/egohygiene.io:docs/development/intelligence-connected-batch.md"
+    ],
+    "kind": "organization",
+    "repositories": [
+      {
+        "full_name": "egohygiene/.github",
+        "revision": "03eefc75ab9b7f761390a7d7418eefb040a28455",
+        "visibility": "public"
+      },
+      {
+        "full_name": "egohygiene/egohygiene.io",
+        "revision": "a629b4fd7d3b482000671966caf7bcdf7950b88a",
+        "visibility": "public"
+      },
+      {
+        "full_name": "egohygiene/relay",
+        "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+        "visibility": "public"
+      }
+    ],
+    "uninspected": [
+      "Unrelated product/store/domain implementation and complete repository CI",
+      "Provider transport, actual Pages publication, supported device/assistive-technology and release qualification",
+      "All other organization repositories and independent per-repository audit campaigns"
+    ]
+  },
+  "started_at": "2026-12-08T13:33:56Z",
+  "visibility": "public"
+}

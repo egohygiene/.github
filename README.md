@@ -13,6 +13,7 @@ repository's own dashboard and canonical evidence.
 - [Completion roadmap and next work](docs/intelligence/DELIVERY_ROADMAP.md)
 - [Organization export and review path](docs/intelligence/organization-home.md)
 - [Organization Pages publisher and recovery](docs/intelligence/organization-pages.md)
+- [Current bounded Intelligence audit canaries](docs/intelligence/current-audit-canaries.md)
 - [Actual 28-repository source sanity assessment](docs/intelligence/organization-source-sweep.md)
 - [One real report canary](docs/intelligence/real-report-canary.md)
 - [Verified report-to-organization review artifact](docs/reviews/2026-11-13-real-report-proof.md)
