@@ -17,16 +17,19 @@
   },
   "owners": {
     "relay": {
-      "revision": "ae37eb55d30e26a6df590efc39a8edcfe579825a",
+      "revision": "125aefb25deda5d0544234db4f1da41291127699",
       "files": {
-        "actions/repository-intelligence-static-intake/scripts/static_intake.py": "d9f642a8b2509425918931f45b8028adb314418de2e8bad85173938421f59ccf",
-        "actions/repository-intelligence-static-intake/contracts/export-owner.v1.lock.json": "77b0086a0a67bad2cfbe3827b38f233daab6b6ff2e429e43a669ee44e44b4827",
-        "actions/repository-intelligence-static-intake/contracts/organization-intelligence-export.v1.schema.json": "1e1214aa0d16c50397eb9dbb3ddf5c507a4ade1ec7a1787dfd7b7979f684fc36",
+        "actions/repository-intelligence-static-intake/scripts/static_intake.py": "6d828e2423de23a978c3bf24844e83eaf99a8c9288cf718b9e3d65e1f977ea52",
+        "actions/repository-intelligence-static-intake/contracts/export-owner.v1.lock.json": "0cb161c7649a2086564e8daf1db8bba2f07a78f9799ec55564c834b14743ecb1",
+        "actions/repository-intelligence-static-intake/contracts/organization-intelligence-export.v1.schema.json": "5e810f850a8c4fc9167fb65b9b707e7ea75e45eafa98f31a0dc5437806464957",
         "actions/repository-intelligence-static-intake/contracts/organization-routes.v1.json": "ee34306a5124dad52a0dfb01ac4a6f3edef6989856afe239e8680c23ab4c4391",
         "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json": "a2e55c8a0ba4e4b5a546a0bc1ac75c8d4b705c517adca60e11fbf2fb99cca405",
         "actions/repository-intelligence/scripts/public_catalog_admission.py": "3e0c1be5be2f7239a20bbcfeacbbed335140f8f3ba1cf1d7d5220db698fed692",
         "actions/repository-intelligence/contracts/public-repositories.hygiene-49639c1.json": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
-        "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-49639c1.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32"
+        "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-49639c1.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32",
+        "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-eaee94c.v1.lock.json": "a22729eb9d593e3107f17d7e4a49c8f480ce00902b174446a9b29363a496956c",
+        "actions/repository-intelligence/contracts/public-repositories.hygiene-eaee94c.json": "3d45e21d319328aa4b8b05698481d2e65403bcc585d471fe5d394fcc74566201",
+        "actions/repository-intelligence/contracts/repository-intelligence-routes.v1.registry.json": "95c9db34dc0b66bb090bd92f89ce16cb7f850a0bbf9a47bd3d64f7ac3d0ad7f3"
       }
     },
     "hygiene": {
@@ -46,5 +49,22 @@
     "path": "publication/organization-site-surfaces.json",
     "sha256": "d6cd8c32353efda3393b6a6f5a5abc0ff541bfc72096ad48d40f9b02f7138f55"
   },
-  "assessment_at": "2026-11-14T20:33:39Z"
+  "assessment_at": "2026-11-14T20:33:39Z",
+  "navigation": {
+    "assessed_at": "2026-12-08T04:49:22Z",
+    "directory": {
+      "repository": "egohygiene/.github",
+      "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+      "path": "docs/intelligence/repository-directory.json",
+      "local_path": "docs/intelligence/repository-directory.json",
+      "sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4"
+    },
+    "publications": {
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead",
+      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-08.publications.json",
+      "local_path": "publication/sources/repository-publications-2026-12-08.json",
+      "sha256": "63031c1c5ce7ec9a0d73377c9ac81eda07447f32d37260103a3b92404809546e"
+    }
+  }
 }

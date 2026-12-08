@@ -193,7 +193,7 @@ jobs:
 
       - name: Verify producer-owned export for review
         id: verify
-        uses: egohygiene/relay/actions/repository-intelligence-static-intake@ae37eb55d30e26a6df590efc39a8edcfe579825a
+        uses: egohygiene/relay/actions/repository-intelligence-static-intake@125aefb25deda5d0544234db4f1da41291127699
         with:
           archive: .cache/organization-intelligence/transport/export.zip
           archive-sha256: ${{ inputs.archive_sha256 }}
@@ -202,6 +202,13 @@ jobs:
           origin: ${{ inputs.origin }}
           base-path: ${{ inputs.base_path }}
           output-directory: .cache/organization-intelligence/verified
+          # Independently reviewed controller sources, never files from export.zip.
+          # Directory owner970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b; website owner04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead.
+          navigation-directory: docs/intelligence/repository-directory.json
+          navigation-directory-sha256: f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4
+          navigation-publications: publication/sources/repository-publications-2026-12-08.json
+          navigation-publications-sha256: 63031c1c5ce7ec9a0d73377c9ac81eda07447f32d37260103a3b92404809546e
+          navigation-as-of: "2026-12-08T04:49:22Z"
 
       - name: Bind the retained-model companion to the verified export
         if: inputs.producer_profile == 'retained-models'

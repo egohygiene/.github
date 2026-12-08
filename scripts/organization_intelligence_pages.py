@@ -154,7 +154,9 @@ def selection(path, expected):
     require(ROOT in path.parents and HEX64.fullmatch(expected))
     raw = read(path, 65536)
     require(digest(raw) == expected)
-    value = closed(document(raw), {"schema", "target", "review", "owners", "declaration", "assessment_at"})
+    value = document(raw)
+    required = {"schema", "target", "review", "owners", "declaration", "assessment_at"}
+    require(type(value) is dict and required <= set(value) <= required | {"navigation"})
     require(value["schema"] == "egohygiene.github.organization-intelligence-pages-selection/v1"
             and value["target"] == TARGET and instant(value["assessment_at"]) <= datetime.now(timezone.utc))
     review = closed(value["review"], {"run_id", "run_attempt", "consumer_revision", "artifact_id", "archive_sha256",
@@ -172,7 +174,34 @@ def selection(path, expected):
     declaration = closed(value["declaration"], {"path", "sha256"})
     require(HEX64.fullmatch(declaration["sha256"]))
     relative(declaration["path"])
+    if "navigation" in value:
+        navigation_inputs(value)
     return value
+
+
+def navigation_inputs(value):
+    """Retain independently reviewed owner projections, never candidate files."""
+    if "navigation" not in value:
+        return {}
+    selected = closed(value["navigation"], {"directory", "publications", "assessed_at"})
+    require(instant(selected["assessed_at"]) <= datetime.now(timezone.utc))
+    result = {"navigation_as_of": selected["assessed_at"]}
+    for kind, repository in (("directory", "egohygiene/.github"), ("publications", "egohygiene/egohygiene.io")):
+        source = closed(selected[kind], {"repository", "revision", "path", "local_path", "sha256"})
+        require(source["repository"] == repository and type(source["revision"]) is str
+                and HEX40.fullmatch(source["revision"]) and type(source["sha256"]) is str
+                and HEX64.fullmatch(source["sha256"]))
+        relative(source["path"])
+        name = relative(source["local_path"])
+        # These are committed controller inputs, separate from any downloaded
+        # archive, review output or temporary owner checkout.
+        require(name == "docs/intelligence/repository-directory.json" if kind == "directory"
+                else name.startswith("publication/sources/"))
+        raw = read(ROOT / name, 16 * 1024 * 1024)
+        require(digest(raw) == source["sha256"])
+        result["navigation_" + kind] = raw
+        result["navigation_" + kind + "_sha256"] = source["sha256"]
+    return result
 
 
 def acquire(work, selected):
@@ -226,6 +255,7 @@ def prepare(args):
 
 def prepare_with_owners(args, owners):
     value = selection(args.selection, args.selection_sha256)
+    navigation = navigation_inputs(value)
     revision = source_revision(ROOT)
     output = local(args.output)
     require(ROOT not in output.parents and output not in ROOT.parents and output != ROOT
@@ -250,7 +280,8 @@ def prepare_with_owners(args, owners):
         require(name in files and digest(files[name]) == value["review"][key])
         del files[name]
     manifest, _ = relay.validate(files, directories, manifest_sha256=value["review"]["manifest_sha256"],
-        producer_commit=value["review"]["producer_revision"], target_origin=TARGET["origin"], target_base=TARGET["base_path"])
+        producer_commit=value["review"]["producer_revision"], target_origin=TARGET["origin"], target_base=TARGET["base_path"],
+        **navigation)
     paths = {row["path"] for row in manifest["routes"]}
     implemented = set()
     for row in declaration["surfaces"]:
