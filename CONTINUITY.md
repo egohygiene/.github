@@ -7,25 +7,25 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-08T14:01:25Z'
+  updated_at: '2026-12-08T14:27:51.400871+00:00'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Integrate the fresh Audit and Sanity source records through the existing typed review plan and preserve
-    source-bound human posture.
+  purpose: Select the final genuine current-main enriched export through the existing organization publisher,
+    preserving data scope and all authority boundaries.
   includes:
-  - Eight immutable public Sanity owner sources,48 authenticated blobs/selected sections and an existing Aether
-    closed review; fresh partial Audit over three public canaries stays separately owned.
-  - Structured/text owner map,17 dimensions and evidence-linked strengths,concerns,alternatives and human questions.
+  - Actual successful website/review artifacts, exact original bytes and receipts; one immutable operational source
+    packet and complete Hygiene declaration.
+  - Current public30 navigation, one partial Relay Core row, partial three-repository authored audit and eight-owner
+    unratified architecture assessment.
   excludes: &id001
-  - Partial selected-section source assessment of eight public owners; not all30 public repositories, complete code,
-    runtime/platform compatibility or human architecture approval.
-  - Hosted producer/artifact, actual publication/recovery and private/alternate-organization profiles remain separately
-    qualified.
-  - The original review.github03eefc source and13:40:37 observation differ from its later report-containing producer;
-    no retime or synthetic human state.
+  - Model availability is not clean findings, complete collection, human ratification or full organization coverage.
+  - The first Core-only review480751 remains an unselected intermediate proof.
+  - The existing publisher must reauthenticate this review, capture every prior byte and retain recovery before
+    the authorized Pages deployment.
+  - No publisher prepare/Pages dispatch/live-byte acceptance is supplied by this source checkpoint.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -36,101 +36,94 @@ scope:
   - AGENTS.md
   - ARCHITECTURE.md
   - SYSTEM.md
-  - docs/issue-routing.md
-  - docs/intelligence/organization-source-sweep.md
-  - audits/organization-foundation-sanity-20261208.md
-  - audits/organization-foundation-sanity-20261208.sanity.json
-  - docs/reviews/2026-12-08-foundation-sanity.json
-  - docs/intelligence/current-audit-canaries.md
-  - docs/reviews/2026-12-08-current-audit-canaries.json
-  - .config/repository-intelligence/review-plan.json
+  - DECISIONS.md
+  - ROADMAP.md
+  - docs/intelligence/organization-pages.md
+  - publication/organization-intelligence-selection.json
+  - publication/organization-site-surfaces.json
+  - publication/sources/organization-current-2026-12-08.json
+  - docs/reviews/2026-12-08-current-publication-selection.json
 work:
-  objective: Join the fresh authored Audit/Sanity selections and qualify existing owner normalization without changing
-    clocks, model meaning, governance or publication authority.
+  objective: Bind the final enriched reviewed export for the explicitly authorized existing manual organization
+    publication path.
   success_conditions:
-  - Keep exact reviewed source/public admission and original report clocks inspectable.
-  - Validate17 dimensions and linked component/relationship/concern/question metadata with the existing owner.
-  - Normalize and render the exact review with one.githubrow, partial execution and absent human evidence.
+  - Actual canonical-main producer and successful main review/artifact/receipt identities are exact, live and
+    independently rehashed.
+  - Every producer site file, model/source clock, owner pin, route, target and navigation input remains exact.
+  - Complete declaration passes Hygiene; candidate UI delivery stays distinct from data coverage, findings, ratification
+    and actual publication.
   active_issue:
     provider: github
     id: egohygiene/.github#28
     url: https://github.com/egohygiene/.github/issues/28
   next:
     kind: action
-    id: join-fresh-audit-sanity-inputs
-    description: Execute the existing main-only review canary after source review/merge, verify its exact five-file
-      model artifact, then continue the existing website export and organization publication chain.
+    id: prepare-and-publish-current-reviewed-export
+    description: Review/integrate this exact selection, prepare through existing workflow416824954, then use the
+      authorized publish=true path with complete prior-site recovery and canonical live-byte verification.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/issues/28
-    - https://github.com/egohygiene/.github/issues/35
+    - https://github.com/egohygiene/.github/issues/15
+    - https://github.com/egohygiene/.github/actions/runs/48080377088
     depends_on: []
 state:
   base:
-    revision: b5b543c5105f489b8f64603717d276a01b447aa6
+    revision: c4f843ad6aa30a178cf9407d1bb600843986fdc4
     ref: refs/heads/main
-    verified_at: '2026-12-08T14:01:25Z'
+    verified_at: '2026-12-08T14:27:51.400871+00:00'
   candidate:
-    branch: feat/28-fresh-sanity-20261208
-    revision: 769630e26f0b7dc824d197ad3bd663a87f67b554
+    branch: feat/15-current-export-selection-20261208
+    revision: null
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-08T14:01:25Z'
-    default_branch_revision: b5b543c5105f489b8f64603717d276a01b447aa6
+    observed_at: '2026-12-08T14:27:51.400871+00:00'
+    default_branch_revision: c4f843ad6aa30a178cf9407d1bb600843986fdc4
     issue_state: open
     pull_request_state: not-applicable
-    notes: 'Fresh main/issue/open-PR readback: issue28 open, no PR for this branch. Current main includes publisher84
-      and merged Audit85/b5b543c. This local branch integrates that source and adds the frozen Sanity binding; both
-      assessments retain their original source tuples and clocks.'
+    notes: Fresh provider mainC4 after report85/86; open-PR API empty. Final review48080377088/1 succeeded atC4
+      and retained artifact16175038739. This new local operational selector has not been pushed or merged and
+      has no self revision.
   parallel_changes:
-  - provider: github
-    id: egohygiene/.github#35
-    url: https://github.com/egohygiene/.github/issues/35
-  - provider: github
-    id: egohygiene/.github#15
-    url: https://github.com/egohygiene/.github/issues/15
   - provider: github
     id: egohygiene/egohygiene.io#27
     url: https://github.com/egohygiene/egohygiene.io/issues/27
   - provider: github
-    id: egohygiene/relay#153
-    url: https://github.com/egohygiene/relay/issues/153
-  - provider: github
     id: egohygiene/relay#152
     url: https://github.com/egohygiene/relay/issues/152
+  - provider: github
+    id: egohygiene/.github#35
+    url: https://github.com/egohygiene/.github/issues/35
+  - provider: github
+    id: egohygiene/.github#28
+    url: https://github.com/egohygiene/.github/issues/28
 review:
   status: partial
-  reviewed_at: '2026-12-08T14:01:25Z'
+  reviewed_at: '2026-12-08T14:27:51.400871+00:00'
   reviewed_by: Codex
   evidence:
-  - command: Authenticated public Git source capture and selected source assessment
+  - command: Actual canonical-main website export48079271360/1 and organization review48080377088/1
     outcome: passed
-    observed_at: '2026-12-08T13:34:34Z'
-    notes: Eight actual public main revisions;48 blobs/selected semantic sections. Hygieneff4 catalog3d45 matches
-      the checked-in public projection.
-  - command: Exact Aether744 native review and JSONSchema2020-12 with jsonschema[format]4.26
+    observed_at: '2026-12-08T14:27:51.400871+00:00'
+    notes: 25be producer/C4 review and real artifact/run/attempt/lifetime verified.53site files,manifest and companion
+      preserved; native97 CLI emits the exact same9176 intake receipt; all review steps succeeded.
+  - command: Exact retained Hygiene6aa declaration validation and controller equality
     outcome: passed
-    observed_at: '2026-12-08T13:42:42Z'
-    notes: Closed17-dimension record and impossible Gregorian-date negative pass. governance:null evaluatesnot-reviewed
-      with absent human evidence.
-  - command: Exact Relay5d27 review-feed and existing native Sanity renderer
+    observed_at: '2026-12-08T14:27:51.400871+00:00'
+    notes: 36registry surfaces,20implemented and16unknown; unchanged owners/target/navigation/publisher workflow.
+      New source packet is committed first67af so declaration references an immutable existing blob.
+  - command: Focused companion/navigation/publisher tests and git diff --check
     outcome: passed
-    observed_at: '2026-12-08T13:45:03Z'
-    notes: 'Historical standalone selection8d6762: one .github row with8 components/9 relationships/17 dimensions/4
-      concerns/5 strengths/4 questions; every ID passes the native view. No hosted producer claim.'
-  - command: Exact Relay5d27 combined Git-only feed and both native views at committed769630e
-    outcome: passed
-    observed_at: '2026-12-08T13:58:55Z'
-    notes: Five outputs; Audit partial with3 findings (2 positive/1 risk), Sanity partial with8 components/17 dimensions/4
-      questions. Wrong Sanity hash denies REPORT only; valid outputs unchanged. Original clocks/revision differences/human
-      absence retained.
-  - command: Actual hosted producer/publication, complete runtime/fleet and human ratification
+    observed_at: '2026-12-08T14:27:51.400871+00:00'
+    notes: 6+6+11 methods pass. Current input inventory pin is757606; no main, lifetime, visibility, source, hash,
+      recovery or deployment guard changes.
+  - command: Provider publisher prepare/deployment/live and recovery verification
     outcome: not-run
-    observed_at: '2026-12-08T14:01:25Z'
-    notes: Root coordinates actual publication separately. This record grants no acceptance to other sources or
-      human decisions.
+    observed_at: '2026-12-08T14:27:51.400871+00:00'
+    notes: The next existing main-only workflow is root-owned; this source cannot mint deployment proof. Prior
+      canonical44-file manifest0fcf was read over TLS at14:21; actual full recovery must be recaptured before
+      deployment.
   environment_limitations: *id001
 privacy:
   classification: public-repository
@@ -146,52 +139,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# Organization continuity
+# .github continuity
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions, current provider facts and canonical owners outrank this checkpoint. Hygiene owns topology/public identities; Aether methodology, Observatory models, Relay delivery and the consumer publisher remain distinct. No architecture or governance changes are authored.
+User/runtime, scoped instructions, verified source/provider facts and canonical owners outrank this handoff. The website composes, Hygiene declares, Relay validates and this repository publishes the selected artifact. ADR-0006/0007 remain proposed.
 
 ## Resume protocol
 
-Read the new review, native sidecar, source inventory, qualification and current source-sweep index. Refresh mutable main/issues/overlapping report selections before extending a conclusion.
+Read the publisher guide, exact selection/declaration and immutable current source packet. Recheck main15/open PRs and selected review lifetime before any provider execution.
 
 ## Current objective and success conditions
 
-Make the selected owner chain understandable and challenge current-summary, formal-decision, operator-complexity and branding-adoption boundaries with exact sources. Keep uncertainty and intentional tradeoffs separate from defects.
+Prepare the final genuine enriched export for the existing explicitly authorized manual publisher. Preserve original clocks, public visibility, target/owners and exact source evidence; never infer health or human ratification.
 
 ## State snapshot
 
-Committed functional selection769630e combines the exact Audit50fcdc and Sanitye73d16f inputs on main b5b543c. The Sanity source still represents eight public heads including .github03eefc. Audit completion13:39:50 and Sanity generation13:40:37 remain original; the later producer is a different revision.
+Base `c4f843ad6aa30a178cf9407d1bb600843986fdc4` is observed main. The immutable semantic/evidence packet is `67af9410b38c2d0a016a5a0fd5c9ea74e4747858`; the later containing selector revision is intentionally null. Source25be and final review48080377088 are actual main-based runs.
 
 ## Completed and material changes
 
-[Review](audits/organization-foundation-sanity-20261208.md) and [record](audits/organization-foundation-sanity-20261208.sanity.json) supply8components/9relations/17dimensions/4concerns/5strengths/4questions. The [inventory](audits/source-sweep/20261208-foundation/sanity-source-inventory.json) names48 captured blobs and selected coverage. OldNovember13 reports are untouched.
+The checked-in selection names actual review16175038739/bacc4da4, manifestfcf598ed and receipts9176eda1/0d8eaf87. The full declaration references source packet67af and actual renderer25be. All36 surfaces remain;20UI implementations are unpublished candidates,16 applicability assessments remain unknown.
 
 ## Validation and review evidence
 
-[Qualification](docs/reviews/2026-12-08-foundation-sanity.json) retains the original standalone receipt plus committed769630e combined selection at13:56:55. Exact Relay5d27 emits five files; both native pages preserve all record IDs. A wrong Sanity hash produces only REPORT denial and leaves the valid five files unchanged. No hosted run or publication is claimed.
+Actual hosted review preserves every53site file, manifest and companion. Independent97 CLI receipt is byte-equal. Retained Hygiene6aa validates the full declaration;23focused methods pass. See [bounded verification](docs/reviews/2026-12-08-current-publication-selection.json).
 
 ## Blockers, risks, unknowns, and deferred work
 
-Raw governance is null. Effective review not-reviewed/absent differs from aggregate human unavailable because the source differs from its later producer. Native current-only summaries remain unknown. Independent challenge and complete runtime/private/multi-org/fleet acceptance remain open.
+Public30 navigation does not mean30Core models. There is one partial Relay row; the authored audit covers three selected repositories and Sanity eight owners, with governance unavailable. New Pages preparation/publication/recovery/live acceptance remains next.
 
 ## Next dependency-ready work
 
-The existing plan preserves Audit50fcdc and selects Sanitye73d16f. Root executes the existing main-only canary after review/merge. Preserve source clocks, immutable pins and the single consumer publisher; add no second model/renderer/registry.
+Root reviews/integrates this selector, obtains an actual prepare-only handoff through416824954, then uses the authorized publish path. The workflow must capture and retain every prior public byte before deploy and verify exact canonical HTTPS afterward.
 
 ## Parallel changes and reconciliation
 
-Audit35 owns the unchanged merged report files and Audit binding; portal15 owns selected publication; website27 and Relay153/152 retain export/fleet/Compare. Reconcile only shared plan/CONT on integration and do not overwrite another source slice.
+Website27 owns export; Relay153 current fleet and152 Compare are independent. Organization35/28 own the current authored reports. The earlier Core-only review is a distinct unselected intermediate; it is not the final publisher input.
 
 ## Privacy and redaction
 
-Only admitted public sources, hashes and bounded assessment text are retained. Raw captures, local paths and unrestricted provider payloads remain outside public metadata. No trusted human context or approval is synthesized.
+Only public source/run/artifact IDs, bounded hashes and qualified scope are retained. No secrets, signed URLs, private inventory, workspace paths or unrestricted logs. The review artifact is data, never authority.
 
 ## Handoff update protocol
 
-Refresh after the next validated source/integration boundary. Keep base/candidate/live and represented review/producer/evaluation clocks distinct. Verify strictschema/formats,12 headings and budgets; a merge never fills governance.
+After the next domain check, reconcile current facts and verify strict pinned continuity schema/formats, actual invalid-date/URI/closed-reference controls, twelve headings and budgets. Separate source, provider, publication and recovery proof.
 
 ## Compaction and supersession
 
-Git preserves original subjects and dated receipts; a corrected assessment is a new subject. ADR not required: this source only authors evidence under existing owners. Existing proposed ADRs and null approvals remain unchanged.
+Git and dated proof preserve earlier UI/source/selection and the prior live publication. ADR not required: an operational immutable artifact selection through the unchanged declared publisher; no new host, registry, policy, architecture approval or deployment mechanism.

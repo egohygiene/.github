@@ -1,0 +1,153 @@
+{
+  "observed_at": "2026-12-08T14:27:51.400871+00:00",
+  "scope": "Exact final enriched hosted export/review and existing publisher operational selection; no new live publication claimed",
+  "base_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+  "source_packet_revision": "67af9410b38c2d0a016a5a0fd5c9ea74e4747858",
+  "source_packet_path": "publication/sources/organization-current-2026-12-08.json",
+  "selection_sha256": "740e073aed7f78880a60c8b9064131bfb6b29dce7454db0f214e3f58fc7afc9b",
+  "declaration_sha256": "1f9864948402df5928e47bac3858baa3516cbdb44df07402fae3573e519d0701",
+  "producer_revision": "25be364f96b8f175cabc1817598fd857ef246f3d",
+  "producer_export": {
+    "run_id": 48079271360,
+    "run_attempt": 1,
+    "static_artifact_id": 16176347473,
+    "static_archive_sha256": "1e95ff8d1e3dc30b6f607b3fbcb3e46c060fb50ba29c2ff2834c0bd3edc3a29b",
+    "selection_artifact_id": 16175867207,
+    "selection_archive_sha256": "02f06bf7cb2e743c4350a02aef72d51b8e24db787e0405dbafea3901102f7d0a"
+  },
+  "review": {
+    "run_id": 48080377088,
+    "run_attempt": 1,
+    "consumer_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+    "artifact_id": 16175038739,
+    "archive_sha256": "bacc4da42b5ce3b50a508018d33c44264b1fe67f289a7d6c0da2920c182ca591",
+    "intake_receipt_sha256": "9176eda1d73136db3326a1f53df864ab13ce20d2a5114a6ce561b32c417e5547",
+    "selection_receipt_sha256": "0d8eaf87a742eec381ce5a504af0dc37340ff487e4d3ab9854edc6d09f8613ec",
+    "manifest_sha256": "fcf598ed242bc669424e81d808ec5aaa6aa53fce0e372189f4660aed7949f14f",
+    "producer_revision": "25be364f96b8f175cabc1817598fd857ef246f3d"
+  },
+  "assessment_at": "2026-12-08T14:24:47Z",
+  "checks": {
+    "actual_review_job_steps": "all successful",
+    "all53_original_site_bytes_and_manifest": "unchanged through review",
+    "actual_companion": "preserved exact0d8eaf87",
+    "native97_cli_intake_receipt": "byte-identical9176eda1",
+    "Hygiene6aa_complete_declaration": "passed,36surfaces20implemented16unknown",
+    "companion_methods": 6,
+    "navigation_methods": 6,
+    "publisher_methods": 11,
+    "total_focused_methods": 23,
+    "owner_target_navigation_and_publisher_workflow": "unchanged"
+  },
+  "model_scope": {
+    "implemented": "The final sealed website export implements the landing and nineteen Intelligence UI surfaces. UI delivery, model availability, findings and human acceptance are independent.",
+    "other_surfaces": "Applicability of the sixteen other registry surfaces remains unknown; no not-applicable decision or delivery is inferred.",
+    "site_files": 53,
+    "logical_routes": 39,
+    "available_models": [
+      "audits",
+      "core",
+      "sanity"
+    ],
+    "modules": {
+      "audits": {
+        "selection_state": "available",
+        "presentation_state": "available",
+        "source_as_of": "2026-12-08T14:05:24Z",
+        "source": {
+          "repository": "egohygiene/.github",
+          "revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        },
+        "presentation_sha256": "cb1e439a956192d668ce02564bdbd3654100027756cce637c8555468bcb6f178"
+      },
+      "core": {
+        "selection_state": "partial",
+        "presentation_state": "partial",
+        "source_as_of": "2026-12-08T13:34:35Z",
+        "source": {
+          "repository": "egohygiene/relay",
+          "revision": "7c5fe2b5e06d88fbf3c88fc5df61cab5b473b4c9",
+          "run_attempt": 1,
+          "run_id": 48072047943,
+          "workflow_path": ".github/workflows/repository-intelligence.yml"
+        },
+        "presentation_sha256": "733f7e433425f6c627e6a16f8975f7b751f92d2540bba90cc6aecd94ca172857"
+      },
+      "sanity": {
+        "selection_state": "available",
+        "presentation_state": "available",
+        "source_as_of": "2026-12-08T14:05:24Z",
+        "source": {
+          "repository": "egohygiene/.github",
+          "revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        },
+        "presentation_sha256": "d7424661cf14a6c8012843adc5d85354d7818d50155e148cb7dde4c711ceda7b"
+      }
+    },
+    "Core_observed_repositories": [
+      "egohygiene/relay"
+    ],
+    "navigation_public_rows": 30,
+    "navigation_publications": 3,
+    "navigation_source_declarations": 4,
+    "navigation_unknown_destinations": 23,
+    "dated_endpoint_checks": {
+      "reachable": 5,
+      "unavailable": 2
+    },
+    "navigation_is_model_coverage": false,
+    "audit_findings": {
+      "total": 3,
+      "positive": 2,
+      "maintenance_risk": 1,
+      "auto_created_issues": 0
+    },
+    "audit_scope_repositories": [
+      "egohygiene/.github",
+      "egohygiene/egohygiene.io",
+      "egohygiene/relay"
+    ],
+    "audit_scope_boundary": "A partial authored source-boundary audit of three selected public repositories, not an organization-wide scanner pass.",
+    "sanity_scope_repositories": [
+      "egohygiene/.github",
+      "egohygiene/aether",
+      "egohygiene/egohygiene.io",
+      "egohygiene/egolint",
+      "egohygiene/hygiene",
+      "egohygiene/identity",
+      "egohygiene/observatory",
+      "egohygiene/relay"
+    ],
+    "sanity_execution": "partial",
+    "sanity_components": 8,
+    "sanity_relationships": 9,
+    "sanity_dimensions": 17,
+    "sanity_concerns": 4,
+    "sanity_questions": 4,
+    "sanity_governance": null,
+    "human_ratification": "unavailable; no human record supplied",
+    "export_evaluated_at": "2026-12-08T14:08:34Z",
+    "publication_at_assessment": "selected-enriched-candidate-unpublished",
+    "operator_assessed_at": "2026-12-08T14:24:47Z"
+  },
+  "publication": {
+    "selected_candidate": "unpublished",
+    "prior_publication_sha256": "0fcf249a88e1b34fd111eed9155c8051ea6476a0f30cd980ba53b61734d58d15",
+    "local_full_publisher_preparation": "pending clean committed source check",
+    "provider_prepare": "not-run",
+    "Pages_deployment": "not-run",
+    "restore_exercised": false
+  },
+  "decision_impact": "ADR not required: an exact operational artifact/declaration selection through the existing publisher; no new schema, owner, host, deployment mechanism or ADR disposition.",
+  "limits": [
+    "Model availability is not clean findings, complete collection, human ratification or full organization coverage.",
+    "The first Core-only review480751 remains an unselected intermediate proof.",
+    "The existing publisher must reauthenticate this review, capture every prior byte and retain recovery before the authorized Pages deployment."
+  ]
+}
