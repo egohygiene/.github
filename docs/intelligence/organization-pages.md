@@ -28,8 +28,10 @@ Older qualification/publication sections below remain historical checkpoints.
 
 The exact selected owner sources are:
 
-- Relay `d15cacd987ef1f98a6b94b051a42925eb91f8cc7`, retaining the native
-  sealed-export and public-admission checks already exercised by the review.
+- Relay `ae37eb55d30e26a6df590efc39a8edcfe579825a`, adding the narrow browser
+  identity-resource profile. The historical successful review used `d15cacd`;
+  the [receiver-source qualification](../reviews/2026-12-08-identity-receiver-adoption.md)
+  records this later adoption separately from that original provider proof.
 - Hygiene `6aa97ae2bf44abacb83e698281c1fffdba8eaf49`, selecting the explicit
   organization export hosting dialect, unchanged v1 state/route/privacy rules,
   and canonical compositor/publication ownership reconciliation.
@@ -44,6 +46,30 @@ schemas and the registry for the complete validation call. Caller bytecode,
 preloaded helper modules and later changes to the original checkout cannot
 replace those checked inputs. The selected helper import state is restored and
 the snapshot removed afterward. See the [source qualification](../reviews/2026-12-07-publisher-owner-source.md).
+
+### Browser identity receiver adoption — source only
+
+The review action and selected publisher owner now name the same immutable
+Relay `ae37eb5` source. Its retained resource set includes the explicit static
+Hygiene496 admission lock and unchanged af9 public mirror. The unrelated shared
+collector's newer default is not used by this receiver. The original selected
+producer/run/attempt/artifact/receipts, target, Hygiene owner, declaration,
+assessment and recovery records remain unchanged.
+
+This profile supports the website's existing approved Ego Hygiene ICO/PNG,
+Apple180, manifest192/512 and notice assets. It accepts only the closed local
+browser manifest and the exact CSP addition `manifest-src 'self'`; other
+network, worker, object and script limits remain. Custom-host/query links
+remain a separate compatibility gate.
+
+The actual new 53-file local website export and prior 44-file compatible export
+both pass through this publisher's retained owner snapshot and native CLI.
+Their original model hashes/clocks are unchanged and both receipts remain
+review-only with `deployment_authorized: false`. This source upgrade does not
+select the new website producer, create provider evidence, prepare the missing
+historical archive, change Pages configuration, or publish the new UI. The
+existing retained-model review and separately authorized publication stages
+still apply. See the [bounded evidence](../reviews/2026-12-08-identity-receiver-adoption.json).
 
 The [complete declaration](../../publication/organization-site-surfaces.json)
 uses the narrowly scoped v2 hosting profile and the same 36-surface registry.

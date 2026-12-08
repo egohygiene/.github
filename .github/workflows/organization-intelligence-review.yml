@@ -193,7 +193,7 @@ jobs:
 
       - name: Verify producer-owned export for review
         id: verify
-        uses: egohygiene/relay/actions/repository-intelligence-static-intake@d15cacd987ef1f98a6b94b051a42925eb91f8cc7
+        uses: egohygiene/relay/actions/repository-intelligence-static-intake@ae37eb55d30e26a6df590efc39a8edcfe579825a
         with:
           archive: .cache/organization-intelligence/transport/export.zip
           archive-sha256: ${{ inputs.archive_sha256 }}
