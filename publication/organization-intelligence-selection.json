@@ -17,13 +17,13 @@
   },
   "owners": {
     "relay": {
-      "revision": "125aefb25deda5d0544234db4f1da41291127699",
+      "revision": "97c9e9dc06e0fc1ed4a933db431b13954c8807cd",
       "files": {
         "actions/repository-intelligence-static-intake/scripts/static_intake.py": "6d828e2423de23a978c3bf24844e83eaf99a8c9288cf718b9e3d65e1f977ea52",
         "actions/repository-intelligence-static-intake/contracts/export-owner.v1.lock.json": "0cb161c7649a2086564e8daf1db8bba2f07a78f9799ec55564c834b14743ecb1",
         "actions/repository-intelligence-static-intake/contracts/organization-intelligence-export.v1.schema.json": "5e810f850a8c4fc9167fb65b9b707e7ea75e45eafa98f31a0dc5437806464957",
         "actions/repository-intelligence-static-intake/contracts/organization-routes.v1.json": "ee34306a5124dad52a0dfb01ac4a6f3edef6989856afe239e8680c23ab4c4391",
-        "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json": "a2e55c8a0ba4e4b5a546a0bc1ac75c8d4b705c517adca60e11fbf2fb99cca405",
+        "actions/repository-intelligence-static-intake/contracts/static-intake-receipt.v1.schema.json": "baa4c21d58f2d653da15b455b880923f2a03621beb06e186c79b734632f5cabb",
         "actions/repository-intelligence/scripts/public_catalog_admission.py": "3e0c1be5be2f7239a20bbcfeacbbed335140f8f3ba1cf1d7d5220db698fed692",
         "actions/repository-intelligence/contracts/public-repositories.hygiene-49639c1.json": "af9c7186ded0bb57b18741eaa5905314b96d6adb03736946c868e0fc4aa50b26",
         "actions/repository-intelligence-static-intake/contracts/public-catalog-admission.hygiene-49639c1.v1.lock.json": "c7ed36734d8474bb11e866286e159c5af13fae0d69d64884db9d9973f786fe32",
