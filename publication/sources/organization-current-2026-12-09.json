@@ -1,0 +1,215 @@
+{
+  "schema": "egohygiene.github.organization-intelligence-source/v1",
+  "target": {
+    "base_path": "/.github/",
+    "origin": "https://egohygiene.github.io"
+  },
+  "semantic_owner": "egohygiene/.github",
+  "source_compositor": "egohygiene/egohygiene.io",
+  "publication_repository": "egohygiene/.github",
+  "producer_revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+  "review": {
+    "run_id": 48299013229,
+    "run_attempt": 1,
+    "consumer_revision": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+    "artifact_id": 16281671903,
+    "archive_sha256": "91161077fc10066c246a70e8048affa120edc418102c28bba3dc73c9d7dd0468",
+    "intake_receipt_sha256": "b634c3b44ab3cb43f80fa8a426efdf6d6561f361a8653732f3ddf8295d079cfd",
+    "selection_receipt_sha256": "ea79ea11bcad2090224a0e93e87d2c6242a48f73b565796ea46cd86acf3a35dd",
+    "manifest_sha256": "3f10ef4c39f3c131e1d24d70e88ff74ad0a1a84913de95d4b4d229a6a67d2e0d",
+    "producer_revision": "69f22441b585c554dd6482f619fb3f67e540d974"
+  },
+  "producer_export": {
+    "run_id": 48297239473,
+    "run_attempt": 1,
+    "static_artifact_id": 16280618174,
+    "static_archive_sha256": "ce28968cdba9a79956dfad2b0fd8de0acbe58bc3758e7061f315fc4a055be011",
+    "selection_artifact_id": 16280942941,
+    "selection_archive_sha256": "a89ef618b46f58efde44a157d2d6281857a6157d72661a2d51a435c7302531e2"
+  },
+  "assessment": {
+    "implemented": "The final sealed website export implements the landing and nineteen Intelligence UI surfaces. UI delivery, model availability, findings and human acceptance are independent.",
+    "other_surfaces": "Applicability of the sixteen other registry surfaces remains unknown; no not-applicable decision or delivery is inferred.",
+    "site_files": 53,
+    "logical_routes": 39,
+    "available_models": [
+      "audits",
+      "core",
+      "sanity"
+    ],
+    "modules": {
+      "audits": {
+        "selection_state": "available",
+        "presentation_state": "available",
+        "source_as_of": "2026-12-08T14:05:24Z",
+        "source": {
+          "repository": "egohygiene/.github",
+          "revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        },
+        "presentation_sha256": "cb1e439a956192d668ce02564bdbd3654100027756cce637c8555468bcb6f178"
+      },
+      "core": {
+        "selection_state": "partial",
+        "presentation_state": "partial",
+        "source_as_of": "2026-12-09T11:16:04Z",
+        "source": {
+          "repository": "egohygiene/relay",
+          "revision": "304217eefa69031accde6fbdc5640ed0c3a52db6",
+          "run_attempt": 1,
+          "run_id": 48292764330,
+          "workflow_path": ".github/workflows/repository-intelligence.yml"
+        },
+        "presentation_sha256": "bf9836018d5fa31da0123538e90060c8dcad80371f192af5eb12399aa0a4f0b9"
+      },
+      "sanity": {
+        "selection_state": "available",
+        "presentation_state": "available",
+        "source_as_of": "2026-12-08T14:05:24Z",
+        "source": {
+          "repository": "egohygiene/.github",
+          "revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        },
+        "presentation_sha256": "d7424661cf14a6c8012843adc5d85354d7818d50155e148cb7dde4c711ceda7b"
+      }
+    },
+    "Core_observed_repositories": [
+      "egohygiene/akashic",
+      "egohygiene/empathy",
+      "egohygiene/identity"
+    ],
+    "navigation_public_rows": 30,
+    "navigation_publications": 3,
+    "navigation_source_declarations": 4,
+    "navigation_unknown_destinations": 23,
+    "dated_endpoint_checks": {
+      "reachable": 5,
+      "unavailable": 2
+    },
+    "navigation_is_model_coverage": false,
+    "audit_findings": {
+      "total": 3,
+      "positive": 2,
+      "maintenance_risk": 1,
+      "auto_created_issues": 0
+    },
+    "audit_scope_repositories": [
+      "egohygiene/.github",
+      "egohygiene/egohygiene.io",
+      "egohygiene/relay"
+    ],
+    "audit_scope_boundary": "A partial authored source-boundary audit of three selected public repositories, not an organization-wide scanner pass.",
+    "sanity_scope_repositories": [
+      "egohygiene/.github",
+      "egohygiene/aether",
+      "egohygiene/egohygiene.io",
+      "egohygiene/egolint",
+      "egohygiene/hygiene",
+      "egohygiene/identity",
+      "egohygiene/observatory",
+      "egohygiene/relay"
+    ],
+    "sanity_execution": "partial",
+    "sanity_components": 8,
+    "sanity_relationships": 9,
+    "sanity_dimensions": 17,
+    "sanity_concerns": 4,
+    "sanity_questions": 4,
+    "sanity_governance": null,
+    "human_ratification": "unavailable; no human record supplied",
+    "export_evaluated_at": "2026-12-09T11:38:30Z",
+    "publication_at_assessment": "three-consumer-candidate-unpublished",
+    "Core_explicit_null_context_repositories": [
+      "egohygiene/egolint",
+      "egohygiene/holon",
+      "egohygiene/hygiene",
+      "egohygiene/mantle",
+      "egohygiene/realm",
+      "egohygiene/relay"
+    ],
+    "Core_publication_records": [
+      {
+        "repository": "egohygiene/akashic",
+        "publication_state": "available",
+        "source_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+        "snapshot_matches_publication": true,
+        "observed_at": "2026-12-09T06:49:20Z",
+        "declared_routes": 18
+      },
+      {
+        "repository": "egohygiene/empathy",
+        "publication_state": "available",
+        "source_commit": "1a0d942ae5f14469c6dcbc72f3a2e3e6126b9d41",
+        "snapshot_matches_publication": false,
+        "observed_at": "2026-12-09T08:27:02Z",
+        "declared_routes": 18
+      },
+      {
+        "repository": "egohygiene/identity",
+        "publication_state": "available",
+        "source_commit": "f153c2ad5d96d50fd7219def8c55ce03a83110ee",
+        "snapshot_matches_publication": true,
+        "observed_at": "2026-12-09T11:11:34Z",
+        "declared_routes": 18
+      }
+    ],
+    "operator_assessed_at": "2026-12-09T12:17:43Z",
+    "scope_boundary": "Three genuinely observed public Core consumers, six explicitly unavailable public context roots, thirty independent directory identities, and separate partial authored Audit/Sanity projections; no whole-organization or latest-head claim.",
+    "navigation_publication_map": {
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-09.publications.json",
+      "sha256": "b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce",
+      "navigation_as_of": "2026-12-09T11:16:04Z"
+    },
+    "separate_comparison_boundary": "The selected fleet and publication observations are frozen before the later Identity consumer Compare publication. That later comparison is not imported into this organization fleet snapshot.",
+    "directory_counts_source": "The unchanged f755 directory projection supplies30 identities and its recorded/source-declared/unknown counts. These counts do not describe the three independently selected Core publication rows."
+  },
+  "canonical_reports": {
+    "source_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+    "audit": "https://github.com/egohygiene/.github/blob/c4f843ad6aa30a178cf9407d1bb600843986fdc4/audits/organization-intelligence-boundaries-20261208T133356Z.md",
+    "audit_sidecar": "https://github.com/egohygiene/.github/blob/c4f843ad6aa30a178cf9407d1bb600843986fdc4/audits/organization-intelligence-boundaries-20261208T133356Z.json",
+    "sanity": "https://github.com/egohygiene/.github/blob/c4f843ad6aa30a178cf9407d1bb600843986fdc4/audits/organization-foundation-sanity-20261208.sanity.json"
+  },
+  "authority": {
+    "publication": "Explicit repository-owner request for this six-checkpoint batch, followed by the existing reviewed source/prepare/manual publication boundaries. This artifact reference alone grants no deployment authority.",
+    "adr": "ADR-0006/0007 remain proposed with null approval; source implementation, merge and publication do not ratify architecture."
+  },
+  "prior_live_publication": {
+    "consumer_revision": "9d38309d5a3d5eff263779e70a2adf5fec245ee3",
+    "producer_revision": "25be364f96b8f175cabc1817598fd857ef246f3d",
+    "publication_sha256": "030b49198c53f5add097e086dd06fcb4db183bb01667c1b0cd09bc1ee50d69a3",
+    "producer_files": 53,
+    "original_export_as_of": "2026-12-08T14:08:34Z",
+    "read_only_baseline_observed_at": "2026-12-09T12:11:26.871976+00:00",
+    "independent_prior_content_check": "52 canonical HTTPS producer content files plus the separate publication manifest; empty .nojekyll verified locally, complete54-file local site native-validated.",
+    "status": "Existing030b remains the prior observed publication. The official publisher must recapture and retain complete prior bytes before deployment; this independent local baseline is not a provider-retained recovery artifact or an exercised restore."
+  },
+  "qualification": {
+    "review_source": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+    "review_run_id": 48299013229,
+    "review_run_attempt": 1,
+    "review_run_conclusion": "success",
+    "review_required_steps": "success; actual provider step states remain authoritative",
+    "original_export_site_bytes_unchanged": 53,
+    "native_review_receipt_byte_equal": true,
+    "actual_companion_byte_equal_to_producer": true,
+    "independent_companion_cli_verified": true,
+    "deployment_authorized_by_intake": false,
+    "actual_review_artifact_sha256": "91161077fc10066c246a70e8048affa120edc418102c28bba3dc73c9d7dd0468",
+    "actual_review_artifact_size_bytes": 788929,
+    "source_packet_containing_revision": "Deliberately absent; the following declaration selects this committed source packet by its existing immutable Git revision."
+  },
+  "limits": [
+    "The packet selects actual retained export/review inputs; it does not claim Pages preparation, publication, restore or stable organization release.",
+    "The three public snapshots retain their original capture and coverage states; six unavailable contexts are not six observed models.",
+    "Audit/Sanity model14:05:24 and authored Audit13:39:50/Sanity13:40:37 onDec8 remain unchanged, partial and human-unratified; export evaluation11:38:30 onDec9 is separate.",
+    "Empathy publication1a0 differs from its868 retained snapshot; frozen Identity f153 observation is not a latest-head assertion.",
+    "ADR0006/0007 remain proposed/null; agent output and publication do not ratify architecture."
+  ]
+}
