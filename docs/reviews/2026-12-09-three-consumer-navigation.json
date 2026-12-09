@@ -1,0 +1,86 @@
+{
+  "status": "source-qualified-not-published",
+  "checked_at": "2026-12-09T12:01:47Z",
+  "scope": "Source-only independently selected navigation input for the existing organization review; no new hosted export, review, Pages preparation or publication claim.",
+  "base_revision": "76a7529f329d61fe350f11366d702014cf4f43d9",
+  "target": {
+    "origin": "https://egohygiene.github.io",
+    "base_path": "/.github/"
+  },
+  "navigation_assessed_at": "2026-12-09T11:16:04Z",
+  "website_source": {
+    "repository": "egohygiene/egohygiene.io",
+    "revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+    "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-09.publications.json",
+    "local_path": "publication/sources/repository-publications-2026-12-09.json",
+    "sha256": "b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce",
+    "actual_main_observed_at": "2026-12-09T12:01:35Z",
+    "source_blob_and_local_copy_byte_equal": true,
+    "tree": "a6d6939cdb6af2a090dd8fb75177c78aaeadf97b",
+    "reviewed_pull_request_url": "https://github.com/egohygiene/egohygiene.io/pull/176"
+  },
+  "directory": {
+    "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+    "path": "docs/intelligence/repository-directory.json",
+    "sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4",
+    "navigation_rows": 30,
+    "model_coverage_claim": false
+  },
+  "selected_publications": [
+    {
+      "repository": "egohygiene/akashic",
+      "source_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+      "generator_commit": "5de708368b42601e140c58f4ab8f305fe2dc5c82",
+      "observed_at": "2026-12-09T06:49:20Z",
+      "publication_evidence": "https://github.com/egohygiene/akashic/actions/runs/48242599497/attempts/2",
+      "declared_surfaces": 18
+    },
+    {
+      "repository": "egohygiene/empathy",
+      "source_commit": "1a0d942ae5f14469c6dcbc72f3a2e3e6126b9d41",
+      "generator_commit": "7363ce0a0f9079e19a8b5de8cb3ebb6717d73c17",
+      "observed_at": "2026-12-09T08:27:02Z",
+      "publication_evidence": "https://github.com/egohygiene/empathy/actions/runs/48258675125/attempts/1",
+      "declared_surfaces": 18
+    },
+    {
+      "repository": "egohygiene/identity",
+      "source_commit": "f153c2ad5d96d50fd7219def8c55ce03a83110ee",
+      "generator_commit": "f186bc170b6858a26f8542a0afd246d18aad9414",
+      "observed_at": "2026-12-09T11:11:34Z",
+      "publication_evidence": "https://github.com/egohygiene/identity/actions/runs/48288249182",
+      "declared_surfaces": 18
+    }
+  ],
+  "Identity_observation_basis": "The original whole-success f153 publisher 48288249182/1 live verification step completed at 11:11:34Z; this is a provider observation, not a truncated independent timestamp or later Compare publication.",
+  "native_navigation": {
+    "owner_revision": "97c9e9dc06e0fc1ed4a933db431b13954c8807cd",
+    "script_sha256": "6d828e2423de23a978c3bf24844e83eaf99a8c9288cf718b9e3d65e1f977ea52",
+    "declared_destinations": 54,
+    "contextual_destination_controls": 54,
+    "negative_controls": [
+      "undeclared_custom_host",
+      "undeclared_context",
+      "before_selected_provider_live_observation",
+      "identity_work_without_publication_map",
+      "empathy_context_without_publication_map"
+    ],
+    "scope": "Exact owner navigation projection and Profile branches; candidate archives do not supply their own controller policy."
+  },
+  "source_preservation": {
+    "workflow_scalar_substitutions": 3,
+    "owning_source_comment_substitution": 1,
+    "inverse_restores_base_workflow": true,
+    "events_permissions_transport_artifact_source_expiry_and_upload_rules": "unchanged",
+    "old_630_map_final_selector_declaration_source_packet_Pages_workflow_and_helpers": "byte-identical",
+    "Relay97_Hygiene6aa_companion_inventory7576_directory_and_proposed_ADRs": "unchanged"
+  },
+  "limits": [
+    "This navigation map is a frozen publication observation, not a latest-head assertion; Empathy publication1a0 intentionally differs from its868 retained snapshot.",
+    "Three observed fleet models and six explicit null-artifact contexts remain separate from thirty directory identities.",
+    "Actual main website export, authenticated organization review and immutable source packet/declaration/selector remain subsequent distinct stages.",
+    "Existing prepare-only, independent actual handoff, explicit publication, full prior-site recovery and canonical HTTPS/browser proof remain required.",
+    "No human architecture, creative or release disposition follows from source validation."
+  ],
+  "decision_impact": "ADR not required: refresh existing independently selected public navigation input; no schema, ownership, authority, normalizer, registry or publisher boundary changes."
+}
