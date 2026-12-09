@@ -5,15 +5,15 @@
     "base_path": "/.github/"
   },
   "review": {
-    "run_id": 48080377088,
+    "run_id": 48299013229,
     "run_attempt": 1,
-    "consumer_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
-    "artifact_id": 16175038739,
-    "archive_sha256": "bacc4da42b5ce3b50a508018d33c44264b1fe67f289a7d6c0da2920c182ca591",
-    "intake_receipt_sha256": "9176eda1d73136db3326a1f53df864ab13ce20d2a5114a6ce561b32c417e5547",
-    "selection_receipt_sha256": "0d8eaf87a742eec381ce5a504af0dc37340ff487e4d3ab9854edc6d09f8613ec",
-    "manifest_sha256": "fcf598ed242bc669424e81d808ec5aaa6aa53fce0e372189f4660aed7949f14f",
-    "producer_revision": "25be364f96b8f175cabc1817598fd857ef246f3d"
+    "consumer_revision": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+    "artifact_id": 16281671903,
+    "archive_sha256": "91161077fc10066c246a70e8048affa120edc418102c28bba3dc73c9d7dd0468",
+    "intake_receipt_sha256": "b634c3b44ab3cb43f80fa8a426efdf6d6561f361a8653732f3ddf8295d079cfd",
+    "selection_receipt_sha256": "ea79ea11bcad2090224a0e93e87d2c6242a48f73b565796ea46cd86acf3a35dd",
+    "manifest_sha256": "3f10ef4c39f3c131e1d24d70e88ff74ad0a1a84913de95d4b4d229a6a67d2e0d",
+    "producer_revision": "69f22441b585c554dd6482f619fb3f67e540d974"
   },
   "owners": {
     "relay": {
@@ -47,11 +47,11 @@
   },
   "declaration": {
     "path": "publication/organization-site-surfaces.json",
-    "sha256": "1f9864948402df5928e47bac3858baa3516cbdb44df07402fae3573e519d0701"
+    "sha256": "3d367aca19a2754e6ee61d47bd2078f6db00047aa626cbe5c777b381fce14248"
   },
-  "assessment_at": "2026-12-08T14:24:47Z",
+  "assessment_at": "2026-12-09T12:17:43Z",
   "navigation": {
-    "assessed_at": "2026-12-08T04:49:22Z",
+    "assessed_at": "2026-12-09T11:16:04Z",
     "directory": {
       "repository": "egohygiene/.github",
       "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
@@ -61,10 +61,10 @@
     },
     "publications": {
       "repository": "egohygiene/egohygiene.io",
-      "revision": "04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead",
-      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-08.publications.json",
-      "local_path": "publication/sources/repository-publications-2026-12-08.json",
-      "sha256": "63031c1c5ce7ec9a0d73377c9ac81eda07447f32d37260103a3b92404809546e"
+      "revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-09.publications.json",
+      "local_path": "publication/sources/repository-publications-2026-12-09.json",
+      "sha256": "b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce"
     }
   }
 }

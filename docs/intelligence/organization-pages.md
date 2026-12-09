@@ -1,5 +1,51 @@
 # Organization Intelligence Pages publisher
 
+## Reviewed three-consumer candidate — 2026-12-09
+
+[PR90](https://github.com/egohygiene/.github/pull/90) selects actual website
+source `69f22441b585c554dd6482f619fb3f67e540d974` and successful export
+[48297239473/1](https://github.com/egohygiene/egohygiene.io/actions/runs/48297239473).
+Authenticated organization [review48299013229/1](https://github.com/egohygiene/.github/actions/runs/48299013229)
+at controller source `118cdd41600b86a1f52cca51ce3ba7aa539d2c52` succeeded. Its exact
+artifact 16281671903/ZIP`91161077` preserves all 53 producer files, original
+manifest and genuine companion byte-for-byte; intake`b634c3b4` remains review-only
+with deployment unauthorized.
+
+The immutable [source packet](../../publication/sources/organization-current-2026-12-09.json) was committed first
+at `d8071267873ced30221ed21a39f8b3b9ea7f4dab`. The complete declaration keeps
+36 surface IDs, 20 implemented/unpublished and 16 unknown, with that existing
+semantic source and actual website renderer. Selector SHA256 is
+`b0cde505b2ff24fa6c9bf0d0e5a8dc45d2f3cc3cae1fbaede8080b4b912e5cfe`; declaration SHA256 is
+`3d367aca19a2754e6ee61d47bd2078f6db00047aa626cbe5c777b381fce14248`. The independent navigation map remains
+`b0465866` at 11:16:04Z through unchanged Relay97/Hygiene6aa/inventory7576 owners.
+
+The selected Core snapshot observes Identity, Empathy and Akashic at 11:16:04Z,
+with six explicit null-artifact public contexts; this is distinct from 30 directory
+identities. All three selected publication records supply 54 declared routes.
+Empathy's publication1a0 differs explicitly from its868 snapshot. Frozen Identity
+f153 observation predates the later consumer Compare; it is not relabeled latest.
+Audit/Sanity model14:05:24Z onDecember8 and authored report clocks13:39:50/13:40:37
+remain unchanged, partial and human-unratified. Export evaluation11:38:30Z
+onDecember9 does not refresh those observations.
+
+At public functional source `dd1791d97aa938eed174859866718633d84caffc`, the existing controller
+verified the genuine review ZIP through retained native owners, exact declaration
+and full53-file producer inventory. Its local handoff stays `local-unverified`;
+the deployment boundary correctly rejects it. See the [source qualification](../reviews/2026-12-09-three-consumer-publication-selection.json).
+The separate 53-file inventory includes an empty local marker; prepared site 54
+also includes consumer metadata. No new HTTP or official Pages-tar count is
+claimed by this local replay.
+
+Prior030b remains the separately observed live site: the independent12:11
+normal-TLS baseline retained 52 producer content files, the publication manifest
+and local marker. The official publisher must still retain complete prior
+recovery before replacement. After reviewed integration, run the existing
+prepare-only workflow with the exact selector hash, independently verify its
+actual handoff, then use the existing explicit publication/recovery/live stages.
+No new Pages preparation or deployment, exercised restore, stable release, broad
+parent closure or human ADR acceptance is claimed by this source checkpoint.
+
+
 The organization publisher consumes an existing sealed review artifact. The
 website remains the UI/export owner; Hygiene owns declarations and Relay owns
 static-export validation. This publisher adds no renderer, model assembler,
