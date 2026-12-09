@@ -1,0 +1,149 @@
+{
+  "status": "reviewed-source-candidate-not-published",
+  "checked_at": "2026-12-09T12:23:22Z",
+  "scope": "Select the actual successful three-consumer website export and authenticated organization review through the existing publisher; no actual Pages preparation/publication claim.",
+  "source_base": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+  "source_packet": {
+    "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
+    "tree": "cc076f19d28569ecbe49ddb32f8dbfa68ddabb1a",
+    "path": "publication/sources/organization-current-2026-12-09.json",
+    "sha256": "b591391e433d6bcad78e6742d0f7f0ce8e59b375bde5b3ad4ce097e1f3b4d699",
+    "public_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json"
+  },
+  "functional_source": {
+    "revision": "dd1791d97aa938eed174859866718633d84caffc",
+    "tree": "4176f31e8ea975a85b7af47e9bca25dc4f908901",
+    "pull_request": "https://github.com/egohygiene/.github/pull/90",
+    "scope": "The local native preparation below represents this actual public functional source. This containing docs-only revision is not its own represented identifier."
+  },
+  "website_source": "69f22441b585c554dd6482f619fb3f67e540d974",
+  "actual_export": {
+    "run_id": 48297239473,
+    "run_attempt": 1,
+    "static_artifact_id": 16280618174,
+    "static_archive_sha256": "ce28968cdba9a79956dfad2b0fd8de0acbe58bc3758e7061f315fc4a055be011",
+    "selection_artifact_id": 16280942941,
+    "selection_archive_sha256": "a89ef618b46f58efde44a157d2d6281857a6157d72661a2d51a435c7302531e2"
+  },
+  "actual_review": {
+    "run_id": 48299013229,
+    "run_attempt": 1,
+    "consumer_revision": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+    "artifact_id": 16281671903,
+    "archive_sha256": "91161077fc10066c246a70e8048affa120edc418102c28bba3dc73c9d7dd0468",
+    "intake_receipt_sha256": "b634c3b44ab3cb43f80fa8a426efdf6d6561f361a8653732f3ddf8295d079cfd",
+    "selection_receipt_sha256": "ea79ea11bcad2090224a0e93e87d2c6242a48f73b565796ea46cd86acf3a35dd",
+    "manifest_sha256": "3f10ef4c39f3c131e1d24d70e88ff74ad0a1a84913de95d4b4d229a6a67d2e0d",
+    "producer_revision": "69f22441b585c554dd6482f619fb3f67e540d974"
+  },
+  "selection_sha256": "b0cde505b2ff24fa6c9bf0d0e5a8dc45d2f3cc3cae1fbaede8080b4b912e5cfe",
+  "declaration_sha256": "3d367aca19a2754e6ee61d47bd2078f6db00047aa626cbe5c777b381fce14248",
+  "declaration_scope": {
+    "registry_surfaces": 36,
+    "implemented_unpublished": 20,
+    "unresolved_applicability_and_delivery": 16,
+    "semantic_source_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
+    "renderer_revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+    "topology_ownership_and_applicability_states": "unchanged"
+  },
+  "module_clocks": {
+    "audits": {
+      "selection_state": "available",
+      "presentation_state": "available",
+      "source_as_of": "2026-12-08T14:05:24Z",
+      "presentation_sha256": "cb1e439a956192d668ce02564bdbd3654100027756cce637c8555468bcb6f178"
+    },
+    "core": {
+      "selection_state": "partial",
+      "presentation_state": "partial",
+      "source_as_of": "2026-12-09T11:16:04Z",
+      "presentation_sha256": "bf9836018d5fa31da0123538e90060c8dcad80371f192af5eb12399aa0a4f0b9"
+    },
+    "sanity": {
+      "selection_state": "available",
+      "presentation_state": "available",
+      "source_as_of": "2026-12-08T14:05:24Z",
+      "presentation_sha256": "d7424661cf14a6c8012843adc5d85354d7818d50155e148cb7dde4c711ceda7b"
+    }
+  },
+  "scope_counts": {
+    "observed_Core_models": 3,
+    "explicit_unavailable_public_context_roots": 6,
+    "independent_directory_identities": 30,
+    "Core_publication_records": 3,
+    "declared_consumer_routes": 54,
+    "producer_inventory_files": 53,
+    "logical_routes": 39,
+    "human_ratification": "unavailable"
+  },
+  "navigation": {
+    "assessed_at": "2026-12-09T11:16:04Z",
+    "directory": {
+      "repository": "egohygiene/.github",
+      "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+      "path": "docs/intelligence/repository-directory.json",
+      "local_path": "docs/intelligence/repository-directory.json",
+      "sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4"
+    },
+    "publications": {
+      "repository": "egohygiene/egohygiene.io",
+      "revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+      "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-09.publications.json",
+      "local_path": "publication/sources/repository-publications-2026-12-09.json",
+      "sha256": "b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce"
+    }
+  },
+  "local_native_preparation": {
+    "status": "passed",
+    "checked_at": "2026-12-09T12:20:30.482206+00:00",
+    "scope": "Exact retained native97/Hygiene6aa local controller prepare/check using genuine provider review ZIP; no actual Pages prepare/provider acquisition or publication claim",
+    "functional_source": "dd1791d97aa938eed174859866718633d84caffc",
+    "source_packet_I": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
+    "actual_review": {
+      "archive_sha256": "91161077fc10066c246a70e8048affa120edc418102c28bba3dc73c9d7dd0468",
+      "artifact_id": 16281671903,
+      "consumer_revision": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+      "intake_receipt_sha256": "b634c3b44ab3cb43f80fa8a426efdf6d6561f361a8653732f3ddf8295d079cfd",
+      "manifest_sha256": "3f10ef4c39f3c131e1d24d70e88ff74ad0a1a84913de95d4b4d229a6a67d2e0d",
+      "producer_revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+      "run_attempt": 1,
+      "run_id": 48299013229,
+      "selection_receipt_sha256": "ea79ea11bcad2090224a0e93e87d2c6242a48f73b565796ea46cd86acf3a35dd"
+    },
+    "selection_sha256": "b0cde505b2ff24fa6c9bf0d0e5a8dc45d2f3cc3cae1fbaede8080b4b912e5cfe",
+    "declaration_sha256": "3d367aca19a2754e6ee61d47bd2078f6db00047aa626cbe5c777b381fce14248",
+    "local_publication_sha256": "998d0d0ea35ad1211f97dc1423e38e7f690406c40631051917917884cf195fbd",
+    "acquisition": "local-unverified",
+    "site_files_including_local_marker_and_consumer_publication": 54,
+    "producer_inventory_files": 53,
+    "local_marker": "empty .nojekyll is retained locally; no HTTP/Pages-tar claim",
+    "local_check": "passed",
+    "deployment_boundary": "correctly denied local-unverified",
+    "rendered_producer_bytes_unchanged": true,
+    "original_export_as_of": "2026-12-09T11:38:30Z",
+    "owner_resources": "Unchanged exact11Relay97 +7Hygiene6aa retained files; current7576companioninventory/native b046/f755/navigation11:16 unchanged."
+  },
+  "prior_observed_publication": {
+    "consumer_revision": "9d38309d5a3d5eff263779e70a2adf5fec245ee3",
+    "producer_revision": "25be364f96b8f175cabc1817598fd857ef246f3d",
+    "publication_sha256": "030b49198c53f5add097e086dd06fcb4db183bb01667c1b0cd09bc1ee50d69a3",
+    "producer_files": 53,
+    "original_export_as_of": "2026-12-08T14:08:34Z",
+    "read_only_baseline_observed_at": "2026-12-09T12:11:26.871976+00:00",
+    "independent_prior_content_check": "52 canonical HTTPS producer content files plus the separate publication manifest; empty .nojekyll verified locally, complete54-file local site native-validated.",
+    "status": "Existing030b remains the prior observed publication. The official publisher must recapture and retain complete prior bytes before deployment; this independent local baseline is not a provider-retained recovery artifact or an exercised restore."
+  },
+  "source_preservation": {
+    "immutable_packet_exact_at_I": true,
+    "same36surface_IDs_routes_aliases_requirements_owners_and_states": true,
+    "same11Relay97_and7Hygiene6aa_resources_and_inventory7576": true,
+    "review_and_Pages_workflows_scripts_N_directory_map_old_packet_and_ADRs": "byte-identical to actualN base"
+  },
+  "remaining": [
+    "Root updates/reviews PR90 then uses normal expected-head integration.",
+    "Actual prepare-only on resulting canonical main with the exact selection hash; independently qualify its actual source-bound github-read-only handoff.",
+    "Existing explicit publication independently prepares again, retains complete prior030b recovery before deployment, and verifies canonical HTTPS bytes/browser behavior.",
+    "Original partial coverage, unchanged authored Audit/Sanity and absent human evidence remain literal; no broad parent/release/restore/AT/multi-org acceptance is inferred."
+  ],
+  "decision_impact": "ADR not required: apply the existing artifact/declaration/selection boundary with real evidence; no schema, owner, authority, registry, normalizer, publisher or human disposition change."
+}
