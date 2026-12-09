@@ -203,12 +203,12 @@ jobs:
           base-path: ${{ inputs.base_path }}
           output-directory: .cache/organization-intelligence/verified
           # Independently reviewed controller sources, never files from export.zip.
-          # Directory owner970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b; website owner04dad54b3b8eb4a694a26b6e7f2b2e72b7f97ead.
+          # Directory owner970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b; website owner69f22441b585c554dd6482f619fb3f67e540d974.
           navigation-directory: docs/intelligence/repository-directory.json
           navigation-directory-sha256: f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4
-          navigation-publications: publication/sources/repository-publications-2026-12-08.json
-          navigation-publications-sha256: 63031c1c5ce7ec9a0d73377c9ac81eda07447f32d37260103a3b92404809546e
-          navigation-as-of: "2026-12-08T04:49:22Z"
+          navigation-publications: publication/sources/repository-publications-2026-12-09.json
+          navigation-publications-sha256: b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce
+          navigation-as-of: "2026-12-09T11:16:04Z"
 
       - name: Bind the retained-model companion to the verified export
         if: inputs.producer_profile == 'retained-models'
