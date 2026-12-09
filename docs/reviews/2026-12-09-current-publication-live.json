@@ -1,0 +1,497 @@
+{
+  "status": "actual-publication-and-bounded-browser-verified",
+  "recorded_at": "2026-12-09T14:10:34Z",
+  "scope": "Actual successful organization publication, complete prior recovery, current bytes and bounded normal browser behavior. Human disposition, exercised restore and full-organization acceptance remain separate.",
+  "dashboard_url": "https://egohygiene.github.io/.github/intelligence/",
+  "publisher": {
+    "repository": "egohygiene/.github",
+    "revision": "1a8a6b8bc20a33ddfefa6d9df53049a49fa4b6f0",
+    "tree": "c24c9b5db16232cce44ee85da9db51e5866b7000",
+    "run_id": 48303372777,
+    "run_attempt": 1,
+    "url": "https://github.com/egohygiene/.github/actions/runs/48303372777/attempts/1",
+    "whole_conclusion": "success",
+    "prepare_job": 148301283148,
+    "deploy_job": 148301417646,
+    "all26_steps": "success",
+    "publication_sha256": "6c2fef9c8e76367baffa06db897d011d84ba21a12ffb75ed8d5ad2224f8e5d26",
+    "acquisition": "github-read-only"
+  },
+  "source_chain": {
+    "website_revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+    "website_export_run": 48297239473,
+    "organization_review_run": 48299013229,
+    "organization_review_source": "118cdd41600b86a1f52cca51ce3ba7aa539d2c52",
+    "immutable_source_packet_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
+    "selection_sha256": "b0cde505b2ff24fa6c9bf0d0e5a8dc45d2f3cc3cae1fbaede8080b4b912e5cfe",
+    "declaration_sha256": "3d367aca19a2754e6ee61d47bd2078f6db00047aa626cbe5c777b381fce14248"
+  },
+  "separate_prepare_only": {
+    "run_id": 48302062164,
+    "run_attempt": 1,
+    "url": "https://github.com/egohygiene/.github/actions/runs/48302062164/attempts/1",
+    "whole_conclusion": "success",
+    "deployment": "skipped",
+    "artifact_id": 16284785944,
+    "zip_sha256": "6a18c18ebe27d035003ae5c1d4c16c7c52cc7dfb1221764f8b7b88c897369e2e",
+    "actual_deployable_native_check": "passed",
+    "all58_retained_members_byte_equal_actual_publish_handoff": true
+  },
+  "original_actual_publish_artifacts": [
+    {
+      "id": 16285257108,
+      "name": "github-pages",
+      "zip_sha256": "e7a16104b48acf1b66dcd29c44d3ac13860ff1d518d4eca982ce8f039d8fa487",
+      "zip_bytes": 750944,
+      "created_at": "2026-12-09T12:37:27Z",
+      "expires_at": "2026-12-10T12:37:25Z"
+    },
+    {
+      "id": 16284918596,
+      "name": "organization-intelligence-pages-evidence-48303372777-1",
+      "zip_sha256": "f066f7b7c875cf9b89f9a784ee0728bafe5caaa72ba96a4ec2965b27ca92c8ce",
+      "zip_bytes": 648511,
+      "created_at": "2026-12-09T12:37:43Z",
+      "expires_at": "2027-03-09T12:36:42Z"
+    },
+    {
+      "id": 16284372257,
+      "name": "organization-intelligence-pages-verified-48303372777-1",
+      "zip_sha256": "d76f5066f452909cc1daed19b47481867bded9db6628da6895cde0ea9e71d362",
+      "zip_bytes": 800551,
+      "created_at": "2026-12-09T12:36:54Z",
+      "expires_at": "2027-01-08T12:36:53Z"
+    },
+    {
+      "id": 16284307393,
+      "name": "organization-intelligence-pages-recovery-48303372777-1",
+      "zip_sha256": "1f3c871fdd6b0a5dee82b9b633347c83cae19ad9c2adfe3a57216bf997e78c19",
+      "zip_bytes": 643816,
+      "created_at": "2026-12-09T12:37:25Z",
+      "expires_at": "2027-03-09T12:36:42Z"
+    }
+  ],
+  "current_bytes": {
+    "producer_inventory_files": 53,
+    "producer_HTTP_content_files": 52,
+    "separate_publication_HTTP_files": 1,
+    "prepared_local_site_files": 54,
+    "official_Pages_tar_regular_files": 53,
+    "official_tar_sha256": "0e8efd05b5cc053707a70582acfd824582f3d34d84b19771500c21f68d4d8671",
+    "official_tar_bytes": 3809280,
+    "all_official_payload_bytes_equal_actual_verified_site": true,
+    "marker_role": "Empty .nojekyll is retained locally and in ordinary artifacts; neither HTTP delivery nor official tar inclusion is claimed.",
+    "actual_native_live_receipt_sha256": "5d46bd223044c36920906994526a0f503c0ca430f3b158d084ab90b347c8364c",
+    "actual_native_verified_at": "2026-12-09T12:37:41Z",
+    "actual_native_receipt_run_id": "48303372777",
+    "canonical_HTTP_observation": "All52 producer content files plus publication manifest matched over normal TLS; publication stable before/after at12:42:24.255802Z."
+  },
+  "prior_recovery": {
+    "publication_sha256": "030b49198c53f5add097e086dd06fcb4db183bb01667c1b0cd09bc1ee50d69a3",
+    "retained_site_files": 54,
+    "recovery_artifact_regular_members": 55,
+    "all54_bytes_equal_independent_prepublication_baseline": true,
+    "native_prior_site_check": "passed",
+    "configured_retention_days": 90,
+    "actual_expires_at": "2027-03-09T12:36:42Z",
+    "ordering": {
+      "capture": {
+        "name": "Capture and verify the prior site before deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-09T12:37:15Z",
+        "completed_at": "2026-12-09T12:37:23Z"
+      },
+      "retain_recovery": {
+        "name": "Retain the recovery point before deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-09T12:37:23Z",
+        "completed_at": "2026-12-09T12:37:25Z"
+      },
+      "package_official_Pages": {
+        "name": "Package only the verified public site",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9,
+        "started_at": "2026-12-09T12:37:25Z",
+        "completed_at": "2026-12-09T12:37:27Z"
+      },
+      "deploy": {
+        "name": "Deploy the selected organization Intelligence site",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-09T12:37:27Z",
+        "completed_at": "2026-12-09T12:37:34Z"
+      },
+      "recovery_artifact_created": "2026-12-09T12:37:25Z",
+      "officialPages_artifact_created": "2026-12-09T12:37:27Z",
+      "ordering_verified": true
+    },
+    "evidence_contains_same_recovery_bytes_and_actual_live_receipt": true,
+    "restore_exercised": false
+  },
+  "scope_counts": {
+    "observed_Core_consumers": [
+      "egohygiene/akashic",
+      "egohygiene/empathy",
+      "egohygiene/identity"
+    ],
+    "Core_state": "partial",
+    "explicit_unavailable_public_contexts": 6,
+    "independent_directory_identities": 30,
+    "available_publication_records": 3,
+    "model_destination_URLs": 54,
+    "logical_routes": 39,
+    "Empathy_sourceMatchesSnapshot": false,
+    "scope_is_whole_organization": false,
+    "authored_Audit_scope": "Partial three-repository source-boundary audit.",
+    "authored_Sanity_scope": "Partial eight-owner assessment; human evidence unavailable."
+  },
+  "original_clocks": {
+    "Core_fleet_observed_at": "2026-12-09T11:16:04Z",
+    "Audit_and_Sanity_model_as_of": "2026-12-08T14:05:24Z",
+    "Audit_completed_at": "2026-12-08T13:39:50Z",
+    "Sanity_generated_at": "2026-12-08T13:40:37Z",
+    "export_evaluated_at": "2026-12-09T11:38:30Z",
+    "publication_does_not_retime_models": true
+  },
+  "actual_browser": {
+    "status": "passed-organization-browser-with-explicit-legacy-native-gaps",
+    "started_at": "2026-12-09T12:50:58.240Z",
+    "finished_at": "2026-12-09T12:51:33.717Z",
+    "normal_TLS": true,
+    "certificate_waiver": false,
+    "interception_or_route_fulfillment": false,
+    "layouts": [
+      {
+        "viewport": 1440,
+        "document_width": 1440,
+        "document_width_after_graph": 1440,
+        "model_cards": 3,
+        "directory_rows": 30,
+        "graph_nodes": 140,
+        "graph_edges": 227,
+        "keyboard_pan_zoom": true,
+        "mobile_native_select": false
+      },
+      {
+        "viewport": 390,
+        "document_width": 390,
+        "document_width_after_graph": 390,
+        "model_cards": 3,
+        "directory_rows": 30,
+        "graph_nodes": 140,
+        "graph_edges": 227,
+        "keyboard_pan_zoom": true,
+        "mobile_native_select": true
+      }
+    ],
+    "themes": [
+      {
+        "preference": "light",
+        "effective": "light"
+      },
+      {
+        "preference": "dark",
+        "effective": "dark"
+      },
+      {
+        "preference": "system",
+        "effective": "light"
+      },
+      {
+        "preference": "system",
+        "operating_system": "dark",
+        "effective": "dark"
+      },
+      {
+        "preference": "dark",
+        "reload_persisted": true
+      }
+    ],
+    "model_destination_URLs_in_actual_hash_bound_client": 54,
+    "visible_card_destination_URLs_in_tested_DOM": 36,
+    "Identity_and_Empathy_native_returns": "Overview, Work and Compare controls present; actual Work/Compare returns preserved repository/view context.",
+    "organization_head_resources_verified": 4,
+    "page_errors": 0,
+    "failed_requests": 0,
+    "mobile_visual_limit": "Graph labels are small; native selection/readable inspector work. Label density remains a polish item.",
+    "environment_observations": "Earlier auxiliary IPv6 utility failures are retained separately. Final UI used normal-TLS Chromium and public byte checks used default certificate verification.",
+    "engine": "Chromium 151.0.7922.173"
+  },
+  "separate_Identity_Compare": {
+    "url": "https://identity.egohygiene.io/intelligence/compare/",
+    "producer_run": "https://github.com/egohygiene/identity/actions/runs/48292394767/attempts/1",
+    "source": "538fe98bc0136812db25a04bcb8b8296dd2bf75b",
+    "before_source": "f153c2ad5d96d50fd7219def8c55ce03a83110ee",
+    "actual_normal_TLS_browser_observed_at": "2026-12-09T11:54:26.309Z",
+    "both_genuine_sources_visible_and_return_context_preserved": true,
+    "imported_into_frozen_organization_fleet": false
+  },
+  "Akashic_browser_observation": {
+    "observed_at": "2026-12-09T12:51:33.717Z",
+    "source": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+    "generator": "5de708368b42601e140c58f4ab8f305fe2dc5c82",
+    "missing_return_views": [
+      "intelligence",
+      "work",
+      "compare"
+    ],
+    "verified_favicon_head_assets": 1,
+    "full_native_identity_pack_qualified": false,
+    "tracking_issue": "https://github.com/egohygiene/akashic/issues/235",
+    "separate_adoption_PR": "https://github.com/egohygiene/akashic/pull/236",
+    "scope": "This is the preserved original12:50 browser observation. The separate adoption must obtain its own actual runtime evidence; no deployment or pack approval is inferred here."
+  },
+  "limits": [
+    "Recovery is retained but a restore was not exercised.",
+    "Deployment does not establish human architecture or creative ratification, full organization conformance, every native identity pack, full AT/performance/private/multi-organization or stable release acceptance.",
+    "The unchanged operational source packet/declaration preserve their original prepublication assessment; this separate outcome records actual delivery.",
+    "This containing docs-only revision is not the deployed source and does not invoke the manual publisher."
+  ],
+  "tracker15_reconciliation": {
+    "url": "https://github.com/egohygiene/.github/issues/15",
+    "updated_at": "2026-12-09T13:24:58Z",
+    "title": "Complete organization Intelligence portal at .github/intelligence/",
+    "state": "open",
+    "original_body_preserved_unchanged_below_dated_addendum": true,
+    "verification": "Native API response ends with the exact original body.",
+    "current_delivery": "Actual6c2 organization project publication and native static-artifact pipeline, with three partial Core consumers/six unavailable contexts/thirty directory identities.",
+    "remaining_original_acceptance": [
+      "Direct-summary transport and root-host expectations are not claimed by this different actual pipeline.",
+      "Original Optiflow canary and full AT/fault/large-fleet/recovery acceptance remain open."
+    ],
+    "new_DNS_root_site_deployment_or_human_ratification": false
+  },
+  "Akashic_separate_followup": {
+    "tracking_issue": "https://github.com/egohygiene/akashic/issues/235",
+    "source_adoption_PR": "https://github.com/egohygiene/akashic/pull/236",
+    "intermediate_failed_publisher": {
+      "url": "https://github.com/egohygiene/akashic/actions/runs/48310709869/attempts/1",
+      "run_id": 48310709869,
+      "run_attempt": 1,
+      "result": "startup_failure before jobs",
+      "deployment_from_this_run": false,
+      "bounded_provider_cause": "R2 nested snapshot jobs require caller actions:read even when inactive; local preflight did not establish GitHub permission propagation.",
+      "retry": "No rerun of the failed attempt is inferred."
+    },
+    "permission_followup_PR": "https://github.com/egohygiene/akashic/pull/237",
+    "actual_final_runtime_outcome": {
+      "status": "qualified-actual-main-publication-native-bytes-and-contextual-browser-returns",
+      "url": "https://github.com/egohygiene/akashic/actions/runs/48317541602/attempts/1",
+      "run_id": 48317541602,
+      "run_attempt": 1,
+      "source": "2edfe9a051f916e383235af3129185e3850a36ee",
+      "generator": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "whole_conclusion": "success",
+      "native_manifest_sha256": "80497b850e6b9b910bb1b59c32391b5a0a996065c441caa596f7b7c2922156b0",
+      "provider_jobs": "Five active jobs successful; four intentional inactive-mode jobs skipped (nine total).",
+      "browser": {
+        "started_at": "2026-12-09T14:00:12.281Z",
+        "finished_at": "2026-12-09T14:00:40.412Z",
+        "normal_TLS": true,
+        "certificate_waiver": false,
+        "interception": false,
+        "route_fulfillment": false,
+        "layouts": [
+          {
+            "name": "desktop",
+            "width": 1440,
+            "height": 1000,
+            "all_three_routes_roundtrip": true
+          },
+          {
+            "name": "mobile",
+            "width": 390,
+            "height": 844,
+            "all_three_routes_roundtrip": true
+          }
+        ],
+        "actual_roundtrips": 6,
+        "routes": [
+          "intelligence",
+          "work",
+          "compare"
+        ],
+        "context_and_hydrated_repository_evidence_preserved": true,
+        "navigation_assets_source_hashed": 3,
+        "each_route_HTML_and_single_legacy_favicon_source_hashed": true,
+        "page_errors": 0,
+        "failed_requests": 0,
+        "HTTP_errors": 0,
+        "organization_and_native_manifests_stable": true
+      },
+      "identity_pack_approval": false,
+      "Akashic_two_snapshot_comparison_established": false,
+      "old_source_acquisition_failure_diagnosed_by_this_success": false,
+      "imported_into_frozen_organization_fleet_or_publication_map": false,
+      "source_tree": "7ca10cea8ea2b96823ee1847946f5060b76b6b92",
+      "generator_tree": "9c6481ae65ebd73ebb64ae875472a1a655fd261e",
+      "provider_completed_at": "2026-12-09T13:58:41Z",
+      "native_qualification": {
+        "primary_qualified_at": "2026-12-09T14:08:56.142560+00:00",
+        "independent_reviewed_at": "2026-12-09T14:08:53.931164+00:00",
+        "canonical_HTTP_files_equal_actual_handoff": 33,
+        "canonical_HTTP_last_observed_at": "2026-12-09T14:03:51.946233+00:00",
+        "manifest_stable_before_after": true,
+        "all18_single_canonical_contextual_returns_and_valid_legacy_favicon": true,
+        "exact_selected_native_validator_closure_files": 156,
+        "native_validator_and_consumer_receipt_replay": "passed",
+        "native_files": 33,
+        "native_routes": 18,
+        "nested_standalone_files": 30,
+        "composed_site_files": 105,
+        "official_Pages_tar_files": 104,
+        "official_tar_exact_composed_bytes_except_empty_nojekyll": true,
+        "qualified_original_artifacts": [
+          {
+            "label": "captures",
+            "id": 16293595561,
+            "zip_sha256": "ccd5e91d680e57aff6f557ca84aede4dbfd8aa86cad75a897593024a7e2e2656",
+            "zip_bytes": 16618,
+            "file_count": 5,
+            "expires_at": "2026-12-16T13:55:50Z"
+          },
+          {
+            "label": "deployment-receipt",
+            "id": 16293226232,
+            "zip_sha256": "9494f205699d928d06399986b7304e976b13948d40d3f9abbf7937d0d4853b35",
+            "zip_bytes": 1344,
+            "file_count": 1,
+            "expires_at": "2027-01-08T13:58:29Z"
+          },
+          {
+            "label": "handoff",
+            "id": 16292576674,
+            "zip_sha256": "4ecd16953de62f851d50c4a0a0b52138040025c652714cb436a34c06d974ba42",
+            "zip_bytes": 2571551,
+            "file_count": 107,
+            "expires_at": "2027-01-08T13:57:55Z"
+          },
+          {
+            "label": "live-report",
+            "id": 16292266881,
+            "zip_sha256": "cf5329a5724ab6194338bd40a9e5b54111b795d235f6ca8d20efbd6b65d1e9a6",
+            "zip_bytes": 1277,
+            "file_count": 1,
+            "expires_at": "2027-01-08T13:58:38Z"
+          },
+          {
+            "label": "nested-report",
+            "id": 16293740499,
+            "zip_sha256": "1c09aacdc926bd5fa4e1b9129da0a2f2599777732c4438ec13bfb8df7d9c6447",
+            "zip_bytes": 1682,
+            "file_count": 3,
+            "expires_at": "2027-01-08T13:55:24Z"
+          },
+          {
+            "label": "nested-site",
+            "id": 16293430594,
+            "zip_sha256": "c53a0e2668eda6afd7eca584cdb54129b4563e578a5c9433d7e67a641ca9f595",
+            "zip_bytes": 294068,
+            "file_count": 30,
+            "expires_at": "2027-01-08T13:55:22Z"
+          },
+          {
+            "label": "pages",
+            "id": 16292661560,
+            "zip_sha256": "673db5d11f77a12ba214e5677da396f79169cf9599dd62af6741a2e7696eebff",
+            "zip_bytes": 2539191,
+            "file_count": 1,
+            "expires_at": "2026-12-10T13:57:56Z"
+          },
+          {
+            "label": "producer",
+            "id": 16293620543,
+            "zip_sha256": "ea62fc1c706da657ac8e8a05e1224ee6f51da416821c5967da16585115403e0c",
+            "zip_bytes": 892,
+            "file_count": 1,
+            "expires_at": "2027-01-08T13:55:51Z"
+          },
+          {
+            "label": "seed-receipt",
+            "id": 16292971144,
+            "zip_sha256": "7086d0dbd3951697bb0a482b60a569489bdfdb72b2b9468e1b39da4e9d682f0a",
+            "zip_bytes": 914,
+            "file_count": 1,
+            "expires_at": "2027-01-08T13:57:52Z"
+          },
+          {
+            "label": "snapshot",
+            "id": 16293065994,
+            "zip_sha256": "81e98fddd4e6bdea1dbb65ce70c9545ff8b103ce7768759713d322022c331178",
+            "zip_bytes": 167998,
+            "file_count": 3,
+            "expires_at": "2027-01-08T13:57:51Z"
+          }
+        ],
+        "retained_live_verified_at": "2026-12-09T13:58:38.241Z",
+        "captured_sources_as_of": "2026-12-09T13:55:50Z",
+        "snapshot_comparison": "Unavailable/missing baseline; retained seed is not a two-snapshot comparison.",
+        "partial_or_uncollected_sources": "Git/history/checks/pull requests remain partial; Roadmap/deployments/decisions remain uncollected.",
+        "main_rollback_scope": "Current-only main matrix; frozen rollback was proved by the actual final PR, with no newly exercised rollback on main."
+      }
+    },
+    "intermediate_pull_request_run": {
+      "url": "https://github.com/egohygiene/akashic/actions/runs/48311953765/attempts/1",
+      "run_id": 48311953765,
+      "run_attempt": 1,
+      "source_head": "9afc85c627c2c9e039a4a045b46d415d81ba5f6c",
+      "result": "failure at nested provenance verification after successful native generation and closed validation",
+      "actual_provider_failure_at": "2026-12-09T13:25:44.5340906Z",
+      "permission_parser": "accepted",
+      "bounded_provider_cause": "Nested own-action source_ref carried the raw immutable Relay commit SHA; the wrapper required the full immutable workflow reference. RIW-005/provenance-verification rejected that representation.",
+      "site_upload_and_downstream": "skipped",
+      "deployment_from_this_run": false,
+      "followup": "At this checkpoint PR237 remained held for an upstream exact immutable-reference compatibility fix and coherent consumer repin. That repair is recorded separately below.",
+      "represented_PR_merge_revision": "910f5d83d5791694f25e74e19e8f340bf1313954"
+    },
+    "relay_exact_reference_repair": {
+      "pull_request": "https://github.com/egohygiene/relay/pull/212",
+      "actual_merged_revision": "a9417ae087f6ff179342c86d34022ed074d4e3de",
+      "scope": "Accept the same exact immutable owner/commit in the closed workflow-reference or action-SHA representation, preserving the guard and existing resource owners."
+    },
+    "intermediate_R3_pull_request_run": {
+      "url": "https://github.com/egohygiene/akashic/actions/runs/48315003152/attempts/1",
+      "run_id": 48315003152,
+      "run_attempt": 1,
+      "source_head": "1b85006826f122314f95be2066db5c543fcf0831",
+      "represented_PR_merge_revision": "32122cafaa2a91c31aafc5c3c9097ea7777ee31f",
+      "whole_conclusion": "failure",
+      "direct_current_job": "Source acquisition denied; exact substep and cause remain unknown.",
+      "actual_error_at": "2026-12-09T13:42:31.9848975Z",
+      "nested_and_rollback_jobs": "success",
+      "deployment": "skipped",
+      "acceptance": "ineligible; a later successful run does not diagnose or erase this failure",
+      "acquisition_logic_changed": false,
+      "diagnostic_followup_issue": "https://github.com/egohygiene/relay/issues/213"
+    },
+    "final_pull_request_qualification": {
+      "url": "https://github.com/egohygiene/akashic/actions/runs/48316760004/attempts/1",
+      "run_id": 48316760004,
+      "run_attempt": 1,
+      "whole_conclusion": "success",
+      "nested_current_and_rollback_jobs": "success",
+      "deployment": "skipped",
+      "scope": "Actual PR qualification; no claim that the generated PR payload uses the branch-head revision instead of its represented merge."
+    },
+    "actual_followup_merged_source": "2edfe9a051f916e383235af3129185e3850a36ee",
+    "tracking_issue_status": {
+      "issue235": "open; native navigation acceptance evidenced, full native Identity pack still awaits genuine same-subject human source/rights/usage facts",
+      "issue235_updated_at": "2026-12-09T14:08:23Z",
+      "bounded_relay211": "closed after actual source guard and runtime completion",
+      "relay211_closed_at": "2026-12-09T14:08:08Z",
+      "relay213": "open bounded diagnostic follow-up; old acquisition subcause remains unknown"
+    }
+  },
+  "fresh_source_and_tracker_observation": {
+    "observed_at": "2026-12-09T14:05:06Z",
+    "organization_main": "1a8a6b8bc20a33ddfefa6d9df53049a49fa4b6f0",
+    "tracker15": "open with reconciled title; last updated2026-12-09T13:24:58Z",
+    "scope": "These later observations do not retime any source/model/export/publication/browser receipt."
+  }
+}
