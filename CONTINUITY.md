@@ -7,24 +7,27 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-09T12:23:22Z'
+  updated_at: '2026-12-09T14:10:34Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Select the actual three-consumer export and authenticated organization review for the existing Pages
-    publisher, preserving source/model/authority boundaries.
+  purpose: Record the actual three-consumer organization publication, official prior recovery and bounded live/browser
+    outcomes while preserving all operational inputs.
   includes:
-  - Immutable source packet I, complete unchanged-topology declaration and exact actual review selector.
-  - Actual exporter/review artifacts, native local preparation/refusal and precise next real prepare/publish
-    stages.
+  - Actual main publish/prepare artifacts, complete prior 030b retained for 90 days before deployment and current
+    canonical/native/browser evidence.
+  - 'Docs-only outcome: selector, declaration, immutable source packet, workflows, scripts, maps and owner
+    pins remain exact deployed M.'
   excludes:
-  - No actual new Pages preparation, deployment or exercised restore is claimed by this source checkpoint.
-  - Three observed Core consumers, six unavailable public contexts, thirty directory identities and separate
+  - No restore was exercised; publication does not ratify architecture, creative choices or full organization
+    conformance.
+  - Three observed partial Core models, six unavailable public contexts, thirty navigation identities and separate
     partial authored reviews remain distinct.
-  - Human ADR/creative/release ratification and full privacy/AT/performance/private/multi-organization/broad-parent
-    acceptance remain open.
+  - Original Akashic 12:50 return/pack gap is preserved; separately qualified 14:00 navigation does not approve
+    the full native identity pack.
+  - Full AT/performance/private/multi-organization/stable-release and broad parent acceptance remain open.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -35,103 +38,108 @@ scope:
   - AGENTS.md
   - ARCHITECTURE.md
   - docs/intelligence/organization-pages.md
-  - publication/sources/organization-current-2026-12-09.json
-  - publication/organization-site-surfaces.json
+  - docs/reviews/2026-12-09-current-publication-live.json
   - publication/organization-intelligence-selection.json
-  - docs/reviews/2026-12-09-three-consumer-publication-selection.json
-  - .github/workflows/organization-intelligence-pages.yml
-  - docs/reviews/2026-12-09-three-consumer-navigation.json
+  - publication/organization-site-surfaces.json
+  - publication/sources/organization-current-2026-12-09.json
 work:
-  objective: Prepare an inspectable source selection from actual successful E/R evidence, with immutable I
-    before the declaration and honest local-versus-provider publication gates.
+  objective: Leave a precise public outcome of actual 6c2 publication, retained prior recovery and bounded
+    browser results without changing or repeating deployment.
   success_conditions:
-  - Actual E482972/R482990/sourceW69f/N118 artifact, manifest, intake and companion bindings agree; all 53 producer
-    bytes remain exact.
-  - The declaration preserves36 surfaces/20implemented-unpublished16unknown, references existing I and rendererW,
-    and retains selected owner/resource/navigation pins.
-  - Exact native retained-owner local preparation passes while local-unverified deployment is denied; original
-    model/report clocks and absent human state remain explicit.
-  - Root integrates reviewed PR90, then qualifies actual prepare-only before explicit publication/fullprior030b
-    recovery/live verification.
+  - Actual source M/publish 483033/prepare 483020/artifacts/native receipt and canonical bytes are bound and
+    reproducible.
+  - All 54 prior local files are officially retained for 90 days before official packaging/deployment; current
+    52 HTTP content plus metadata, 53 inventory and 54 local files stay distinct.
+  - Browser graph with 140 nodes and 227 edges, three models, 30 directory identities, themes, mobile and contextual
+    journeys are scoped; Akashic legacy follow-up and broader human/native gates remain explicit.
+  - Only outcome docs and continuity change; every operational input remains byte-identical to deployedM.
   active_issue:
     provider: github
     id: egohygiene/.github#15
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: qualify-actual-three-consumer-pages-preparation
-    description: Root integrates the reviewed exact source then dispatches existing Pages prepare-only with
-      selectorb0cde; independently verify its actual handoff before publication.
+    id: review-live-outcome-and-next-bounded-acceptance
+    description: Review the current live dashboard and separate Akashic follow-up outcome, then choose the
+      next bounded foundation/rollout acceptance through existing owners.
     readiness: ready
     references:
-    - https://github.com/egohygiene/.github/pull/90
-    - https://github.com/egohygiene/.github/issues/15
+    - https://egohygiene.github.io/.github/intelligence/
+    - https://github.com/egohygiene/.github/issues/41
+    - https://github.com/egohygiene/akashic/issues/235
     depends_on: []
 state:
   base:
-    revision: 118cdd41600b86a1f52cca51ce3ba7aa539d2c52
+    revision: 1a8a6b8bc20a33ddfefa6d9df53049a49fa4b6f0
     ref: refs/heads/main
-    verified_at: '2026-12-09T12:21:15Z'
+    verified_at: '2026-12-09T14:05:06Z'
   candidate:
-    branch: feat/intelligence-three-consumer-publication-20261209
+    branch: docs/15-three-consumer-publication-live-20261209
     revision: null
-    pull_request:
-      provider: github
-      id: egohygiene/.github#90
-      url: https://github.com/egohygiene/.github/pull/90
-    handoff_state: review-reference-recorded
+    pull_request: null
+    handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-09T12:21:15Z'
-    default_branch_revision: 118cdd41600b86a1f52cca51ce3ba7aa539d2c52
+    observed_at: '2026-12-09T14:05:06Z'
+    default_branch_revision: 1a8a6b8bc20a33ddfefa6d9df53049a49fa4b6f0
     issue_state: open
-    pull_request_state: open
-    notes: Native mainGET confirmedN118 at12:21:15; root separately verified draftPR90 at public functionaldd179
-      after that observation. This containing docs revision is null. Prior030b is separately observed; no new
-      prepare/deploy follows from source.
+    pull_request_state: not-applicable
+    notes: Fresh native main M and reconciled open tracker 15 were observed at 14:05:06Z. Actual organization
+      publish/native/canonical/browser receipts retain their original 12:37/12:42/12:51 clocks; Akashic M2
+      follow-up retains its own 13:58/14:00/14:03 clocks. This docs-only candidate has no provider write or
+      containing self revision.
   parallel_changes:
   - provider: github
-    id: egohygiene/egohygiene.io#27
-    url: https://github.com/egohygiene/egohygiene.io/issues/27
+    id: egohygiene/akashic#235
+    url: https://github.com/egohygiene/akashic/issues/235
   - provider: github
-    id: egohygiene/relay#153
-    url: https://github.com/egohygiene/relay/issues/153
-  - provider: github
-    id: egohygiene/relay#152
-    url: https://github.com/egohygiene/relay/issues/152
+    id: egohygiene/relay#213
+    url: https://github.com/egohygiene/relay/issues/213
   - provider: github
     id: egohygiene/.github#41
     url: https://github.com/egohygiene/.github/issues/41
+  - provider: github
+    id: egohygiene/relay#152
+    url: https://github.com/egohygiene/relay/issues/152
 review:
   status: partial
-  reviewed_at: '2026-12-09T12:23:22Z'
+  reviewed_at: '2026-12-09T14:10:34Z'
   reviewed_by: Codex
   evidence:
-  - command: Actual public main exporterE482972 and authenticated organization reviewR482990
+  - command: Actual publish 483033/prepare 483020/source M/artifact/native handoff and official Pages payload
     outcome: passed
-    observed_at: '2026-12-09T12:23:22Z'
-    notes: Whole successful runs, exact providerZIP/digests/source, actualintakeb634/companionEA79/manifest3f10
-      and all 53 original site bytes joined; no predicted receipt substitution.
-  - command: Exact retained native97/Hygiene6aa controller prepare/check at public functionaldd179
+    observed_at: '2026-12-09T12:44:20.395337+00:00'
+    notes: Both publish jobs/all 26 steps pass; actual 6c2/github-read-only handoff preserves 58 members from
+      actual prepare-only. Official tar 53 matches 54 local site minus empty marker.
+  - command: Official prior 030b complete recovery90days/order/native live receipt and canonical bytes
     outcome: passed
-    observed_at: '2026-12-09T12:20:30.482206+00:00'
-    notes: Actual RZIP and declaration/source bindings pass;54 local site files include53 producer inventory
-      plus consumer metadata. Acquisition local-unverified remains correctly denied at deployment.
-  - command: Immutable I/36surface transform/protected operational bytes and strict continuity
+    observed_at: '2026-12-09T12:45:12.078983+00:00'
+    notes: Old 54 files match independent baseline; recovery uploaded before official packaging/deploy, expiry
+      2027-03-09T12:36:42Z. Actual native receipt12:37:41/current 52 HTTP+manifest stable6c2 pass; no restore
+      exercise.
+  - command: Actual anonymous normal-TLS browser and source-bound asset/journey checks
+    outcome: limited
+    observed_at: '2026-12-09T12:51:33.717Z'
+    notes: Original desktop 1440/mobile 390, 140 nodes/227 edges, 3 models/30 directory identities, themes/keyboard/native
+      select and Identity/Empathy journeys passed. The Akashic gap remains in that unchanged historical proof;
+      its later fix is separate.
+  - command: Actual Akashic M2 main 483175, native capture/seed/receipt closure and separate browser returns
     outcome: passed
-    observed_at: '2026-12-09T12:23:22Z'
-    notes: I precedes P; unchanged IDs/routes/owners/20unpublished16unknown/owner resources/navigation/workflows/scripts/history.
-      a725 real formats/three negatives/twelve sections/budgets and links checked.
-  - command: Actual new Pages prepare-only/publication/recovery/live verification
-    outcome: not-run
-    observed_at: '2026-12-09T12:23:22Z'
-    notes: Existing root-owned provider stages follow reviewed main integration; local receipt grants no deployment
-      authority. Full prior030b independent baseline is retained locally, not yet the official replacement
-      recovery artifact.
+    observed_at: '2026-12-09T14:08:56.142560+00:00'
+    notes: 'Primary and independent qualification pass: five active jobs/four intentional skips, 33 canonical
+      native files, 18 contextual returns, six desktop/mobile browser roundtrips. Full pack approval and a
+      new two-snapshot Compare remain unestablished; prior acquisition cause remains unknown.'
+  - command: Docs-only protected operational bytes, links, whitespace and strict continuity
+    outcome: passed
+    observed_at: '2026-12-09T14:10:34Z'
+    notes: Final protected-source, local-link, whitespace and strict a725 checks with real date/URI formats
+      and three negative controls precede this frozen handoff. Only three docs change; no operational input
+      or republish is selected.
   environment_limitations:
-  - Broad CI and unrelated polish are deferred.
-  - No stable release, exercised restore, full AT/performance/private/multi-org or human ratification is established
-    by source/artifact admission.
+  - No restore drill, broad parent release/AT/performance/private/multi-org or human architecture/creative
+    ratification is inferred.
+  - Akashic native return navigation is qualified separately; full Identity pack still lacks genuine same-subject
+    human source/rights/usage facts. Earlier acquisition subcause remains unknown.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -150,48 +158,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime, scoped instructions and verified source/provider facts outrank this handoff. Website composes, Hygiene declares, Relay validates and this repository publishes. Proposed ADR0006/0007 retain null approval.
+User/runtime, scoped guidance and verified source/provider facts outrank this handoff. Website composes, Hygiene declares, Relay validates and this repository publishes. Human ADR and creative dispositions remain separate.
 
 ## Resume protocol
 
-Read the selected immutable sourcepacket and source proof, actual E/R tuples and existing publisher guide. Recheck the current main, retained artifact lifetime and source selector hash before provider preparation. Local output is not provider evidence.
+Read the actual outcome proof and publisher guide before resuming. Recheck live source and recovery lifetime for a future operation. Preserve the original source/model/export/publication clocks; docs-only closeout does not need another deployment.
 
 ## Current objective and success conditions
 
-Select actual three-consumer source/export/review evidence for the unchanged publisher. I exists before P references it. Surface ownership/topology, snapshots, model/report clocks, privacy and source/expiry/authority guards remain intact.
+Record actual 6c2 publication, retained prior recovery and bounded browser behavior. Only outcome docs and continuity change; selectors, declarations, source packets, code, workflows, maps and owner resources remain exact deployed M.
 
 ## State snapshot
 
-Actual mainN118 and public PR90/functionaldd179 are separate from this containing documentation revision. SourceI is d807; rendererW69f. E482972/R482990 succeeded. Prior030b remains the separately observed live publication; this source checkpoint does not prepare or deploy.
+Published source M1a8 ran 483033/1 successfully; actual prepare-only 483020/1 passed earlier with deployment skipped. Current 6c2 is verified separately from this containing docs revision. Original browser 12:51, later Akashic browser 14:00 and current-main 14:05 observations retain their own clocks.
 
 ## Completed and material changes
 
-The new source packet records three Core consumers, six unavailable public contexts, thirty directory identities and separate partial authored reviews. P keeps 36 surface IDs, 20 implemented/unpublished and 16 unknown, actualrendererW and exactR selection. Empathy publication1a0 differs from snapshot868; frozen Identityf153 is not relabeled latest.
+Three partial Core consumers and six unavailable public contexts feed the published overview beside 30 directory identities. Actual browser graph has 140 nodes and 227 edges; themes/mobile/keyboard/contextual Identity and Empathy returns pass. Identity's separate genuine Compare is live. The original Akashic 12:50 gap is preserved; actual M2/R3 navigation later passed six desktop/mobile returns. Akashic #235 still owns the unapproved native identity pack.
 
 ## Validation and review evidence
 
-See [source qualification](docs/reviews/2026-12-09-three-consumer-publication-selection.json). Actual provider ZIP/source/receipt/site joins pass. Existing retained-owner local preparation at functionaldd179 validates all 53 producer files/declaration; local-unverified deployment correctly denies. Protected source/declaration semantics and strict a725 formats/three negatives pass.
+See [actual outcome](docs/reviews/2026-12-09-current-publication-live.json). All 58 actual handoff members, 53 official Pages payload files, native/canonical current bytes and complete 54-file prior recovery are bound. Recovery for 90 days was uploaded before packaging/deploy; no restore was exercised. All 33 native Akashic files and 18 return controls passed independent qualification; six actual browser return clicks passed. Strict docs-only source, links and continuity checks pass.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Actual Pages prepare-only, independently verified handoff, explicit replacement/fullprior recovery and canonical HTTPS/browser proof remain. The independent prior030b baseline covers 52 HTTP content files plus manifest/local marker; official 90-day recovery and restore are separate. Human/AT/performance/private/multi-org/release/broad-parent acceptance remains open.
+The original partial and human-unratified review scope remains. Complete identity-pack adoption, bounded Relay #213 acquisition diagnostics, restore rehearsal, AT/performance/private/multi-org/stable-release and broad parent acceptance require their own evidence. The frozen publication map is not relabeled latest.
 
 ## Next dependency-ready work
 
-Root reviews/integrates PR90, computes exact main selector hash and runs existing prepare-only. Verify actual github-read-only source-bound handoff before explicit publication. Keep original Core11:16:04, review-modelDec8 14:05:24 and export11:38:30 clocks distinct; no old model is retimed.
+Review the live organization view and the reconciled open tracker #15 acceptance. Review the remaining Akashic #235 human asset facts and Relay #213 diagnostics without rewriting the original 12:50 observation or diagnosing an old failure from later success. Preserve official recovery through March 9 and do not redispatch only to publish documentation.
 
 ## Parallel changes and reconciliation
 
-Website27 owns compositor/export; Relay153 owns public fleet input and Relay152 the separately published consumer Compare. Organization41 owns broad acceptance. The later consumer Compare is not imported into this frozen organization fleet.
+Akashic #235 retains full native identity-pack acceptance; Relay #213 owns bounded acquisition diagnostics, Relay #152 the consumer Compare and organization #41 broader release proof. Relay #211 closed after the separate actual runtime proof. This outcome does not close those parents or change their authority.
 
 ## Privacy and redaction
 
-Only selected public sources, artifacts, digests and bounded observations are retained. No credentials, signed URLs, private topology, runner paths or unrestricted logs. Linked data cannot grant authority or human disposition.
+Only public sources, artifact IDs/digests, routes and bounded observations are retained. No signed URLs, credentials, private topology, runner paths or unrestricted logs. Linked data cannot grant permission or human disposition.
 
 ## Handoff update protocol
 
-Reconcile actual main/artifacts/provider results before updating this handoff. Preserve twelve sections, strict formats/controls, budgets and links. Source validation, provider preparation, publication and recovery each retain their actual scope and clock.
+Replace stale current prose after verified outcomes. Keep twelve headings, strict formats/negative controls, budgets and links. Source revision, deployment receipt, current bytes and documentation head remain distinct.
 
 ## Compaction and supersession
 
-Git and dated proofs retain prior states. ADR not required: apply the existing exact artifact/declaration selection without changing schemas, owners, authority, normalizer, registry or publisher. No broad issue or human decision is closed by this checkpoint.
+Git and dated source/prepublication proofs retain earlier checkpoints. ADR not required: document existing authorized delivery without changing schema, ownership, authority, code or publisher behavior. Broader acceptance and human decisions remain open.

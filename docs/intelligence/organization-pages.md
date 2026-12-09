@@ -1,6 +1,104 @@
 # Organization Intelligence Pages publisher
 
-## Reviewed three-consumer candidate — 2026-12-09
+## Current live publication — 2026-12-09
+
+[Organization Intelligence](https://egohygiene.github.io/.github/intelligence/)
+now serves the three-consumer fleet. The actual
+[publisher 48303372777/1](https://github.com/egohygiene/.github/actions/runs/48303372777/attempts/1)
+succeeded at source `1a8a6b8bc20a33ddfefa6d9df53049a49fa4b6f0`, with both jobs and
+all 26 steps successful. Publication SHA256 is
+`6c2fef9c8e76367baffa06db897d011d84ba21a12ffb75ed8d5ad2224f8e5d26`.
+The separate [prepare-only run 48302062164/1](https://github.com/egohygiene/.github/actions/runs/48302062164/attempts/1)
+passed with deployment skipped; its actual handoff was independently qualified
+before the publication dispatch. Full artifact IDs and ZIP digests are in the
+[actual outcome proof](../reviews/2026-12-09-current-publication-live.json).
+
+The 53-file producer inventory includes the empty local `.nojekyll` marker.
+The prepared site contains 54 files after adding consumer publication metadata.
+The official Pages tar contains 53 exact served files: 52 producer content files
+and the separate publication record. Independent normal-TLS checks matched all
+52 content files and the manifest, with publication 6c2 stable before and after.
+The actual native receipt verified at 12:37:41Z. The empty marker is verified
+locally; no HTTP response or official-tar inclusion is claimed for it.
+
+Before packaging and deployment, the workflow captured the complete prior 030b
+site. Recovery artifact 16284307393 retains all 54 old site files plus recovery
+metadata, byte-identical to the independent baseline. It was uploaded at 12:37:25Z,
+before Pages packaging 12:37:25–27 and deployment 12:37:27–34. Recovery and evidence
+artifacts retain the configured 90-day recovery through 2027-03-09T12:36:42Z.
+A restore was not exercised.
+
+The actual anonymous browser showed three partial Core model cards, 30 directory
+identities and an interactive graph with 140 nodes and 227 connections. Desktop 1440
+and mobile 390 layouts stayed within their viewports; keyboard pan/zoom and the
+mobile native selector worked. Light/dark/system, OS changes and persisted theme
+selection passed without final page errors or failed requests. Organization icon,
+touch and manifest resources matched the selected source. Graph-label density
+remains a later polish item.
+
+The 54 model destination URLs are distinct from the 36 unique visible card URLs
+in the tested DOM. Identity and Empathy exposed contextual return controls, with
+actual Work/Compare roundtrips preserving repository/view state.
+[Identity Compare](https://identity.egohygiene.io/intelligence/compare/) shows
+genuine f153→538 before/after sources from its own
+[publisher 48292394767/1](https://github.com/egohygiene/identity/actions/runs/48292394767/attempts/1).
+That later comparison is separate from the frozen organization fleet.
+
+The 12:50 browser observation found Akashic's older e525/5de publication with
+one verified favicon and no native organization-return controls on the tested
+views. This dated observation is preserved separately from the later adoption
+below. [Issue #235](https://github.com/egohygiene/akashic/issues/235) retains the
+full native identity-pack acceptance; neither observation supplies human asset
+source, rights or usage approval.
+
+Three observed consumers and six explicit null-artifact public contexts remain
+separate from 30 navigation identities. Core 11:16:04Z, Audit/Sanity model 14:05:24Z
+on December 8, their authored report clocks and export 11:38:30Z on December 9 remain
+unchanged. Audit/Sanity are partial and human-unratified. This outcome does not
+claim full organization conformance, a stable release or all broader acceptance.
+The operational selector/declaration/source packet retain their reviewed
+prepublication assessment; these docs record delivery without invoking another
+publication.
+
+[Tracker #15](https://github.com/egohygiene/.github/issues/15) was reconciled at
+13:24:58Z and stays open. The dated delivery addendum names the actual organization
+project host and artifact pipeline while preserving the entire original body.
+Original direct-summary/root-host/Optiflow expectations and broader AT, fault,
+large-fleet and recovery acceptance remain explicit. No DNS, company-root
+deployment or human ratification follows from that tracker update.
+
+Akashic source adoption [PR #236](https://github.com/egohygiene/akashic/pull/236)
+encountered [publisher 48310709869/1](https://github.com/egohygiene/akashic/actions/runs/48310709869/attempts/1)
+startup failure before jobs or deployment: the nested workflow required caller
+`actions:read`. The separate [PR check 48311953765/1](https://github.com/egohygiene/akashic/actions/runs/48311953765/attempts/1)
+then rejected the raw immutable action-SHA provenance representation after native
+generation. [Relay #212](https://github.com/egohygiene/relay/pull/212), source
+`a9417ae087f6ff179342c86d34022ed074d4e3de`, repaired that exact representation
+without relaxing the owner/commit guard. A further [PR check 48315003152/1](https://github.com/egohygiene/akashic/actions/runs/48315003152/attempts/1)
+failed direct-current source acquisition; its exact substep and cause remain
+unknown. [Relay #213](https://github.com/egohygiene/relay/issues/213) tracks bounded
+diagnostics. Later success does not diagnose or erase this failure.
+
+After the independent [PR check 48316760004/1](https://github.com/egohygiene/akashic/actions/runs/48316760004/attempts/1)
+passed with deployment skipped, [PR #237](https://github.com/egohygiene/akashic/pull/237)
+merged. Actual [main publisher 48317541602/1](https://github.com/egohygiene/akashic/actions/runs/48317541602/attempts/1)
+succeeded at source `2edfe9a051f916e383235af3129185e3850a36ee` with Relay R3.
+Five active jobs succeeded and four intentional inactive-mode jobs were skipped.
+Independent qualification matched all 33 native HTTP files to the actual handoff
+and all 18 contextual return controls, with the manifest stable before and after.
+The separate 14:00:12–40Z normal-TLS browser follow-up clicked all six desktop/mobile
+Overview, Work and Compare returns. Repository/view context survived, the selected
+Akashic card opened its evidence, and no horizontal overflow or page/request/HTTP
+errors occurred. Three navigation assets, each tested HTML document and the
+existing single favicon matched the source manifest. The organization 6c2 and
+native manifests stayed stable. This fixes the observed return-navigation gap;
+full identity-pack approval and an Akashic two-snapshot Compare remain unclaimed.
+[Relay #211](https://github.com/egohygiene/relay/issues/211) closed after the bounded
+source guard/runtime proof; Akashic #235 remains open for the native identity pack.
+The frozen organization fleet and publication map are unchanged.
+
+
+## Prepublication source selection — 2026-12-09 (historical)
 
 [PR90](https://github.com/egohygiene/.github/pull/90) selects actual website
 source `69f22441b585c554dd6482f619fb3f67e540d974` and successful export
@@ -57,7 +155,7 @@ live verification. ADR-0006 and Hygiene ADR-0020 remain proposed with null
 approval. Explicit repository-owner publication authorization and a manual
 publish dispatch are separate from those human decision records.
 
-## Current live publication — 2026-12-08
+## Prior live publication — 2026-12-08 (historical)
 
 [Organization Intelligence](https://egohygiene.github.io/.github/intelligence/),
 [Audits](https://egohygiene.github.io/.github/audits/) and
@@ -103,7 +201,7 @@ real repository Compare artifact/preview. See the
 The source packet and declaration below retain their dated prepublication
 assessment; actual delivery is recorded by this separate provider evidence.
 
-## Reviewed selection and owner sources
+## Prior selection and owner sources — 2026-12-08 (historical)
 
 The checked-in [selection](../../publication/organization-intelligence-selection.json)
 binds the final enriched review [48080377088/1](https://github.com/egohygiene/.github/actions/runs/48080377088)
