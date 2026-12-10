@@ -102,3 +102,79 @@ UI/native return navigation at
 [Organization Intelligence](https://egohygiene.github.io/.github/intelligence/).
 Broad parent, AT/performance, human architecture/creative and stable-release
 acceptance remain separate.
+
+## Actual workspace UI publication — 2026-12-10
+
+[Organization Intelligence](https://egohygiene.github.io/.github/intelligence/)
+now serves the upgraded sidebar, tabbed overview and visual cards. Actual
+[publish 48462916233/1](https://github.com/egohygiene/.github/actions/runs/48462916233/attempts/1)
+succeeded at organization source
+`81825ebb640e16f8c5f9539fc318c78ea8c88fe0`, using website renderer
+`3841e82ddc967c1357694d652ad7b442847e0b92`. Publication SHA256 is
+`753bcbd99aec2ffe88086d402d9ff6a77e41353dafebeaaa25212e0b5996197e`.
+The source checkpoint above remains its dated prepublication record; this
+addendum records the actual later outcome.
+
+The separate [prepare-only run 48462474680/1](https://github.com/egohygiene/.github/actions/runs/48462474680/attempts/1)
+succeeded with deployment skipped. Its genuine verified artifact `16360834254`,
+ZIP SHA256 `d2dcade841cc0c982a0bda8fcb68801ec755eee64bf9ee7298bc1c142bb55af0`,
+was qualified before publish. All 58 handoff members and all 54 local site files
+in the actual publish artifact match that actual preparation byte-for-byte;
+compressed ZIP digests remain independent.
+
+The actual published handoff preserves 58 members, including all 53 original
+producer files, unchanged export manifest and separate consumer metadata in the
+54-file local site. The official Pages payload contains 53 exact served files;
+the empty `.nojekyll` marker is a local control file, not an HTTP or tar member.
+The official tar SHA256 is
+`d7014bc4cd795e6eb304716bdf996d3427f7ccd35a9e789049f37b5cdeb25dde`.
+Independent normal-TLS verification at `2026-12-10T03:19:15.009149Z`
+matched every one of the 52 producer HTTP content files and the separate
+publication manifest to the actual handoff, with publication 753b stable before
+and after. The local native check separately validated all 54 local site files.
+
+The publisher captured all 54 predecessor site files for publication
+`6c2fef9c8e76367baffa06db897d011d84ba21a12ffb75ed8d5ad2224f8e5d26`.
+Capture ran at 03:15:46–50Z, recovery retention at 03:15:50–51Z, official packaging
+at 03:15:51–52Z and deployment at 03:15:52–58Z. Recovery artifact `16363115641`
+retains the complete predecessor for 90 days, through `2027-03-10T03:15:17Z`.
+All 54 bytes match the authenticated prior baseline and pass the native P2
+check. Recovery upload completed at 03:15:51Z before the next packaging step
+started at 03:15:51Z in the serialized workflow, then deploy began at 03:15:52Z.
+The evidence archive preserves those same recovery bytes and the actual new
+publication receipt. No restore was exercised and no fresh full prior-site
+HTTP probe is claimed.
+
+The actual native normal-TLS receipt verified at `2026-12-10T03:16:01Z`, SHA256
+`5ecde9aefbe293762f4bdc8d2297f00901581b4ec35dbef468a26275136594b3`,
+with `file_count: 53`. Archive digests for the actual provider outputs are:
+
+| Artifact | Provider ID | ZIP SHA256 |
+| --- | --- | --- |
+| Verified handoff | 16362380943 | `a28193a3e37a89b3d3ab0d36b119bfa288f18f44f68d23a79ad2a85c09e6ca85` |
+| Prior-site recovery | 16363115641 | `c91b1aa9b3a3c1eb7dc08e3e8870372728ad272d3c5db8ccc0bb4392a51fe2e1` |
+| Official Pages payload | 16361986631 | `8c7f1b38f79deab5511340011288c7f4ff29f952467fceeb4a93cc8365fe0a9d` |
+| Live/recovery evidence | 16361762068 | `8ffd070172ec3e95b3f09a563b9beaa9f2ba8bd7dace8b9f2cbc00a29d32f56d` |
+
+Actual anonymous Chromium verification over normal TLS ran at
+`2026-12-10T03:16:34.021Z`–`2026-12-10T03:18:02.757Z`; all seven scoped
+scenarios passed. All 39 public entrypoints—19 canonical documents and 20
+redirect aliases—reached the new UI asset. Desktop 1536px and mobile 390px
+passed all five tabs, scoped search, sidebar links and graph selection from
+140 nodes to an 11-node neighborhood without body overflow. Light/Dark persisted
+through reload and System followed OS preference changes. Nine actual native
+roundtrips across Identity, Akashic and Empathy Overview/Work/Compare preserved
+repository, view and search context and opened the selected repository evidence.
+With JavaScript disabled all five panels, native mobile navigation, Work links
+and source disclosures remained available. No console/page/request/HTTP errors
+were observed. Publication 753b and the exact selected JavaScript/CSS bytes stayed
+stable before and after the browser checks. This is bounded Chromium/viewport
+proof, not full assistive-technology, real-device or performance acceptance.
+
+The dashboard still presents the original retained snapshot: evaluation
+`2026-12-09T11:38:30Z`, Core `2026-12-09T11:16:04Z` and Audit/Sanity
+`2026-12-08T14:05:24Z`. Partial scope and absent human dispositions remain.
+All operational files and original source/owner/navigation bindings remain
+byte-identical to deployed source in this docs-only outcome update. No new
+collection, publication, restore drill, architecture ratification or broad
+parent closure is caused by recording this result.
