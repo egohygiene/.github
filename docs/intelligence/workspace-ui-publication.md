@@ -259,3 +259,128 @@ before official packaging/deployment. New preparation, recovery, live receipt
 and successor browser journeys remain pending. No restore exercise, model
 refresh, full AT/device/performance acceptance, broad parent closure or human
 architecture/creative ratification is claimed at this source checkpoint.
+
+## Actual roadmap timeline publication — 2026-12-10
+
+[Organization Intelligence](https://egohygiene.github.io/.github/intelligence/)
+now serves the Timeline and planning cards. The one new manual retry,
+[publish 48469920422/1](https://github.com/egohygiene/.github/actions/runs/48469920422/attempts/1),
+completed successfully at unchanged organization source
+`21a5c3aed294ca93b6320d78969ca1872528e7f1` and website renderer
+`7045901c9ef3836448c03ce179eff1007be27958`. Actual publication SHA256 is
+`841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c`. The failed first attempt below remains failed;
+only this successful retry supplies the new live outcome.
+
+
+The separate [prepare-only run 48468909715/1](https://github.com/egohygiene/.github/actions/runs/48468909715/attempts/1)
+succeeded at the exact organization source, with deployment skipped. Genuine
+verified artifact `16364956075`, ZIP SHA256
+`e514ad7cb2a31796503ce4f1a6433b2a096757ff3df5ed899ada7cfa81757197`,
+was qualified before the publication attempts. Its original native owner checks,
+export/review/companion joins, 58 handoff members, 54 local site files, 53 producer
+files and 39 routes remain distinct from actual deployment and live proof.
+
+### Preserved first publication failure
+
+[First publish 48469191700/1](https://github.com/egohygiene/.github/actions/runs/48469191700/attempts/1)
+failed before Pages creation. Its preparation succeeded, all 58 actual handoff
+members and 54 local site files equal the qualified prepare-only output, and the
+official payload has 53 exact regular files except the empty local marker. It
+retained complete predecessor 753b recovery for 90 days before packaging:
+artifact `16364801528`, ZIP SHA256
+`e6810af02604832b03e0a7af0c740a8d6b666b916a02ff5e50c686dfd801893a`,
+expires `2027-03-10T04:04:37Z`. Its evidence contains predecessor recovery but
+no new live receipt. Actual live verification was skipped; the failed run is
+not a successful publication baseline.
+
+The immutable `actions/deploy-pages` source
+`cd2ce8fcbc39b97be8ca5fce6e763baed58fa128` awaited artifact metadata at its
+Deployment.create line 65; that lookup threw before the later Pages creation
+call at line 73. The cause of missing artifact visibility remains unknown. An
+automatically created GitHub environment record does not establish accepted
+Pages creation or deployment. After this failure the canonical manifest still
+matched predecessor 753b; no fresh full prior-site HTTP proof is inferred from
+that manifest check. All four original provider archives and their raw metadata
+were preserved before one new manual run at the same exact source/selection.
+No source, workflow, permission, policy or verification gate changed. Later
+success does not diagnose or erase this original failure.
+
+### Successful retry and retained evidence
+
+The successful retry has its own actual originals and provider metadata:
+
+| Artifact | Provider ID | ZIP SHA256 |
+| --- | --- | --- |
+| Prior-site recovery | 16365686178 | `3985accbd5c51cc07c1d4eacae2f956c2356015fb46421be665ba088ba379fd2` |
+| Live/recovery evidence | 16365441616 | `c2303f3e45ac6421d03b99e6616c2f6ad9f255b1849ffebb490f36167e40862d` |
+| Official Pages payload | 16365426553 | `57c36c0959544f896c651fa0a127a6a9a14e35cb8c37b3e32f96e6b97a91b788` |
+| Verified handoff | 16365367570 | `ba7ad6716224a3d9b9b4c3512574e91f69f1c4eed95652552e6c6f22c1f9936e` |
+
+The verified candidate retains 58 handoff members, 53 producer files and a
+54-file local site including separate publication metadata. All 58 handoff
+members and 54 local site files equal the actual prepare-only output. Independent
+official payload verification matches all 53 regular tar files byte-for-byte
+to that site except the sole verified empty `.nojekyll` control. The actual
+retry tar SHA256 is
+`2c2072eff1876a38ab2342753920cbf368ed08b0f359190960db280beb7ba171`.
+Independent recovery verification matches all 54 predecessor 753b files to the
+fresh normal-TLS baseline and authenticated prior artifact, with the native
+prior-site check passing. Recovery upload completed at 04:11:17Z before the
+next packaging step began at 04:11:17Z in workflow order, and before deployment
+started at 04:11:19Z.
+
+This retry captured predecessor 753b at 04:11:06–15Z, retained recovery at
+04:11:15–17Z, packaged at 04:11:17–19Z and deployed at 04:11:19–26Z. Its own
+recovery artifact `16365686178` retains the complete then-served predecessor for
+90 days through `2027-03-10T04:10:21Z`, before official packaging and deployment.
+It is separate from the earlier failed run's recovery artifact. No restore
+was exercised.
+
+Actual native normal-TLS verification ran at 04:11:26–33Z. The success receipt
+verified at `2026-12-10T04:11:33Z`, SHA256
+`785d49b294017cf4ccfaccf1bfd11901257323dc964fd81b558ce78fafe1eb0d`,
+records `file_count: 53` for the actual new publication and source. The empty
+`.nojekyll` marker remains a verified local control, without an HTTP claim.
+Independent normal-TLS verification at `2026-12-10T04:14:35.342532Z`–
+`2026-12-10T04:14:36.954701Z` matches all 52 producer HTTP content files and the
+separate publication manifest to the actual handoff, with 841b stable before
+and after. All 54 local site files equal the authenticated actual handoff and
+pass the native deployable-site check.
+
+
+### Actual public UI verification
+
+Actual anonymous Chromium checks over normal TLS ran at
+`2026-12-10T04:12:11.680Z`–`2026-12-10T04:12:37.562Z`; all five scoped scenarios passed.
+Desktop 1536px and mobile 390px showed eight repository rows, 40 authored phases
+and all four planning cards with resolved labels and no body overflow. Phase
+filters, Back, retained repository/view/search context, source details, search,
+11-node graph neighborhood and Light appearance passed. Three actual native
+Work roundtrips across Identity, Akashic and Empathy preserved repository/view/q
+and opened the selected repository evidence. With JavaScript disabled all five
+panels and eight native roadmap fallbacks remained available. No page, console,
+request or HTTP errors were observed. Publication 841b stayed stable before/after
+and exact selected `index-DlCZihYk.js` / `style-B7MvRA-O.css` bytes matched.
+
+This was a bounded follow-up, not another 39-entrypoint browser sweep or all nine
+Overview/Work/Compare roundtrips from the earlier 753b session. Those older
+subjects remain dated above. Native byte verification and scoped new UI journeys
+are separate proofs; real-device/AT/performance acceptance is not inferred.
+
+
+The live Timeline remains a curated authored excerpt: eight immutable public
+ROADMAP sources, 40 declared phases, literal source dates and historical notes.
+Equal-width bars represent ordinal sequence; schedule dates remain unassigned.
+Status Overview counts only these curated states and Key Milestones links
+source goals. Neither asserts current organization health, provider GitHub
+milestones, a calendar forecast, current issue acceptance or completion progress.
+The retained Core roadmap domain remains uncollected.
+
+Export evaluation `2026-12-09T11:38:30Z`, Core `2026-12-09T11:16:04Z`,
+Audit/Sanity `2026-12-08T14:05:24Z` and independent navigation bindings remain
+unchanged. The earlier 753b outcome and this follow-up's prepublication section
+retain their exact dated subjects. This outcome update changes documentation
+only; all operational bytes remain the actual deployed source. No further
+publication, new collection, model retiming, exercised restore, full AT/device/
+performance acceptance, broad parent closure or human architecture/creative
+ratification is caused or established by recording the outcome.
