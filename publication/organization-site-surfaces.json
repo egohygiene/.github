@@ -83,8 +83,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -197,8 +197,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -245,8 +245,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -294,8 +294,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -340,8 +340,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -386,8 +386,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -434,8 +434,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "releases"
@@ -620,8 +620,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -700,8 +700,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -778,8 +778,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -824,8 +824,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -872,8 +872,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -918,8 +918,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1032,8 +1032,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"
@@ -1186,8 +1186,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1232,8 +1232,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1278,8 +1278,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1324,8 +1324,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1368,8 +1368,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [],
       "publication": {
@@ -1482,8 +1482,8 @@
       "renderer": {
         "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/3841e82ddc967c1357694d652ad7b442847e0b92/scripts/build-intelligence-export.mts",
-        "version": "3841e82ddc967c1357694d652ad7b442847e0b92"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
+        "version": "7045901c9ef3836448c03ce179eff1007be27958"
       },
       "dependencies": [
         "intelligence"

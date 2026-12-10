@@ -5,15 +5,15 @@
     "base_path": "/.github/"
   },
   "review": {
-    "archive_sha256": "6055d9033a9daa8ba876b92bfc0dd854ddd0a5af24907050aab23a8ed33ddd67",
-    "artifact_id": 16361244842,
-    "consumer_revision": "cb8c4d4a76fe89bdfd95a679e579a89c2e7e7e4d",
-    "intake_receipt_sha256": "a06960609befe656bb92b8c50e4f11a50ffd68574b3d23e255f4768b44e80436",
-    "manifest_sha256": "b935fbc1e81ace47e2ee9763f5357c760f24da6862d13a3809266ec319b22969",
-    "producer_revision": "3841e82ddc967c1357694d652ad7b442847e0b92",
+    "archive_sha256": "3f6a6b4e67c056c93ab5036a679cdc53b253edeb5dcece006eea05d57bfdbad1",
+    "artifact_id": 16363998417,
+    "consumer_revision": "de251d4256058788eb3704e77b3d00e380e09112",
+    "intake_receipt_sha256": "9b03694aaeda9b7c2bba42c508231a41d1c0be96dac3f1d387bb2d49697a9dd1",
+    "manifest_sha256": "67a4bba65c78a5f8194c8429b8643c0675e86650558d0319b21179e4cfb8abfe",
+    "producer_revision": "7045901c9ef3836448c03ce179eff1007be27958",
     "run_attempt": 1,
-    "run_id": 48461935284,
-    "selection_receipt_sha256": "7bd248e2e5d6bdaec62b647c419a2cad778079b0d37eab34bb7daa3f66e58949"
+    "run_id": 48468412128,
+    "selection_receipt_sha256": "c44767280efc1283e589a4272bd497857769690a7fd34f875050e9e86ea5df53"
   },
   "owners": {
     "relay": {
@@ -47,9 +47,9 @@
   },
   "declaration": {
     "path": "publication/organization-site-surfaces.json",
-    "sha256": "d97592d3fb24bc4442d4ba4cb57cdb860cea5c72fe6cd683f04a26aa0476749c"
+    "sha256": "0e534e63ce97e13d3e8215b62f3da9fe57aed782650c15715fa87fb4b855b454"
   },
-  "assessment_at": "2026-12-10T03:09:10Z",
+  "assessment_at": "2026-12-10T04:00:33Z",
   "navigation": {
     "assessed_at": "2026-12-09T11:16:04Z",
     "directory": {
