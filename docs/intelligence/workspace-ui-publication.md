@@ -178,3 +178,84 @@ All operational files and original source/owner/navigation bindings remain
 byte-identical to deployed source in this docs-only outcome update. No new
 collection, publication, restore drill, architecture ratification or broad
 parent closure is caused by recording this result.
+
+## Roadmap timeline follow-up — source selection 2026-12-10
+
+Functional organization source is `ef61e76adaf507180084c37e1da23f9beb4b2001` above base `de251d4256058788eb3704e77b3d00e380e09112`.
+
+Website [PR #181](https://github.com/egohygiene/egohygiene.io/pull/181) merged as
+`7045901c9ef3836448c03ce179eff1007be27958` for [issue #180](https://github.com/egohygiene/egohygiene.io/issues/180).
+The first tab now reads Timeline, with equal-width source-sequence bars and
+Roadmap Focus, Status Overview, linked source-goal milestones and a boxed quote.
+The old summary/Now section remains under Coverage & sources. Existing tabs,
+graph, canonical routes, aliases, native returns and appearance modes remain.
+
+The board curates 40 declared phases from eight immutable public ROADMAP sources.
+Its 11 complete, 5 active, 5 ready, 15 planned and 4 blocked states describe that
+excerpt, not current issue acceptance or organization health. Source dates and
+historical notes keep their authored meaning; Empathy's historical plan remains
+explicit. Equal-width bars encode ordinal sequence, not dates, durations,
+completion percentages or a forecast. Actual schedule dates remain unassigned.
+Milestone cards are selected source goals rather than GitHub milestones;
+Roadmap Focus is editorial navigation. Curated authored intent is independent
+of the retained Core model and its uncollected roadmap domain.
+
+Actual website [export 48468030218/1](https://github.com/egohygiene/egohygiene.io/actions/runs/48468030218/attempts/1)
+succeeded on canonical main at the exact website source. Static artifact
+`16364690707` has ZIP SHA256
+`1550525875388a06901e8b6a2eee60fee742529b78a47309c45eb53acc31eb26`; genuine companion
+artifact `16364670784` has ZIP SHA256
+`320bec41da05faade2fc253c2b2a2abfc53ad36dfd8a9e965a944e6d10133bcc`. Manifest SHA256 is
+`67a4bba65c78a5f8194c8429b8643c0675e86650558d0319b21179e4cfb8abfe`; companion receipt SHA256 is
+`c44767280efc1283e589a4272bd497857769690a7fd34f875050e9e86ea5df53`. Qualification preserved
+53 files/39 routes, all original model clocks and nonnull presentation identities.
+
+Actual organization [review 48468412128/1](https://github.com/egohygiene/.github/actions/runs/48468412128/attempts/1)
+succeeded at exact controller source `de251d4256058788eb3704e77b3d00e380e09112`. Its retained
+artifact preserves all producer, manifest and genuine companion bytes. The
+selected nine-field tuple is:
+
+```json
+{
+  "archive_sha256": "3f6a6b4e67c056c93ab5036a679cdc53b253edeb5dcece006eea05d57bfdbad1",
+  "artifact_id": 16363998417,
+  "consumer_revision": "de251d4256058788eb3704e77b3d00e380e09112",
+  "intake_receipt_sha256": "9b03694aaeda9b7c2bba42c508231a41d1c0be96dac3f1d387bb2d49697a9dd1",
+  "manifest_sha256": "67a4bba65c78a5f8194c8429b8643c0675e86650558d0319b21179e4cfb8abfe",
+  "producer_revision": "7045901c9ef3836448c03ce179eff1007be27958",
+  "run_attempt": 1,
+  "run_id": 48468412128,
+  "selection_receipt_sha256": "c44767280efc1283e589a4272bd497857769690a7fd34f875050e9e86ea5df53"
+}
+```
+
+Review qualification at `2026-12-10T03:59:54.151036+00:00` recomputes the exact native receipt
+and all producer/manifest/companion joins. Native intake remains review-only
+with `deployment_authorized: false`. Controller reassessment at
+`2026-12-10T04:00:33Z` does not refresh model or navigation clocks.
+Selection SHA256 is `1798ea66ecc979f9c7927c7325cb86fd316707f523c463c59b2989751377e32c`;
+declaration SHA256 is `0e534e63ce97e13d3e8215b62f3da9fe57aed782650c15715fa87fb4b855b454`.
+All 36 surface IDs and their 20 implemented/unpublished plus 16 unknown
+assessments remain intact. Only the 20 website renderer pairs select the new
+actual revision. The existing immutable source packet, Relay97/Hygiene6aa
+owners and navigation/directory/publication-map bindings remain unchanged.
+No new collector, source packet, canonical schema or publisher is introduced.
+
+The export evaluation remains `2026-12-09T11:38:30Z`, Core remains
+`2026-12-09T11:16:04Z`, Audit/Sanity remain `2026-12-08T14:05:24Z`, and
+navigation remains `2026-12-09T11:16:04Z`. Authored plans do not refresh these
+models. The earlier 753b outcome above retains its exact prior subject.
+
+A fresh normal-TLS predecessor baseline at `2026-12-10T03:57:46.791277Z`
+matched all 52 current producer HTTP files and the separate publication manifest,
+with 753b stable before/after; all 54 local site files equal the authenticated
+actual publication artifact, with the empty marker checked locally. This is a
+read-only baseline, not the future publisher's mandatory 90-day recovery.
+
+Root next integrates the reviewed source and uses the existing Pages workflow:
+prepare-only with the exact selection hash, qualify its actual handoff, then
+publish after the complete then-served predecessor is retained for 90 days
+before official packaging/deployment. New preparation, recovery, live receipt
+and successor browser journeys remain pending. No restore exercise, model
+refresh, full AT/device/performance acceptance, broad parent closure or human
+architecture/creative ratification is claimed at this source checkpoint.
