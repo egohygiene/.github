@@ -1,0 +1,110 @@
+{
+  "$id": "https://egohygiene.github.io/.github/schemas/organization-intelligence-recovery-selection.v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assessment_at": {
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "type": "string"
+    },
+    "current_selection_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "operation": {
+      "const": "restore"
+    },
+    "recovery": {
+      "additionalProperties": false,
+      "properties": {
+        "archive_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "artifact_id": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "controller_revision": {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        },
+        "prior_consumer_revision": {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        },
+        "prior_publication_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "recovery_record_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "run_attempt": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "run_id": {
+          "maximum": 9007199254740991,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "site_file_count": {
+          "maximum": 257,
+          "minimum": 2,
+          "type": "integer"
+        },
+        "site_inventory_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "run_id",
+        "run_attempt",
+        "controller_revision",
+        "artifact_id",
+        "archive_sha256",
+        "prior_publication_sha256",
+        "prior_consumer_revision",
+        "recovery_record_sha256",
+        "site_inventory_sha256",
+        "site_file_count"
+      ],
+      "type": "object"
+    },
+    "schema": {
+      "const": "egohygiene.github.organization-intelligence-recovery-selection/v1"
+    },
+    "target": {
+      "additionalProperties": false,
+      "properties": {
+        "base_path": {
+          "const": "/.github/"
+        },
+        "origin": {
+          "const": "https://egohygiene.github.io"
+        }
+      },
+      "required": [
+        "origin",
+        "base_path"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema",
+    "target",
+    "operation",
+    "assessment_at",
+    "current_selection_sha256",
+    "recovery"
+  ],
+  "title": "Explicit same-repository retained predecessor recovery selection",
+  "type": "object"
+}

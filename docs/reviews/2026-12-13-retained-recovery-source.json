@@ -1,0 +1,85 @@
+{
+  "acquisition": {
+    "archive_sha256": "3985accbd5c51cc07c1d4eacae2f956c2356015fb46421be665ba088ba379fd2",
+    "artifact_id": 16365686178,
+    "controller_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "created_at": "2026-12-10T04:11:17Z",
+    "expires_at": "2027-03-10T04:10:21Z",
+    "repository": "egohygiene/.github",
+    "run_attempt": 1,
+    "run_conclusion": "success",
+    "run_id": 48469920422,
+    "schema": "egohygiene.github.organization-intelligence-recovery-acquisition/v1",
+    "successful_predeployment_steps": [
+      {
+        "completed_at": "2026-12-10T04:11:05Z",
+        "conclusion": "success",
+        "name": "Recheck every file at the deployment boundary",
+        "number": 4,
+        "started_at": "2026-12-10T04:11:05Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-10T04:11:06Z",
+        "conclusion": "success",
+        "name": "Require the exact GitHub project target",
+        "number": 6,
+        "started_at": "2026-12-10T04:11:06Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-10T04:11:15Z",
+        "conclusion": "success",
+        "name": "Capture and verify the prior site before deployment",
+        "number": 7,
+        "started_at": "2026-12-10T04:11:06Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-10T04:11:17Z",
+        "conclusion": "success",
+        "name": "Retain the recovery point before deployment",
+        "number": 8,
+        "started_at": "2026-12-10T04:11:15Z",
+        "status": "completed"
+      }
+    ]
+  },
+  "all_original_site_bytes_match": true,
+  "file_count": 54,
+  "functional_revision": "0a1f54a705492c09b4c99910dca3a1bf542f616e",
+  "limitations": [
+    "No hosted prepare run, deployment, restore, live verification or resume was executed.",
+    "The successful same-repository recovery source is genuine; failure/cancelled capture admission is covered by synthetic provider/job/step controls until actual scheduling acceptance.",
+    "The dated753 reference is not an active restore selection; the operator selects the then-served current preimage separately."
+  ],
+  "local_transport_adapter": "Fresh provider metadata uses inherited broker environment; archive uses previously authenticated exact cached ZIP matching the freshly rechecked provider digest. Production credential environment unchanged.",
+  "observed_at": "2026-12-13T00:41:51Z",
+  "operation": {
+    "acquisition": "github-read-only",
+    "controller_revision": "0a1f54a705492c09b4c99910dca3a1bf542f616e",
+    "operation": "restore",
+    "publication_sha256": "753bcbd99aec2ffe88086d402d9ff6a77e41353dafebeaaa25212e0b5996197e",
+    "recovery_selection_sha256": "5b8f4f6c9acf9bc3deab2284babddb1a89ee89f4d6b332825859f72f38a8302e",
+    "represented_consumer_revision": "81825ebb640e16f8c5f9539fc318c78ea8c88fe0",
+    "schema": "egohygiene.github.organization-intelligence-pages-operation/v1",
+    "selection_sha256": "1798ea66ecc979f9c7927c7325cb86fd316707f523c463c59b2989751377e32c"
+  },
+  "publication_sha256": "753bcbd99aec2ffe88086d402d9ff6a77e41353dafebeaaa25212e0b5996197e",
+  "qualification": "genuine-retained-artifact-local-read-only-preparation",
+  "scheduling_fixture": {
+    "required_cases": [
+      "PR downstream denial",
+      "skipped ancestor plus successful publish/restore handoff",
+      "failed prerequisite denial",
+      "operator-cancelled prerequisite denial"
+    ],
+    "status": "not-run-on-github",
+    "workflow": ".github/workflows/organization-intelligence-recovery-scheduling.yml"
+  },
+  "tests": {
+    "command": "python3 -m unittest discover -s tests",
+    "count": 82,
+    "outcome": "passed"
+  }
+}

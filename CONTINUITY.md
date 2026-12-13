@@ -7,22 +7,23 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:38:26Z'
+  updated_at: '2026-12-13T00:41:51Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Bind all preserved v2 module source clocks to the exact export manifest.
+  purpose: Prepare an exact retained predecessor through the same authoritative publisher while preserving
+    current recovery and resume.
   includes:
-  - Exact v2 three-module clock joins plus isolated OWNER_INPUT_DENIED with original manifest clock and
-    redacted companion source metadata.
-  - Explicit closed v2 manifest/receipt profile with original native source identity and clocks.
-  - V1 compatibility, public 30 admission, unchanged route/resource constraints and sanitized denial.
-  - Local source qualification separated from authenticated hosted artifacts and publication.
+  - Closed immutable recovery selection and exact same-repository source/run/attempt/artifact/job/step/byte
+    admission.
+  - Unchanged old publication metadata and independent current owner/declaration qualification.
+  - Same production scheduling topology, represented revision handoff and complete current preimage before
+    deployment.
   excludes:
-  - No new Core domain, registry or generic HTML/script allowlist expansion.
-  - No new live publication, restore, human approval or full issue29 acceptance.
+  - No new publisher, live selector, deployment, exercised restore/resume or human approval.
+  - No generic file/script admission, owner repinning or dependency on expired original review archives.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -33,52 +34,53 @@ scope:
   - AGENTS.md
   - ARCHITECTURE.md
   - docs/issue-routing.md
-  - scripts/verify_intelligence_model_selection.py
   - scripts/organization_intelligence_pages.py
-  - .github/workflows/organization-intelligence-review.yml
-  - publication/organization-intelligence-selection.json
-  - docs/intelligence/hosted-organization-roadmap-intake.md
-  - docs/reviews/2026-12-13-organization-roadmap-v2-intake.json
+  - .github/workflows/organization-intelligence-pages.yml
+  - .github/workflows/organization-intelligence-recovery-scheduling.yml
+  - publication/contracts/organization-intelligence-recovery-selection.v1.schema.json
+  - docs/intelligence/organization-pages-recovery.md
+  - docs/reviews/2026-12-13-retained-recovery-source.json
 work:
-  objective: Bind all preserved v2 module source clocks to the exact export manifest.
+  objective: Prepare an exact retained predecessor through the same authoritative publisher while preserving
+    current recovery and resume.
   success_conditions:
-  - Deny every v2 module clock mismatch or missing/extra manifest clock slot while retaining v1.
-  - Keep Core/Audits/Sanity closed and native roadmap identity outside Core.
-  - Bind exact source, schema, digest, state and original clock without changing producer bytes.
-  - Preserve v1, public 30 scope, native39 routes and existing publication/recovery authority.
+  - Restore only an exact complete authenticated retained preimage with unchanged old metadata.
+  - Deny wrong source/attempt/lifetime/archive/inventory and unsuccessful capture or upload.
+  - Keep current complete recovery before deployment and normal publish as the resume operation.
   active_issue:
     provider: github
-    id: egohygiene/.github#29
-    url: https://github.com/egohygiene/.github/issues/29
+    id: egohygiene/.github#15
+    url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: review-v2-intake-and-qualify-hosted-delivery
-    description: Review this bounded candidate, then separately qualify genuine hosted model/export/review
-      artifacts before a new publication selection.
-    readiness: ready
+    id: qualify-read-only-scheduling-and-peer-review
+    description: Obtain peer review and actual integrated-main no-op scheduling conclusions, then separately
+      prepare a reviewed current recovery selection before any authorized restore.
+    readiness: blocked
     references:
-    - https://github.com/egohygiene/.github/issues/29
     - https://github.com/egohygiene/.github/issues/15
-    depends_on: []
+    - https://github.com/egohygiene/.github/issues/29
+    depends_on:
+    - actual-recovery-scheduling-fixture
+    - independent-recovery-peer-review
 state:
   base:
-    revision: 2f389b8a3900c6ea461f394f490ef83327377fd7
+    revision: e0eb9a8f3d6c85d5d60c991856701729ff7e09fc
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:38:26Z'
+    verified_at: '2026-12-13T00:41:51Z'
   candidate:
-    branch: feat/29-hosted-roadmap-v2-review-20261213
-    revision: f6b23288467e8731dc39f27c98ac35ed3e02933d
+    branch: feat/15-exact-retained-recovery-20261213
+    revision: 0a1f54a705492c09b4c99910dca3a1bf542f616e
     pull_request: null
-    handoff_state: ready-for-review
+    handoff_state: in-progress
   live:
     status: verified
-    observed_at: '2026-12-13T00:38:26Z'
-    default_branch_revision: 2f389b8a3900c6ea461f394f490ef83327377fd7
+    observed_at: '2026-12-13T00:41:51Z'
+    default_branch_revision: e0eb9a8f3d6c85d5d60c991856701729ff7e09fc
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fetched actual main2f389 after clock PR98 merged. This successor preserves isolated native
-      denial while retaining exact admitted-module clock joins. No new review artifact or publication
-      is claimed.
+    notes: Fetched and normally merged actual maine0eb9 with both peer clock repairs. Issue15 remains
+      open. No recovery PR, hosted prepare or actual restore is claimed at this checkpoint.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#15
@@ -91,47 +93,40 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:38:26Z'
+  reviewed_at: '2026-12-13T00:41:51Z'
   reviewed_by: Codex
   evidence:
   - command: python3 -m unittest discover -s tests
     outcome: passed
-    observed_at: '2026-12-13T00:38:26Z'
-    notes: 75 tests; three-module native-denial positives plus source/clock/code/state/null-clock failure
-      controls. V1 unchanged.
-  - command: python3 -m unittest discover -s tests
+    observed_at: '2026-12-13T00:41:51Z'
+    notes: 82 tests; exact recovery source/artifact/job/step/lifetime/bytes and v1/v2 clock/denial controls.
+  - command: Genuine retained48469920422/16365686178 reference preparation with fresh metadata and exact
+      cached ZIP adapter
     outcome: passed
-    observed_at: '2026-12-13T00:34:42Z'
-    notes: 74 tests; independent three-module clock repro now denied, along with missing/extra/null-state
-      clock controls. V1 remains compatible.
-  - command: python3 -m unittest discover -s tests
+    observed_at: '2026-12-13T00:41:51Z'
+    notes: 54sitefiles including original753publicationmetadata match; production credential environment
+      unchanged; local proof only.
+  - command: Production workflow topology comparison, recovery fixture YAML/Python/authority inspection
+      and git diff --check
     outcome: passed
-    observed_at: '2026-12-13T00:25:31Z'
-    notes: 73 tests; exact embedded transport code receives synthetic read-only provider inputs, complete
-      v2 binding, protected-source denial and versioned owner closure.
-  - command: Review YAML and embedded Python parsing; git diff --check
-    outcome: passed
-    observed_at: '2026-12-13T00:25:31Z'
-    notes: No job/deployment/recovery topology change; separate v1 and v2 action branches remain read-only.
-  - command: Actual local website 249 exports through frozen Relay c256 native CLI
-    outcome: passed
-    observed_at: '2026-12-13T00:25:31Z'
-    notes: Separate populated-v2/absent-v2/legacy-v1 source proofs;53 files/39 routes preserved; no hosted
-      companion claimed.
+    observed_at: '2026-12-13T00:41:51Z'
+    notes: Production job/if/needs/permissions/environment and predeployment current recovery ordering
+      unchanged; read-only no-op fixture remains separate.
   - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets
     outcome: passed
-    observed_at: '2026-12-13T00:25:31Z'
-    notes: Deterministic local checkpoint validation; official released conformer not claimed.
-  - command: Genuine hosted producer/export/companion/review and Pages publication/live
+    observed_at: '2026-12-13T00:41:51Z'
+    notes: Deterministic local structural validation; official conformer not claimed.
+  - command: Actual GitHub scheduling fixture, hosted recovery prepare, restore/live/resume
     outcome: not-run
-    observed_at: '2026-12-13T00:25:31Z'
-    notes: Root owns provider writes and publication selection; current selector/recovery bytes unchanged.
+    observed_at: '2026-12-13T00:41:51Z'
+    notes: Root-owned separate acceptance gates; no local proof is promoted to publication.
   environment_limitations:
-  - Static qualification uses directory mode and has no authenticated ZIP/provider identity.
-  - Genuine hosted roadmap producer, companion/review and new Pages recovery/publication/live acceptance
-    remain separate.
-  - No scheduling dependency/topology changed; no GitHub scheduling acceptance is inferred from local
-    tests.
+  - Workspace gh broker requires inherited environment for public metadata and cannot follow artifact
+    download redirect; local reference uses exact authenticated cache plus fresh provider digest.
+  - Completed failure/cancelled source admission has synthetic job/step controls; actual read-only scheduling
+    acceptance remains pending.
+  - Root must choose the then-served current preimage; historical753 reference is not an active recovery
+    selector.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -151,48 +146,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime instructions, scoped rules, verified provider state and canonical owners precede this checkpoint. Website exports, Observatory owns semantics, Relay reviews and the consumer owns publication.
+User/runtime, repository rules, verified provider state and canonical owners precede this checkpoint. This repository retains sole publisher/recovery authority; old and current owner profiles remain independent.
 
 ## Resume protocol
 
-Read the v2 contracts and qualification before selecting a profile. Refresh default main, candidate/issue and actual artifact state; retain historical v1 source and recovery evidence separately.
+Read the recovery contract/operator guide and actual source qualification. Refresh main, live baseline, run/attempt/artifact/lifetime and peer/fixture evidence before creating a recovery selection.
 
 ## Current objective and success conditions
 
-Repair every preserved v2 module clock join through the existing owner chain, preserving original identity/clocks, public scope,39 routes and v1 compatibility.
+Prepare an exact complete retained predecessor through the same publisher, preserve old metadata and capture the complete current preimage before deployment, with normal publication available to resume.
 
 ## State snapshot
 
-Actual main2f389 includes prior intake PR97 and clock PR98. This successor binds all three preserved v2 module clocks after independent review; its functional revision is separate from this containing checkpoint. Trackers29 and15 remain open.
+Actual main e0eb9 was normally merged, preserving both clock repairs. Functional recovery source 0a1f54a and fixture-only successor d3364d1 are distinct from this containing checkpoint. Issue15 stays open; no actual restore or resume is claimed.
 
 ## Completed and material changes
 
-The v2 verifier joins every admitted Core/Audits/Sanity clock exactly; the closed native-denied case retains original manifest clock with redacted companion source metadata. Other absent/denied slots retain exact null-state consistency. The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
+The closed recovery selector binds current selection and exact same-repository recovery identity/bytes. Successful capture/upload proof is required even when later run steps fail or cancel. Old metadata stays exact; seal carries its represented revision through existing check/capture/live steps. Production scheduling topology is unchanged.
 
 ## Validation and review evidence
 
-All 75 repository tests pass after the clock and isolated native-denial repairs, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
+All 82 repository tests pass. Genuine 48469920422 reference preparation preserves all 54 site files including prior 753metadata with fresh provider records and exact cached ZIP adapter. Strict source/byte/failure/denial tests and fixture authority inspection pass. Actual GitHub fixture and hosted restore remain unexecuted.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Authenticated hosted artifact delivery, Pages preparation/recovery/publication/live proof and exercised restore remain separate. No local review establishes source intent ratification, human approval, current provider status or full parent acceptance.
+Peer qualification and actual read-only scheduling acceptance precede any restore. Root must create and review a current immutable recovery selector. Direct broker artifact download is unavailable locally; the adapter limitation stays explicit. No human approval, full parent acceptance or fault recovery success is inferred.
 
 ## Next dependency-ready work
 
-Review this bounded source candidate. Then qualify genuine hosted producer/export/companion/review artifacts under the existing owner chain before selecting a new publication.
+Root reviews the candidate and dispatches the read-only fixture after integrated-main availability, including real cancellation. Then prepare and inspect a genuine current recovery handoff before any explicitly authorized restore/live/resume sequence.
 
 ## Parallel changes and reconciliation
 
-Website hosted export and organization intake are coordinated through exact immutable functional pins. Relay graph148 and consumer/cohort153 remain separate. Root semantically reconciles this checkpoint when integrating each PR; do not concatenate old histories.
+Both v2 clock repairs are integrated by normal main ancestry. Website hosted/canary and current publication selection proceed separately; root owns all provider writes. Reconcile this checkpoint semantically when integrating later operational records.
 
 ## Privacy and redaction
 
-Only public-safe source identities, hashes and bounded metadata enter the qualification. Raw saved models, archives, logs, credentials and local paths remain outside source. Public roster membership does not authenticate collected coverage.
+Commit bounded public identities, digests and conclusions only. Raw site/archive/process bytes, credentials, provider redirects and staging paths stay outside source. Synthetic revisions in the no-op fixture never become public publication evidence.
 
 ## Handoff update protocol
 
-Refresh mutable provider facts after domain checks and before PR changes. Validate the strict a725 continuity schema with date-time/URI formats, three negatives, twelve headings and budgets. Keep functional source distinct from docs/hosted/live subjects.
+Refresh exact provider and fixture/peer facts after checks and before PR changes. Preserve strict schema/formats/negative controls/headings/budgets, immutable functional source and original old metadata. Do not relabel local preparation as a restore.
 
 ## Compaction and supersession
 
-Replace this operational checkpoint after the next accepted slice. Git, contracts, qualification and open trackers preserve history; this document grants no provider, merge, recovery or publication authority.
+Replace this checkpoint after actual fixture/preparation acceptance. Git, selected contracts and dated qualifications retain history; no checkpoint grants public operation authority.
