@@ -194,6 +194,30 @@ class OrganizationRoadmapCompanion(unittest.TestCase):
             with self.subTest(clocks=clocks), self.assertRaises(ValueError): self.fixture.verify(args)
             self.assertFalse(Path(args.output).exists())
 
+    def test_native_denial_retains_selected_clock_and_redacts_module_source(self):
+        original_receipt = copy.deepcopy(self.receipt)
+        original_manifest = copy.deepcopy(self.manifest)
+        for module in SUBJECT.MODULES:
+            self.receipt.clear(); self.receipt.update(copy.deepcopy(original_receipt))
+            self.manifest.clear(); self.manifest.update(copy.deepcopy(original_manifest))
+            self.manifest["module_as_of"][module] = "2026-12-08T04:28:27Z"
+            self.manifest["models"][module] = {"state": "unavailable", "presentation_sha256": None}
+            record = {"state": "incompatible", "code": "OWNER_INPUT_DENIED", "source_as_of": None,
+                "source": None, "presentation_sha256": None, "presentation_state": "incompatible"}
+            self.receipt["modules"][module] = record
+            args = self.bind(); self.fixture.verify(args); Path(args.output).unlink()
+            for field, item in (("source", original_receipt["modules"]["core"]["source"]),
+                    ("source_as_of", "2026-12-08T04:28:27Z"), ("presentation_state", "available"),
+                    ("code", "INPUT_INCOMPATIBLE")):
+                self.receipt["modules"][module] = {**record, field: item}
+                args = self.bind()
+                with self.subTest(module=module, field=field), self.assertRaises(ValueError): self.fixture.verify(args)
+                self.assertFalse(Path(args.output).exists())
+            self.receipt["modules"][module] = record
+            self.manifest["module_as_of"][module] = None
+            args = self.bind()
+            with self.assertRaises(ValueError): self.fixture.verify(args)
+
     def test_default_v1_cannot_admit_v2_and_v2_cannot_admit_v1(self):
         args = self.bind(); args.export_profile = "v1"
         with self.assertRaises(ValueError): self.fixture.verify(args)
