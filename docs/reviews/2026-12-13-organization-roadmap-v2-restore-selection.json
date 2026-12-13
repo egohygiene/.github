@@ -1,0 +1,182 @@
+{
+  "acquisition": {
+    "archive_sha256": "4bb5fdff240c7c847e750b3e3e7a126cad844b87a424b8c9f056726e56a3d3b2",
+    "artifact_id": 16648183962,
+    "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+    "created_at": "2026-12-13T01:03:41Z",
+    "expires_at": "2027-03-13T01:03:00Z",
+    "repository": "egohygiene/.github",
+    "run_attempt": 1,
+    "run_conclusion": "success",
+    "run_id": 49048960627,
+    "schema": "egohygiene.github.organization-intelligence-recovery-acquisition/v1",
+    "successful_predeployment_steps": [
+      {
+        "completed_at": "2026-12-13T01:03:29Z",
+        "conclusion": "success",
+        "name": "Recheck every file at the deployment boundary",
+        "number": 4,
+        "started_at": "2026-12-13T01:03:29Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:03:30Z",
+        "conclusion": "success",
+        "name": "Require the exact GitHub project target",
+        "number": 6,
+        "started_at": "2026-12-13T01:03:30Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:03:40Z",
+        "conclusion": "success",
+        "name": "Capture and verify the prior site before deployment",
+        "number": 7,
+        "started_at": "2026-12-13T01:03:30Z",
+        "status": "completed"
+      },
+      {
+        "completed_at": "2026-12-13T01:03:41Z",
+        "conclusion": "success",
+        "name": "Retain the recovery point before deployment",
+        "number": 8,
+        "started_at": "2026-12-13T01:03:40Z",
+        "status": "completed"
+      }
+    ]
+  },
+  "baseline_files_unchanged": {
+    ".github/workflows/organization-intelligence-pages.yml": true,
+    "publication/contracts/organization-intelligence-recovery-selection.v1.schema.json": true,
+    "publication/organization-intelligence-selection.json": true,
+    "publication/organization-site-surfaces.json": true,
+    "publication/sources/organization-current-2026-12-13.json": true,
+    "scripts/organization_intelligence_pages.py": true,
+    "scripts/verify_intelligence_model_selection.py": true
+  },
+  "bound_inputs": {
+    "all_old841_bytes_match": true,
+    "artifact": {
+      "created_at": "2026-12-13T01:03:41Z",
+      "digest": "sha256:4bb5fdff240c7c847e750b3e3e7a126cad844b87a424b8c9f056726e56a3d3b2",
+      "expired": false,
+      "expires_at": "2027-03-13T01:03:00Z",
+      "id": 16648183962,
+      "name": "organization-intelligence-pages-recovery-49048960627-1",
+      "size_in_bytes": 847060
+    },
+    "checked_at": "2026-12-13T01:06:07Z",
+    "current_selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+    "plan_sha256": "d19f14b1d91cb88f95b38689623432beae8b8208b5b73a4fa83bceae42872215",
+    "prior_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "prior_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+    "producer_files": 53,
+    "provider_capture_sha256": {
+      "jobs.json": "57da2c9e5eaaff75b0bd537d8b505a6074da0ed67cc290d1c19adf9e734928c7",
+      "recovery-artifact.json": "cd1ca38a98d988c7915d16dddbb32b2775cfa88d0ce4d481b64f60c9be6451d6",
+      "repository.json": "267101834485a24323e3b7222892533fffdbc107b931650f159bacee5beb4ee2",
+      "run.json": "444a6dee5fc444b5576cd53b3be81f43d073477b64c63833f1321d5ccac0350a"
+    },
+    "routes": 39,
+    "schema_sha256": "55ba42ea032ac720f90d91b0f9dba7fdd46ce049ed551f2ccca7fa106f13dfea",
+    "selected": {
+      "archive_sha256": "4bb5fdff240c7c847e750b3e3e7a126cad844b87a424b8c9f056726e56a3d3b2",
+      "artifact_id": 16648183962,
+      "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+      "prior_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+      "prior_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+      "recovery_record_sha256": "e4e3ce06087dabf99786bc923f76a6d39053cde68b4a016b641db7981a381f96",
+      "run_attempt": 1,
+      "run_id": 49048960627,
+      "site_file_count": 54,
+      "site_inventory_sha256": "d644b99c5eaa2e383e7873a282f3f2e4b50d6ae0768eb1b9f89a1c7ecb479baa"
+    },
+    "site_files": 54,
+    "source_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+    "source_run": 49048960627
+  },
+  "checked_at": "2026-12-13T01:07:00Z",
+  "current_selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+  "functional_revision": "12c5d5ea6f95a52c9ab9361759d484cce2d022e1",
+  "limits": [
+    "No actual hosted restore preparation, deployment, live restore or resume is established by local preparation.",
+    "Complete then-current site recovery remains mandatory before actual restore deployment.",
+    "The current normal selection, owner closures, declaration, sourcepacketS450 and all clocks are byte-unchanged."
+  ],
+  "local_preparation": {
+    "all_54_original_old841_bytes_equal": true,
+    "current_controller_as_represented_revision": "denied-as-required",
+    "old_represented_revision_check": "passed",
+    "original_old_publication_metadata_equal": true,
+    "producer_files": 53,
+    "publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+    "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "routes": 39,
+    "scope": "Local native prepare_restore through fresh authenticated public metadata plus exact genuine downloaded ZIP adapter; no hosted restore prepare, deployment or actual restore.",
+    "site_files": 54,
+    "transport_adapter": "Local broker requires inherited environment for public gh GETs and exact cached ZIP for its authenticated artifact endpoint; production credential environment and code unchanged."
+  },
+  "normal_P_capture_before_deployment": [
+    {
+      "completed_at": "2026-12-13T01:03:40Z",
+      "conclusion": "success",
+      "name": "Capture and verify the prior site before deployment",
+      "number": 7,
+      "started_at": "2026-12-13T01:03:30Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-13T01:03:41Z",
+      "conclusion": "success",
+      "name": "Retain the recovery point before deployment",
+      "number": 8,
+      "started_at": "2026-12-13T01:03:40Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-13T01:03:43Z",
+      "conclusion": "success",
+      "name": "Package only the verified public site",
+      "number": 9,
+      "started_at": "2026-12-13T01:03:41Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-13T01:03:50Z",
+      "conclusion": "success",
+      "name": "Deploy the selected organization Intelligence site",
+      "number": 10,
+      "started_at": "2026-12-13T01:03:43Z",
+      "status": "completed"
+    }
+  ],
+  "normal_publication_observation": {
+    "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+    "independent_browser_or_broad_live_acceptance": "not-claimed-by-this-source-selection",
+    "native_live_receipt_sha256": "2e953e719ced2a7d0909a11726289b40a9485aff12b647980f92e26699df2c82",
+    "native_verified_at": "2026-12-13T01:04:00Z",
+    "producer_files": 53,
+    "publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+    "recovery_before_packaging_and_deployment": true,
+    "represented_consumer_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+    "routes": 39,
+    "run_attempt": 1,
+    "run_id": 49048960627,
+    "site_files": 54
+  },
+  "operation": {
+    "acquisition": "github-read-only",
+    "controller_revision": "12c5d5ea6f95a52c9ab9361759d484cce2d022e1",
+    "operation": "restore",
+    "publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+    "recovery_selection_sha256": "d19f14b1d91cb88f95b38689623432beae8b8208b5b73a4fa83bceae42872215",
+    "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "schema": "egohygiene.github.organization-intelligence-pages-operation/v1",
+    "selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3"
+  },
+  "recovery_schema_sha256": "55ba42ea032ac720f90d91b0f9dba7fdd46ce049ed551f2ccca7fa106f13dfea",
+  "recovery_selection_sha256": "d19f14b1d91cb88f95b38689623432beae8b8208b5b73a4fa83bceae42872215",
+  "resume_boundary": "Normal resume retains current selector d218 and exactly the same 53 producer bytes. Its later controller revision changes only consumer publication metadata and therefore its publication digest relative to initial a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7; it does not reproduce that original 54-file publication byte-for-byte.",
+  "source_base": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+  "status": "actual-retained-current-preimage-selected-local-preparation-passed"
+}
