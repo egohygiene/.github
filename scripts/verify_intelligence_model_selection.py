@@ -137,7 +137,17 @@ def verify(args):
         require(manifest.get("schema") == "egohygiene.website.organization-intelligence-export/v2")
         clocks = closed(manifest.get("module_as_of"), MODULES)
         for module in MODULES:
-            require(value["modules"][module]["source_as_of"] == clocks[module])
+            record = value["modules"][module]
+            if record["state"] == "incompatible" and record["code"] == "OWNER_INPUT_DENIED":
+                # The website retains the original selected-input clock even
+                # when native admission denies its model. Source identity is
+                # intentionally redacted in the companion for this one state.
+                require(record["source_as_of"] is None and clocks[module] is not None
+                        and instant(clocks[module]) <= evaluated
+                        and manifest["models"][module]["state"] == "unavailable"
+                        and record["presentation_state"] not in {"available", "partial"})
+            else:
+                require(record["source_as_of"] == clocks[module])
         roadmap = closed(value["organization_roadmap"], {"selection", "model"})
         model = closed(roadmap["model"], {"state", "schema", "contract_version", "input_sha256",
             "presentation_sha256", "as_of", "owner"})
