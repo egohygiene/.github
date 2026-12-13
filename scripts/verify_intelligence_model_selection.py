@@ -135,6 +135,9 @@ def verify(args):
     records = [(value["modules"][module], manifest["models"][module], None) for module in MODULES]
     if profile == "v2":
         require(manifest.get("schema") == "egohygiene.website.organization-intelligence-export/v2")
+        clocks = closed(manifest.get("module_as_of"), MODULES)
+        for module in MODULES:
+            require(value["modules"][module]["source_as_of"] == clocks[module])
         roadmap = closed(value["organization_roadmap"], {"selection", "model"})
         model = closed(roadmap["model"], {"state", "schema", "contract_version", "input_sha256",
             "presentation_sha256", "as_of", "owner"})
