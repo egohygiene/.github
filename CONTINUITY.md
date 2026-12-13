@@ -7,18 +7,19 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T01:18:21Z'
+  updated_at: '2026-12-13T01:26:26Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Expose bounded restore failure phases without changing admission or selecting a speculative
-    cause.
+  purpose: Align recovery CLI private state with the existing normal profile while preserving source-stability
+    admission.
   includes:
-  - Preserved actual prepare-only49049691481 failure with no deployment and unavailable original cause.
-  - Closed restore-only phase/status diagnostics and private bounded stderr handling.
-  - Unchanged admission predicates/GET/environment/workflow/owners/d218/d19 and positive local byte preservation.
+  - Actual instrumented49050534038 controller-stability observation and preserved first49049691481 unknown
+    cause.
+  - Direct officialgh2.96 private-state placement probe and exact existing normal profile parity.
+  - Unchanged source/admission guards/workflow/d218/d19 and bounded diagnostics.
   excludes:
   - No permission, source selection, native-owner, workflow scheduling or acceptance-boundary relaxation.
   - No actual diagnostic hosted result, restore/live/resume or cause inferred from local adapter tests.
@@ -38,9 +39,10 @@ scope:
   - publication/organization-intelligence-recovery-selection.json
   - docs/intelligence/restore-admission-diagnostics.md
   - docs/reviews/2026-12-13-restore-admission-diagnostics.json
+  - docs/reviews/2026-12-13-gh-private-state-probe.json
 work:
-  objective: Expose bounded restore failure phases without changing admission or selecting a speculative
-    cause.
+  objective: Align recovery CLI private state with the existing normal profile while preserving source-stability
+    admission.
   success_conditions:
   - Identify only closed source-owned failure phases and bounded numeric transport status without raw
     payload or credentials.
@@ -54,9 +56,9 @@ work:
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: observe-instrumented-hosted-restore-prepare
-    description: Review/integrate diagnostics, then inspect the actual instrumented prepare-only failure
-      phase before any evidenced corrective change or actual restore.
+    id: observe-aligned-hosted-restore-prepare
+    description: Review/integrate the private CLI profile alignment, then verify actual prepare-only source
+      stability before any restore.
     readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/15
@@ -64,23 +66,23 @@ work:
     depends_on: []
 state:
   base:
-    revision: bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48
+    revision: 1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b
     ref: refs/heads/main
-    verified_at: '2026-12-13T01:18:21Z'
+    verified_at: '2026-12-13T01:26:26Z'
   candidate:
     branch: fix/restore-admission-diagnostics-20261213
-    revision: 0bf48304fc298eaeaf1c113be29394c728d05283
+    revision: 4179abf7a29697af01ce85168f4292eedd72eebd
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T01:18:21Z'
-    default_branch_revision: bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48
+    observed_at: '2026-12-13T01:26:26Z'
+    default_branch_revision: 1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fetched actual mainbebd and inspected genuine run49049691481/raw jobs/log. Prepare failed with
-      generic denial; deploy skipped. Root separately qualified unchanged currentA9 normal HTTP/browser.
-      No actual instrumented result or restore is claimed.
+    notes: Actual instrumented49050534038 failed at controller-stability with all earlier restore admission
+      reached and deploy skipped. First490496 remains independently unknown; actual hosted HEAD/dirty
+      paths are unavailable. CurrentA9 unchanged; no actual after-alignment result or restore yet.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#29
@@ -93,9 +95,24 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T01:18:21Z'
+  reviewed_at: '2026-12-13T01:26:26Z'
   reviewed_by: Codex
   evidence:
+  - command: Actual instrumented49050534038/1 job/log inspection
+    outcome: failed
+    observed_at: '2026-12-13T01:26:26Z'
+    notes: Closed diagnostic admission-rejected/controller-stability; prior restore admission reached,
+      deploy skipped. Actual checkout dirty paths/HEAD not observed.
+  - command: Officialgh2.96.0 disposable state-placement probe and private-profile regression controls
+    outcome: passed
+    observed_at: '2026-12-13T01:26:26Z'
+    notes: Three-variable baseline creates known device state in disposablecwd; scoped roots keepcwdclean
+      and stateprivate. No exact hosted-cause attribution.
+  - command: python3 -m unittest discover -s tests and AST/workflow/selector comparison
+    outcome: passed
+    observed_at: '2026-12-13T01:26:26Z'
+    notes: 88 tests; source/admission guards, requests/check/timeout/workflow/d218/d19 unchanged. Recovery
+      env now equals existing normal private state/config and allowlist.
   - command: Actual first restore prepare49049691481/1 raw run/jobs/log inspection
     outcome: failed
     observed_at: '2026-12-13T01:18:21Z'
@@ -126,9 +143,12 @@ review:
     observed_at: '2026-12-13T01:18:21Z'
     notes: Root-owned separate evidence; actual restore stays blocked until cause/resolution is reviewed.
   environment_limitations:
-  - Original generic hosted log cannot identify which request or admission predicate failed.
-  - Local broker adapter success is not proof of hosted GITHUB_TOKEN transport.
-  - Only closed phases/numeric statuses escape; raw stderr/URLs/paths/bodies/credentials are discarded.
+  - Actual failed workspace HEAD/dirty paths were not captured; localclient evidence does not establish
+    either old run exact cause.
+  - Actual after-alignment prepare-only source stability and restore/live/resume remain root-owned separate
+    gates.
+  - No HOME/unrelated credentials are inherited; private state/config roots and bounded proxy/certificate
+    allowlist match existing normal acquisition.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -156,27 +176,27 @@ Read the preserved failed attempt and diagnostic source qualification. Refresh e
 
 ## Current objective and success conditions
 
-Expose bounded restore-only phase/status diagnostics while preserving every admission predicate, GET/environment/timeout/workflow and both operational hashes.
+Align recovery with existing normal private CLI state/config roots and proxy/certificate allowlist while preserving source/admission guards, workflow and both operational hashes.
 
 ## State snapshot
 
-Actual main bebd contains the active restore selector. Run 49049691481 failed native prepare with generic denial, no deployment and unchanged current A9. Functional 0bf source is separate from this containing docs checkpoint; no actual instrumented result exists here.
+Actual main 1673 includes diagnostics. Instrumented 49050534038 failed final controller-stability; actual checkout HEAD/dirty paths remain unavailable. First 490496 remains independently unknown, with current A9 unchanged. Functional 4179 is separate from this checkpoint; no actual after-alignment result exists here.
 
 ## Completed and material changes
 
-Restore prepare now tracks only closed phase categories and numeric HTTP/exit classifications from a private bounded stderr scan. Raw data and exception prose never enter public logs/handoffs. Publish-mode denial remains generic; no transport/admission rule is relaxed.
+Recovery now uses the existing normal private config/state roots and bounded proxy/certificate environment. The source-stability guard and every admission predicate remain. Official2.96 client evidence demonstrates the unscoped-state hazard in a disposable checkout; bounded phase diagnostics remain intact.
 
 ## Validation and review evidence
 
-All 87 tests and independent review pass. Prior require predicates across 15 functions, GET/environment/timeout/workflow and d218/d19 remain unchanged. Positive local adapter preparation preserves old 841/21a5 and all 54 site bytes. Strict checkpoint checks pass; no actual cause is inferred.
+All 88 tests and strict checkpoint checks pass. Existing require predicates across 15 functions, GET/check/timeout/workflow/d218/d19 remain unchanged; the recovery environment now matches the established normal private profile. The official client probe and all five GET private-root controls pass; no unobserved hosted path is inferred.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The first actual failure remains unexplained. Actual instrumented prepare-only evidence precedes a corrective decision, and actual restore stays blocked. Local adapter success does not reproduce hosted GITHUB_TOKEN transport. Restore/live/resume and broad parent acceptance remain separate.
+First 490496 remains unexplained and actual 490505 workspace dirt/HEAD is unobserved. Actual after-alignment prepare-only success must prove source stability before restore. Local client placement evidence and adapter success do not substitute for that hosted gate. Restore/live/resume remain separate.
 
 ## Next dependency-ready work
 
-Root reviews/integrates this bounded diagnostic source and observes exact prepare-only phase/status evidence. Read the actual relevant endpoint metadata before an evidenced correction or further public operation.
+Root reviews/integrates the existing-profile alignment, then observes actual prepare-only source stability with unchanged d218/d19 before any actual restore.
 
 ## Parallel changes and reconciliation
 

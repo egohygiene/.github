@@ -1,0 +1,42 @@
+{
+  "kind": "local-gh-device-state-location-probe",
+  "observed_at": "2026-12-13T01:26:04Z",
+  "binary": {
+    "version": "gh version 2.96.0 (2026-07-02)",
+    "sha256": "56b8bbbb27b066ecb33dbef9a256dc9d1314adaeff0908a752feba6c34053b40",
+    "size_bytes": 40722594
+  },
+  "command": "gh api --hostname github.com --method GET /repos/egohygiene/.github",
+  "baseline_environment_keys": [
+    "PATH",
+    "GH_HOST",
+    "GH_TOKEN"
+  ],
+  "credential_selection": "empty GH_TOKEN; no saved credential or inherited home/configuration selected",
+  "scoped_additional_keys": [
+    "GH_CONFIG_DIR",
+    "XDG_STATE_HOME"
+  ],
+  "results": [
+    {
+      "environment": "recovery-three-variable-baseline",
+      "exit_code": 1,
+      "timed_out": false,
+      "cwd_known_device_state_present": true,
+      "private_known_device_state_present": false
+    },
+    {
+      "environment": "scoped-private-state",
+      "exit_code": 1,
+      "timed_out": false,
+      "cwd_known_device_state_present": false,
+      "private_known_device_state_present": true
+    }
+  ],
+  "limits": [
+    "Only disposable directories were written; no repository or provider mutation.",
+    "API calls were unsuccessful; this qualifies state placement, not authenticated transport or recovery preparation.",
+    "Device-state contents, raw stdout/stderr and machine paths are excluded.",
+    "Actual hosted workspace paths/HEAD for 49050534038 are unobserved; 49049691481 cause remains unknown."
+  ]
+}
