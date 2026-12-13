@@ -42,7 +42,7 @@ jobs:
       - run: python3 -c 'raise SystemExit("Unexpected skipped ancestor execution")'
   select_operation:
     needs: skipped_ancestor
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     outputs:
@@ -118,6 +118,9 @@ jobs:
               assert os.environ["SELECT_RESULT"] == "cancelled"
           else:
               assert os.environ["SELECT_RESULT"] == "success"
-          assert os.environ["DOWNSTREAM_RESULT"] == ("success" if allowed else "skipped")
+          if os.environ["FIXTURE_SCENARIO"] == "cancel":
+              assert os.environ["DOWNSTREAM_RESULT"] in {"skipped", "cancelled"}
+          else:
+              assert os.environ["DOWNSTREAM_RESULT"] == ("success" if allowed else "skipped")
           print("Read-only scheduling conclusions inspected")
           PY

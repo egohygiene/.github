@@ -7,23 +7,24 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:41:51Z'
+  updated_at: '2026-12-13T00:51:45Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Prepare an exact retained predecessor through the same authoritative publisher while preserving
-    current recovery and resume.
+  purpose: Repair the read-only recovery scheduling fixture cancellation condition without changing production
+    recovery or publication.
   includes:
-  - Closed immutable recovery selection and exact same-repository source/run/attempt/artifact/job/step/byte
-    admission.
-  - Unchanged old publication metadata and independent current owner/declaration qualification.
-  - Same production scheduling topology, represented revision handoff and complete current preimage before
-    deployment.
+  - Cancellable skipped-ancestor prerequisite and cancellation-only skipped/cancelled downstream classification.
+  - Focused execution of the actual fixture denial block plus the full local repository suite.
+  - Preserved first cancellation attempt, merged recovery source, original byte/owner proof and separate hosted
+    acceptance gates.
   excludes:
-  - No new publisher, live selector, deployment, exercised restore/resume or human approval.
-  - No generic file/script admission, owner repinning or dependency on expired original review archives.
+  - No production workflow job, condition, dependency, permission, owner, source selection or publication change.
+  - No provider writes, workflow dispatch/cancellation, Pages upload/deployment, actual restore/resume or human
+    approval.
+  - Local source controls do not establish genuine GitHub cancellation or completed scheduling acceptance.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -32,55 +33,55 @@ scope:
   - continuity-checkpoint
   canonical_sources:
   - AGENTS.md
-  - ARCHITECTURE.md
-  - docs/issue-routing.md
-  - scripts/organization_intelligence_pages.py
-  - .github/workflows/organization-intelligence-pages.yml
   - .github/workflows/organization-intelligence-recovery-scheduling.yml
-  - publication/contracts/organization-intelligence-recovery-selection.v1.schema.json
+  - tests/test_organization_intelligence_recovery.py
+  - .github/workflows/organization-intelligence-pages.yml
   - docs/intelligence/organization-pages-recovery.md
   - docs/reviews/2026-12-13-retained-recovery-source.json
 work:
-  objective: Prepare an exact retained predecessor through the same authoritative publisher while preserving
-    current recovery and resume.
+  objective: Prepare a bounded fixture cancellation repair and preserve the original unsuccessful cancellation
+    observation for actual root-owned replay.
   success_conditions:
-  - Restore only an exact complete authenticated retained preimage with unchanged old metadata.
-  - Deny wrong source/attempt/lifetime/archive/inventory and unsuccessful capture or upload.
-  - Keep current complete recovery before deployment and normal publish as the resume operation.
+  - The fixture prerequisite uses an explicit !cancelled() status condition after the skipped ancestor.
+  - Only the cancellation scenario accepts a skipped or cancelled guarded job; success/failure/PR/opt-out conclusions
+    stay exact.
+  - Production bytes remain unchanged and all local tests pass; real hosted cancellation remains separately
+    evidenced.
   active_issue:
     provider: github
     id: egohygiene/.github#15
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: qualify-read-only-scheduling-and-peer-review
-    description: Obtain peer review and actual integrated-main no-op scheduling conclusions, then separately
-      prepare a reviewed current recovery selection before any authorized restore.
-    readiness: blocked
+    id: review-and-replay-recovery-cancellation-fixture
+    description: Root reviews the isolated fixture repair, updates provider source, and reruns the actual fixture
+      matrix including cancellation and absence of executed guarded steps before any restore.
+    readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/15
-    - https://github.com/egohygiene/.github/issues/29
-    depends_on:
-    - actual-recovery-scheduling-fixture
-    - independent-recovery-peer-review
+    - https://github.com/egohygiene/.github/actions/runs/49047507156
+    depends_on: []
 state:
   base:
-    revision: e0eb9a8f3d6c85d5d60c991856701729ff7e09fc
+    revision: 2335e94f4e19bc62611d2a804945bb77bb3ea2e2
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:41:51Z'
+    verified_at: '2026-12-13T00:49:32Z'
   candidate:
-    branch: feat/15-exact-retained-recovery-20261213
-    revision: 0a1f54a705492c09b4c99910dca3a1bf542f616e
+    branch: fix/recovery-fixture-cancel-20261213
+    revision: null
     pull_request: null
-    handoff_state: in-progress
+    handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T00:41:51Z'
-    default_branch_revision: e0eb9a8f3d6c85d5d60c991856701729ff7e09fc
+    observed_at: '2026-12-13T00:49:32Z'
+    default_branch_revision: 2335e94f4e19bc62611d2a804945bb77bb3ea2e2
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fetched and normally merged actual maine0eb9 with both peer clock repairs. Issue15 remains
-      open. No recovery PR, hosted prepare or actual restore is claimed at this checkpoint.
+    notes: Fetched actual main2335e94 with merged PR100 and re-read issue15 open. The original cancellation
+      fixture run49047507156/1 was still in_progress in this provider read. Parent later reported the prerequisite
+      failed after its150second wait, guarded downstream was cancelled and denial evidence was still running.
+      The original attempt does not establish successful cancellation. This local fix has no provider PR; root
+      owns provider actions.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#15
@@ -93,40 +94,36 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:41:51Z'
+  reviewed_at: '2026-12-13T00:51:45Z'
   reviewed_by: Codex
   evidence:
-  - command: python3 -m unittest discover -s tests
+  - command: python3 -I -B -m unittest discover -s tests -p test_organization_intelligence_recovery.py -v
     outcome: passed
-    observed_at: '2026-12-13T00:41:51Z'
-    notes: 82 tests; exact recovery source/artifact/job/step/lifetime/bytes and v1/v2 clock/denial controls.
-  - command: Genuine retained48469920422/16365686178 reference preparation with fresh metadata and exact
-      cached ZIP adapter
+    observed_at: '2026-12-13T00:51:45Z'
+    notes: Nine focused cases pass. New controls protect the cancellable status condition and execute the actual
+      denial block across cancellation/success/failure/PR/manual opt-out results.
+  - command: python3 -I -B -m unittest discover -s tests
     outcome: passed
-    observed_at: '2026-12-13T00:41:51Z'
-    notes: 54sitefiles including original753publicationmetadata match; production credential environment
-      unchanged; local proof only.
-  - command: Production workflow topology comparison, recovery fixture YAML/Python/authority inspection
-      and git diff --check
+    observed_at: '2026-12-13T00:51:45Z'
+    notes: 84 repository tests pass with no skips after the fixture-only correction.
+  - command: Original fixture run49047507156/1 and parent-reported job conclusions
+    outcome: limited
+    observed_at: '2026-12-13T00:49:32Z'
+    notes: Observed ongoing run at this read; parent later observed select failure after 150 seconds and downstream
+      cancelled. A cancellation request while select was in progress did not yield a cancelled prerequisite
+      in that attempt. No broader cause is inferred.
+  - command: Production source byte comparison and fixture authority inspection; git diff --check
     outcome: passed
-    observed_at: '2026-12-13T00:41:51Z'
-    notes: Production job/if/needs/permissions/environment and predeployment current recovery ordering
-      unchanged; read-only no-op fixture remains separate.
-  - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets
-    outcome: passed
-    observed_at: '2026-12-13T00:41:51Z'
-    notes: Deterministic local structural validation; official conformer not claimed.
-  - command: Actual GitHub scheduling fixture, hosted recovery prepare, restore/live/resume
-    outcome: not-run
-    observed_at: '2026-12-13T00:41:51Z'
-    notes: Root-owned separate acceptance gates; no local proof is promoted to publication.
+    observed_at: '2026-12-13T00:51:45Z'
+    notes: Production publisher and recovery script are byte-identical to main 2335e94. The fixture retains
+      only contents:read, literal no-op Python and no checkout, secrets, network, Pages or protected environment.
   environment_limitations:
-  - Workspace gh broker requires inherited environment for public metadata and cannot follow artifact
-    download redirect; local reference uses exact authenticated cache plus fresh provider digest.
-  - Completed failure/cancelled source admission has synthetic job/step controls; actual read-only scheduling
-    acceptance remains pending.
-  - Root must choose the then-served current preimage; historical753 reference is not an active recovery
-    selector.
+  - Actual cancellation acceptance and no executed guarded steps require the root-owned integrated-source GitHub
+    fixture replay.
+  - Prior genuine retained recovery preparation and original clocks/metadata remain bound to production0a1f54a;
+    no hosted restore/resume is inferred.
+  - The parent publication lane owns current operational selection and live/preimage evidence; this isolated
+    branch does not edit it.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -146,48 +143,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime, repository rules, verified provider state and canonical owners precede this checkpoint. This repository retains sole publisher/recovery authority; old and current owner profiles remain independent.
+User/runtime, repository rules, live state and canonical sources outrank this checkpoint. This branch repairs only the read-only scheduling fixture; production publication/recovery ownership and gates remain unchanged.
 
 ## Resume protocol
 
-Read the recovery contract/operator guide and actual source qualification. Refresh main, live baseline, run/attempt/artifact/lifetime and peer/fixture evidence before creating a recovery selection.
+Read the fixture, focused controls and existing recovery guide. Refresh main and actual run/job/step results before source integration or another root-owned fixture replay.
 
 ## Current objective and success conditions
 
-Prepare an exact complete retained predecessor through the same publisher, preserve old metadata and capture the complete current preimage before deployment, with normal publication available to resume.
+Use a cancellable explicit status condition for the prerequisite after a skipped ancestor, accept skipped/cancelled downstream only for cancellation, and preserve exact denial expectations for other scenarios.
 
 ## State snapshot
 
-Actual main e0eb9 was normally merged, preserving both clock repairs. Functional recovery source 0a1f54a and fixture-only successor d3364d1 are distinct from this containing checkpoint. Issue15 stays open; no actual restore or resume is claimed.
+Actual main 2335e94 contains merged PR100. This isolated candidate has no provider PR or containing self revision. Original run 49047507156/1 remains the first unsuccessful cancellation attempt; it is not replaced or described as a successful cancelled prerequisite.
 
 ## Completed and material changes
 
-The closed recovery selector binds current selection and exact same-repository recovery identity/bytes. Successful capture/upload proof is required even when later run steps fail or cancel. Old metadata stays exact; seal carries its represented revision through existing check/capture/live steps. Production scheduling topology is unchanged.
+Changed only the no-op fixture prerequisite from always() to !cancelled(), plus cancellation-only downstream classification. Two focused controls protect the condition and execute the actual denial block. Production workflow and recovery script remain byte-identical to actual main. ADR not required: bounded repair of an existing read-only acceptance fixture with unchanged ownership and production behavior.
 
 ## Validation and review evidence
 
-All 82 repository tests pass. Genuine 48469920422 reference preparation preserves all 54 site files including prior 753metadata with fresh provider records and exact cached ZIP adapter. Strict source/byte/failure/denial tests and fixture authority inspection pass. Actual GitHub fixture and hosted restore remain unexecuted.
+Nine focused recovery/fixture tests and all 84 repository tests pass with no skips. Source comparisons preserve production bytes and the fixture read ceiling. Strict pinned Aether schema/date-time/URI, three negative controls, twelve headings, links and budgets are verified before handoff.
 
 ## Blockers, risks, unknowns, and deferred work
 
-Peer qualification and actual read-only scheduling acceptance precede any restore. Root must create and review a current immutable recovery selector. Direct broker artifact download is unavailable locally; the adapter limitation stays explicit. No human approval, full parent acceptance or fault recovery success is inferred.
+The parent observed a cancellation request while the original prerequisite was in progress, followed by its 150-second failure and a cancelled guarded job. The observed always() job continued; this checkpoint assigns no broader causal conclusion. Actual cancellation/no guarded-step execution still needs a new hosted replay. No restore, resume or publication acceptance follows from local tests.
 
 ## Next dependency-ready work
 
-Root reviews the candidate and dispatches the read-only fixture after integrated-main availability, including real cancellation. Then prepare and inspect a genuine current recovery handoff before any explicitly authorized restore/live/resume sequence.
+Root reviews and publishes the isolated source correction, then reruns the matrix including real cancellation. For cancellation, inspect a cancelled prerequisite, skipped/cancelled guarded job and no executed guarded steps. Other success, failure, PR and opt-out outcomes stay exact.
 
 ## Parallel changes and reconciliation
 
-Both v2 clock repairs are integrated by normal main ancestry. Website hosted/canary and current publication selection proceed separately; root owns all provider writes. Reconcile this checkpoint semantically when integrating later operational records.
+The parent publication lane owns current selector/preimage/deployment work. This separate worktree starts from actual main 2335e94 and changes none of those files. Reconcile continuity semantically when integrating this fixture fix with operational records.
 
 ## Privacy and redaction
 
-Commit bounded public identities, digests and conclusions only. Raw site/archive/process bytes, credentials, provider redirects and staging paths stay outside source. Synthetic revisions in the no-op fixture never become public publication evidence.
+Only public source/run identities and bounded conclusions are retained. Raw logs, credentials, provider transport, local paths and unrelated task context stay outside source. Synthetic fixture revisions remain non-public-operation evidence.
 
 ## Handoff update protocol
 
-Refresh exact provider and fixture/peer facts after checks and before PR changes. Preserve strict schema/formats/negative controls/headings/budgets, immutable functional source and original old metadata. Do not relabel local preparation as a restore.
+Refresh provider/source and actual fixture conclusions before PR updates. Preserve the original unsuccessful attempt and strict schema/formats/negative controls/headings/budgets; never relabel a local condition test as hosted cancellation proof.
 
 ## Compaction and supersession
 
-Replace this checkpoint after actual fixture/preparation acceptance. Git, selected contracts and dated qualifications retain history; no checkpoint grants public operation authority.
+This checkpoint replaces stale source-preparation next steps for the isolated fixture repair. Git, the recovery guide and original provider run retain history and all publication/recovery gates.

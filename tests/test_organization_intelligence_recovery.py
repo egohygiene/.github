@@ -2,13 +2,16 @@
 # SPDX-License-Identifier: MIT
 """Exact retained recovery admission; synthetic provider responses and local bytes."""
 import argparse
+import contextlib
 import copy
 import hashlib
 import importlib.util
 import io
 import json
+import os
 from pathlib import Path
 import tempfile
+import textwrap
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -192,6 +195,44 @@ class RetainedRecovery(unittest.TestCase):
         def changed_archive(values, prefix): values[prefix + "/actions/artifacts/2/zip"] = b"changed archive"
         with patch.object(PAGES.subprocess, "run", side_effect=self.provider(changed_archive)), self.assertRaises(ValueError):
             PAGES.acquire_recovery(output, self.selected)
+
+
+class RecoverySchedulingCondition(unittest.TestCase):
+    def test_skipped_ancestor_prerequisite_uses_cancellable_status_condition(self):
+        workflow = (ROOT / ".github/workflows/organization-intelligence-recovery-scheduling.yml").read_text()
+        prerequisite = workflow.split("\n  select_operation:\n", 1)[1].split("\n  guarded_downstream:\n", 1)[0]
+        self.assertTrue(prerequisite.startswith("    needs: skipped_ancestor\n"))
+        # An explicit status function permits the skipped-ancestor fixture;
+        # !cancelled() also becomes false when cancellation is reevaluated.
+        self.assertIn("\n    if: ${{ !cancelled() }}\n", prerequisite)
+        self.assertNotIn("always()", prerequisite)
+
+    def test_actual_fixture_denial_block_limits_cancelled_result_to_cancel_case(self):
+        workflow = (ROOT / ".github/workflows/organization-intelligence-recovery-scheduling.yml").read_text()
+        block = workflow.split("\n  denial_evidence:\n", 1)[1]
+        source = textwrap.dedent(block.split("          python3 - <<'PY'\n", 1)[1].split("\n          PY", 1)[0])
+
+        def execute(event, scenario, allowed, selected, downstream):
+            environment = {"FIXTURE_EVENT": event, "FIXTURE_SCENARIO": scenario,
+                "FIXTURE_ALLOWED": allowed, "ANCESTOR_RESULT": "skipped",
+                "SELECT_RESULT": selected, "DOWNSTREAM_RESULT": downstream}
+            with patch.dict(os.environ, environment), contextlib.redirect_stdout(io.StringIO()):
+                exec(compile(source, "recovery-fixture-denial", "exec"), {})
+
+        for downstream in ("skipped", "cancelled"):
+            execute("workflow_dispatch", "cancel", "true", "cancelled", downstream)
+        for arguments in (("workflow_dispatch", "success", "true", "success", "success"),
+                ("workflow_dispatch", "failure", "true", "failure", "skipped"),
+                ("pull_request", "success", "", "success", "skipped"),
+                ("workflow_dispatch", "success", "false", "success", "skipped")):
+            execute(*arguments)
+        for arguments in (("workflow_dispatch", "cancel", "true", "failure", "cancelled"),
+                ("workflow_dispatch", "cancel", "true", "cancelled", "success"),
+                ("workflow_dispatch", "failure", "true", "failure", "cancelled"),
+                ("pull_request", "success", "", "success", "cancelled"),
+                ("workflow_dispatch", "success", "false", "success", "cancelled")):
+            with self.subTest(arguments=arguments), self.assertRaises(AssertionError):
+                execute(*arguments)
 
 
 if __name__ == "__main__": unittest.main()
