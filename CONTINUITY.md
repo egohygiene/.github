@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:54:11Z'
+  updated_at: '2026-12-13T00:57:15Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -40,6 +40,9 @@ scope:
   - publication/organization-intelligence-selection.json
   - docs/intelligence/organization-pages-recovery.md
   - .github/workflows/organization-intelligence-recovery-scheduling.yml
+  - docs/intelligence/organization-roadmap-v2-publication.md
+  - docs/reviews/2026-12-13-organization-roadmap-v2-publication-selection.json
+  - docs/reviews/2026-12-13-recovery-scheduling-acceptance.json
 work:
   objective: Select the actual reviewed organization-roadmap v2 export with honest six-snapshot and stale-input
     scope.
@@ -70,9 +73,9 @@ state:
     verified_at: '2026-12-13T00:54:30Z'
   candidate:
     branch: ops/org-intelligence-roadmap-delivery-20261213
-    revision: null
+    revision: 4a33369bdffa90831656e2d5b5e823301ff27cd5
     pull_request: null
-    handoff_state: in-progress
+    handoff_state: ready-for-review
   live:
     status: verified
     observed_at: '2026-12-13T00:54:30Z'
@@ -94,35 +97,50 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:54:11Z'
+  reviewed_at: '2026-12-13T00:57:15Z'
   reviewed_by: Codex
   evidence:
   - command: Fresh actual E49046919099/1 and R49047307150/1 read-only provider and original ZIP/native/companion
       joins
     outcome: passed
-    observed_at: '2026-12-13T00:54:11Z'
+    observed_at: '2026-12-13T00:57:15Z'
     notes: Exact source/branch/event/attempt/job/required-step/artifact/digest/lifetime;53files/39routes
       and original clocks retained.
   - command: Public-safe source packet JSON and exact represented-scope checks
     outcome: passed
-    observed_at: '2026-12-13T00:54:11Z'
+    observed_at: '2026-12-13T00:57:15Z'
     notes: Six supplied Core snapshots,5roadmapinitiatives/21references/0suppliedobservations; stale Audits/Sanity/null
       descriptors and separate30directory/old3publication navigation.
+  - command: Actual corrected six-case read-only recovery scheduling matrix
+    outcome: passed
+    observed_at: '2026-12-13T00:55:08.894129+00:00'
+    notes: Source122 and exact workfloweb2322 bind PR/publish/restore/opt-out/failure/cancelled controls.
+      Actual cancelled select and zero executed guarded steps with successful denial assertion; first49047507156
+      stays unaccepted.
+  - command: python3 -m unittest discover -s tests
+    outcome: passed
+    observed_at: '2026-12-13T00:57:15Z'
+    notes: 84 repository tests after normal integration of the fixture-only main122 correction.
+  - command: Exact local native preparation with genuine review ZIP; ordinary check and deployment-boundary
+      denial
+    outcome: passed
+    observed_at: '2026-12-13T00:57:15Z'
+    notes: Original53producerfiles/39routes remain;54sitefiles include consumer metadata. Acquisition
+      local-unverified cannot deploy.
   - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets and git diff --check
     outcome: passed
-    observed_at: '2026-12-13T00:54:11Z'
+    observed_at: '2026-12-13T00:57:15Z'
     notes: Deterministic local handoff verification; official released conformer not claimed.
   - command: Actual new Pages prepare, current recovery, deployment, restore/resume and live proof
     outcome: not-run
-    observed_at: '2026-12-13T00:54:11Z'
+    observed_at: '2026-12-13T00:57:15Z'
     notes: Separate root-owned acceptance gates; retained archive/review is not publication.
   environment_limitations:
   - Original provider archives are separately retained outside source; fresh provider digests match exact
     authenticated originals.
   - Current live841 and future current-site recovery remain separate; no active recovery selector is introduced.
-  - Recovery fixture fixture-only cancellation repair is merged in main122; its repeated actual matrix
-    remains pending. Initial49047507156 lacked a cancelled prerequisite and remains a separate unsuccessful
-    attempt.
+  - Corrected actual read-only six-case scheduling acceptance is qualified separately. It is not Pages
+    preparation, deployment or an exercised restore; first49047507156 remains unaccepted.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -162,7 +180,7 @@ The complete declaration references first-committed source 45010cf2df677a2e3f86d
 
 ## Validation and review evidence
 
-Fresh actual provider source/run/attempt/job/required-step/artifact/lifetime checks and raw ZIP digests pass. Original native receipt and companion bytes join 53 producer files/39routes. Core clock00:32:22 and roadmap00:25:19 onDecember13, stale null module descriptors and navigation11:16:04 onDecember9 remain separate. Strict checkpoint checks pass.
+Fresh actual provider source/run/attempt/job/required-step/artifact/lifetime checks and raw ZIP digests pass. Original native receipt and companion bytes join 53 producer files/39routes. Core clock00:32:22 and roadmap00:25:19 onDecember13, stale null module descriptors and navigation11:16:04 onDecember9 remain separate. All84 repository tests and strict checkpoint checks pass. Actual six-case scheduling acceptance is recorded separately; it is not publication.
 
 ## Blockers, risks, unknowns, and deferred work
 
