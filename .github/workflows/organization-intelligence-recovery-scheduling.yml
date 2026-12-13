@@ -36,7 +36,7 @@ concurrency:
 
 jobs:
   skipped_ancestor:
-    if: false
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     steps:
       - run: python3 -c 'raise SystemExit("Unexpected skipped ancestor execution")'
@@ -112,6 +112,12 @@ jobs:
           allowed = (os.environ["FIXTURE_EVENT"] == "workflow_dispatch"
                      and os.environ["FIXTURE_SCENARIO"] == "success"
                      and os.environ["FIXTURE_ALLOWED"] == "true")
+          if os.environ["FIXTURE_SCENARIO"] == "failure":
+              assert os.environ["SELECT_RESULT"] == "failure"
+          elif os.environ["FIXTURE_SCENARIO"] == "cancel":
+              assert os.environ["SELECT_RESULT"] == "cancelled"
+          else:
+              assert os.environ["SELECT_RESULT"] == "success"
           assert os.environ["DOWNSTREAM_RESULT"] == ("success" if allowed else "skipped")
           print("Read-only scheduling conclusions inspected")
           PY
