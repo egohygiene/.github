@@ -1,0 +1,186 @@
+{
+  "observed_at": "2026-12-13T01:40:59.572740+00:00",
+  "verified_owned_merges": [
+    {
+      "repo": "akashic",
+      "pr": 244,
+      "merge": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "head": "5183447f7f420cdda1455ce41a8656d72871e1c2",
+      "merged_at": "2026-12-13T00:19:17Z"
+    },
+    {
+      "repo": "relay",
+      "pr": 220,
+      "merge": "8a368d3f904e8e12d20160a41e029f61cb0c35ec",
+      "head": "c0e4e555dfd6d5584b26a3c36217120c1cca1d32",
+      "merged_at": "2026-12-13T00:23:47Z"
+    },
+    {
+      "repo": "hygiene",
+      "pr": 135,
+      "merge": "aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad",
+      "head": "2e0653a47c3ec5a1cac4afdd55a74d00a26bc2a6",
+      "merged_at": "2026-12-13T00:23:53Z"
+    },
+    {
+      "repo": "holon",
+      "pr": 114,
+      "merge": "5040bbcddb797d8008414b1583894caf7148b41d",
+      "head": "d989ec5d542c27f6a1aa0f1e2ae24435ecaed8f0",
+      "merged_at": "2026-12-13T00:24:00Z"
+    },
+    {
+      "repo": "egohygiene.io",
+      "pr": 189,
+      "merge": "02b70c60c97ce85ec64957ce3ef8247ad83dbc30",
+      "head": "0b2bf04876dd6885e1f5d8f58df05dc228108ffc",
+      "merged_at": "2026-12-13T00:24:06Z"
+    },
+    {
+      "repo": "observatory",
+      "pr": 39,
+      "merge": "726c84825aa83d0b0ba964216a442ee802386887",
+      "head": "c31d4cdd705b825d1ea9de44bef65368681a552b",
+      "merged_at": "2026-12-13T00:25:18Z"
+    },
+    {
+      "repo": "relay",
+      "pr": 221,
+      "merge": "a058a330a2e86408dfa654abbbe73cd7cdaf731c",
+      "head": "4a5577c6761143b7feb3976cb0a42e02529b629f",
+      "merged_at": "2026-12-13T00:27:55Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 97,
+      "merge": "23aff2b9776e5acfb010f62ca199c1cc44b8f098",
+      "head": "c501719edafeab80b72f3f7a8e94c94aa699355f",
+      "merged_at": "2026-12-13T00:28:02Z"
+    },
+    {
+      "repo": "holon",
+      "pr": 115,
+      "merge": "c78f4e525cab4b4ab5881fc67b00dc9b6d563928",
+      "head": "ffc95a7a8d901fef9a874f9770615eec236a68b2",
+      "merged_at": "2026-12-13T00:30:05Z"
+    },
+    {
+      "repo": "hygiene",
+      "pr": 136,
+      "merge": "e3ed09dc52c6d1aa597eaf597976f9e608942586",
+      "head": "ecd3b39c7a5243d469c3bb336866747114dd59a4",
+      "merged_at": "2026-12-13T00:33:21Z"
+    },
+    {
+      "repo": "relay",
+      "pr": 222,
+      "merge": "74710f6c78e60bf84b3190eed7194c8bf2383c9c",
+      "head": "cab1a33bb74490ee6554087a1224964c0ae840f3",
+      "merged_at": "2026-12-13T00:35:17Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 98,
+      "merge": "2f389b8a3900c6ea461f394f490ef83327377fd7",
+      "head": "8bfeb97f57546ea3c05bf4665b701a56249ea41a",
+      "merged_at": "2026-12-13T00:36:39Z"
+    },
+    {
+      "repo": "egohygiene.io",
+      "pr": 190,
+      "merge": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+      "head": "9d3a5c7b93975dd348f6dd6f99f86da60d17b620",
+      "merged_at": "2026-12-13T00:40:19Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 99,
+      "merge": "e0eb9a8f3d6c85d5d60c991856701729ff7e09fc",
+      "head": "f9044d8fe79790db4baad11f0bbaab383f625188",
+      "merged_at": "2026-12-13T00:40:25Z"
+    },
+    {
+      "repo": "akashic",
+      "pr": 245,
+      "merge": "cd6a86488c26557e93ca85db23f3a8594b1c231a",
+      "head": "3fe6fdc70c5cee672235c271f09810de16e10605",
+      "merged_at": "2026-12-13T00:41:19Z"
+    },
+    {
+      "repo": "relay",
+      "pr": 223,
+      "merge": "1573d2a9376615223eed44e6e5b787f72b898190",
+      "head": "0293c3ed3c9a48f3f8b586453b6f330dc54410fb",
+      "merged_at": "2026-12-13T00:42:08Z"
+    },
+    {
+      "repo": "pace",
+      "pr": 42,
+      "merge": "fe3cc92808090d9151f2d248f0c170c3c27cc362",
+      "head": "3e2bef0885e9bdb5ffe3a0047e8b93009416e204",
+      "merged_at": "2026-12-13T00:42:15Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 100,
+      "merge": "2335e94f4e19bc62611d2a804945bb77bb3ea2e2",
+      "head": "73553a2364f2e2bcb4dfd0ef4a08c71a72171702",
+      "merged_at": "2026-12-13T00:46:47Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 101,
+      "merge": "122b97fcac5fd261607fe1112d4380915808f396",
+      "head": "52c3b62778e00724c7017730331571c3ca68f649",
+      "merged_at": "2026-12-13T00:52:37Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 102,
+      "merge": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+      "head": "cafb2a83deab5181cf0c3ac7e2347f1885add63d",
+      "merged_at": "2026-12-13T00:58:51Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 103,
+      "merge": "bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48",
+      "head": "c3006eaf0a61b9d014529637b71119c0011415de",
+      "merged_at": "2026-12-13T01:10:52Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 104,
+      "merge": "1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b",
+      "head": "ce38148b9949a7842cc4a9a1638555761a8d955d",
+      "merged_at": "2026-12-13T01:20:16Z"
+    },
+    {
+      "repo": ".github",
+      "pr": 105,
+      "merge": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+      "head": "4122da1afdbe30819ad5ded6d6e024578f3d2ddd",
+      "merged_at": "2026-12-13T01:28:30Z"
+    }
+  ],
+  "other_open_prs": {
+    "pace": [],
+    "relay": [],
+    "holon": [],
+    "observatory": [],
+    "akashic": [],
+    "hygiene": [],
+    "egohygiene.io": [],
+    ".github": []
+  },
+  "mains": {
+    "pace": "fe3cc92808090d9151f2d248f0c170c3c27cc362",
+    "relay": "1573d2a9376615223eed44e6e5b787f72b898190",
+    "holon": "c78f4e525cab4b4ab5881fc67b00dc9b6d563928",
+    "observatory": "726c84825aa83d0b0ba964216a442ee802386887",
+    "akashic": "cd6a86488c26557e93ca85db23f3a8594b1c231a",
+    "hygiene": "e3ed09dc52c6d1aa597eaf597976f9e608942586",
+    "egohygiene.io": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+    ".github": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a"
+  }
+}
