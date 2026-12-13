@@ -248,6 +248,25 @@ def acquire(work, selected):
     return transport / "review.zip"
 
 
+def review_export_profile(files, relay_owner):
+    """Select only a matching, independently hash-bound review contract pair."""
+    manifest = document(files["export-manifest.json"])
+    selected = {"egohygiene.website.organization-intelligence-export/v1": "v1",
+                "egohygiene.website.organization-intelligence-export/v2": "v2"}.get(manifest.get("schema"))
+    require(selected is not None)
+    companion = document(files["model-selection-receipt.json"])
+    intake = document(files["intake-receipt.json"])
+    require(companion.get("schema") == "egohygiene.website.organization-intelligence-model-selection-receipt/" + selected
+            and intake.get("schema") == "egohygiene.relay.organization-intelligence-static-intake/" + selected)
+    resources = {"actions/repository-intelligence-static-intake/contracts/" + name for name in (
+        "export-owner." + selected + ".lock.json", "organization-intelligence-export." + selected + ".schema.json",
+        "static-intake-receipt." + selected + ".schema.json")}
+    require(resources <= set(relay_owner["files"]))
+    # The historical v1 owner has no export_profile argument. Keep its native
+    # invocation unchanged while the new owner explicitly selects its v2 seam.
+    return {"export_profile": "v2"} if selected == "v2" else {}
+
+
 def prepare(args):
     with ExitStack() as owners:
         return prepare_with_owners(args, owners)
@@ -278,10 +297,12 @@ def prepare_with_owners(args, owners):
     files, directories = relay.input_archive(archive, value["review"]["archive_sha256"])
     for name, key in (("intake-receipt.json", "intake_receipt_sha256"), ("model-selection-receipt.json", "selection_receipt_sha256")):
         require(name in files and digest(files[name]) == value["review"][key])
+    export_profile = review_export_profile(files, value["owners"]["relay"])
+    for name in ("intake-receipt.json", "model-selection-receipt.json"):
         del files[name]
     manifest, _ = relay.validate(files, directories, manifest_sha256=value["review"]["manifest_sha256"],
         producer_commit=value["review"]["producer_revision"], target_origin=TARGET["origin"], target_base=TARGET["base_path"],
-        **navigation)
+        **navigation, **export_profile)
     paths = {row["path"] for row in manifest["routes"]}
     implemented = set()
     for row in declaration["surfaces"]:

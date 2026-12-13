@@ -211,5 +211,40 @@ class PagesBoundaries(unittest.TestCase):
         self.assertNotIn("pages_denied_owner", sys.modules)
 
 
+class VersionedReviewBindings(unittest.TestCase):
+    def fixture(self, version):
+        files = {"export-manifest.json": PAGES.encoded({
+            "schema": "egohygiene.website.organization-intelligence-export/" + version}),
+            "model-selection-receipt.json": PAGES.encoded({
+                "schema": "egohygiene.website.organization-intelligence-model-selection-receipt/" + version}),
+            "intake-receipt.json": PAGES.encoded({
+                "schema": "egohygiene.relay.organization-intelligence-static-intake/" + version})}
+        owner = {"files": {"actions/repository-intelligence-static-intake/contracts/" + name: "a" * 64
+            for name in ("export-owner." + version + ".lock.json",
+                "organization-intelligence-export." + version + ".schema.json",
+                "static-intake-receipt." + version + ".schema.json")}}
+        return files, owner
+
+    def test_v1_keeps_native_signature_and_v2_requires_its_explicit_profile(self):
+        self.assertEqual(PAGES.review_export_profile(*self.fixture("v1")), {})
+        self.assertEqual(PAGES.review_export_profile(*self.fixture("v2")), {"export_profile": "v2"})
+
+    def test_crossed_companion_or_intake_schema_cannot_choose_a_profile(self):
+        for filename in ("model-selection-receipt.json", "intake-receipt.json"):
+            files, owner = self.fixture("v2")
+            files[filename] = files[filename].replace(b"/v2", b"/v1")
+            with self.subTest(filename=filename), self.assertRaises(ValueError):
+                PAGES.review_export_profile(files, owner)
+
+    def test_missing_owner_resource_or_unknown_version_cannot_select_v2(self):
+        files, owner = self.fixture("v2")
+        for name in list(owner["files"]):
+            changed = {"files": {key: value for key, value in owner["files"].items() if key != name}}
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                PAGES.review_export_profile(files, changed)
+        files, owner = self.fixture("v3")
+        with self.assertRaises(ValueError): PAGES.review_export_profile(files, owner)
+
+
 if __name__ == "__main__":
     unittest.main()

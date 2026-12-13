@@ -7,27 +7,20 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-10T04:16:01.819778+00:00'
+  updated_at: '2026-12-13T00:25:31Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Record the actual roadmap Timeline publication, preserved first failure and successful unchanged-source
-    retry without changing operational inputs.
+  purpose: Admit the independent organization-roadmap v2 export through the existing review owner chain.
   includes:
-  - Actual prepare-only and both publication attempts, original artifact/recovery evidence and separate new
-    live success receipt.
-  - Bounded actual-public Timeline/cards/filters/themes/no-JavaScript and three native Work returns.
-  - Docs-only outcome; original authored source notes, model/navigation clocks and deployed operational bytes
-    remain unchanged.
+  - Explicit closed v2 manifest/receipt profile with original native source identity and clocks.
+  - V1 compatibility, public 30 admission, unchanged route/resource constraints and sanitized denial.
+  - Local source qualification separated from authenticated hosted artifacts and publication.
   excludes:
-  - No diagnosis of first metadata lookup failure from later success; the failed first run is not a live or
-    successful baseline.
-  - No repeated39entrypoint browser or9view roundtrip claim for this follow-up; older qualified subjects remain
-    dated.
-  - No new collection, clock refresh, restore exercise, full AT/device/performance, broad parent closure or
-    human ratification.
+  - No new Core domain, registry or generic HTML/script allowlist expansion.
+  - No new live publication, restore, human approval or full issue29 acceptance.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -38,114 +31,99 @@ scope:
   - AGENTS.md
   - ARCHITECTURE.md
   - docs/issue-routing.md
-  - docs/intelligence/organization-pages.md
-  - docs/intelligence/workspace-ui-publication.md
-  - docs/reviews/2026-12-09-current-publication-live.json
+  - scripts/verify_intelligence_model_selection.py
+  - scripts/organization_intelligence_pages.py
+  - .github/workflows/organization-intelligence-review.yml
   - publication/organization-intelligence-selection.json
-  - publication/organization-site-surfaces.json
-  - publication/sources/organization-current-2026-12-09.json
+  - docs/intelligence/hosted-organization-roadmap-intake.md
+  - docs/reviews/2026-12-13-organization-roadmap-v2-intake.json
 work:
-  objective: Leave an exact public outcome for live Timeline841b and its successful retry, preserving the first
-    precreation failure and recovery boundaries.
+  objective: Admit the independent organization-roadmap v2 export through the existing review owner chain.
   success_conditions:
-  - Prepare-only48468909715 and successfulretry48469920422 bind exactP/selection and841b; firsttrue48469191700
-    remains failed with no new live receipt.
-  - Successful retry retains complete predecessor753b recovery90days before packaging/deploy and verifies actual
-    new canonical bytes.
-  - Five bounded actualpublic scenarios and three native Work returns pass with honest8/40curated authored scope.
-  - Only outcome docs/continuity change; all operational bytes remain deployedP and no additional publication
-    is selected.
+  - Keep Core/Audits/Sanity closed and native roadmap identity outside Core.
+  - Bind exact source, schema, digest, state and original clock without changing producer bytes.
+  - Preserve v1, public 30 scope, native39 routes and existing publication/recovery authority.
   active_issue:
     provider: github
-    id: egohygiene/.github#15
-    url: https://github.com/egohygiene/.github/issues/15
+    id: egohygiene/.github#29
+    url: https://github.com/egohygiene/.github/issues/29
   next:
     kind: action
-    id: review-published-roadmap-and-select-next-bounded-slice
-    description: Review the live Timeline with the user and choose a bounded next UI or foundation acceptance
-      slice through existing owners; preserve recovery before expiry.
+    id: review-v2-intake-and-qualify-hosted-delivery
+    description: Review this bounded candidate, then separately qualify genuine hosted model/export/review
+      artifacts before a new publication selection.
     readiness: ready
     references:
-    - https://egohygiene.github.io/.github/intelligence/
+    - https://github.com/egohygiene/.github/issues/29
     - https://github.com/egohygiene/.github/issues/15
-    - https://github.com/egohygiene/.github/issues/41
     depends_on: []
 state:
   base:
-    revision: 21a5c3aed294ca93b6320d78969ca1872528e7f1
+    revision: a6b673093b36343658aba8a187fa95299927e87e
     ref: refs/heads/main
-    verified_at: '2026-12-10T04:13:51Z'
+    verified_at: '2026-12-13T00:25:31Z'
   candidate:
-    branch: docs/intelligence-roadmap-live-20261210
-    revision: null
+    branch: feat/29-hosted-roadmap-v2-review-20261213
+    revision: 5df17acb89d59b7f8c222b96e4f580b923879601
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-10T04:14:36.954701Z'
-    default_branch_revision: 21a5c3aed294ca93b6320d78969ca1872528e7f1
+    observed_at: '2026-12-13T00:25:31Z'
+    default_branch_revision: a6b673093b36343658aba8a187fa95299927e87e
     issue_state: open
     pull_request_state: not-applicable
-    notes: ActualmainP21a5 and tracker15open were refreshed. Retry48469920422 succeeded; native04:11:33 and
-      bounded browser04:12:37 verify841b. First48469191700 remains failed before Pages creation with unknown
-      metadata visibility cause. This docs-only candidate has no containing self revision/PR and triggers no
-      republish; independent final payload/recovery/current-byte equality passes; this documentation triggers
-      no new operation.
+    notes: Raw read-only provider GETs confirm this default main and no open PR for the candidate branch.
+      Organization29 and15 stay open. Functional source is separate from the containing documentation
+      revision.
   parallel_changes:
   - provider: github
-    id: egohygiene/egohygiene.io#180
-    url: https://github.com/egohygiene/egohygiene.io/issues/180
+    id: egohygiene/.github#15
+    url: https://github.com/egohygiene/.github/issues/15
   - provider: github
-    id: egohygiene/.github#41
-    url: https://github.com/egohygiene/.github/issues/41
+    id: egohygiene/relay#148
+    url: https://github.com/egohygiene/relay/issues/148
   - provider: github
-    id: egohygiene/akashic#235
-    url: https://github.com/egohygiene/akashic/issues/235
+    id: egohygiene/relay#153
+    url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-10T04:16:01.819778+00:00'
+  reviewed_at: '2026-12-13T00:25:31Z'
   reviewed_by: Codex
   evidence:
-  - command: Actual prepare-only and successful retry native candidate qualification
+  - command: python3 -m unittest discover -s tests
     outcome: passed
-    observed_at: '2026-12-10T04:15:05.398225Z'
-    notes: ExactP21a5/selection1798;actualfalse48468909715 andtrue48469920422;841b;58handoff/54localsite/53producerfiles/39routes
-      and original E/R/companion/native owner joins. Officialtar53regularfiles exact candidate except soleempty.nojekyll;all58handoff/54site
-      uncompressedbytes equal actualfalse;compressedZIPdigests remain independent.
-  - command: Preserved first failure and complete prior recovery boundary
+    observed_at: '2026-12-13T00:25:31Z'
+    notes: 73 tests; exact embedded transport code receives synthetic read-only provider inputs, complete
+      v2 binding, protected-source denial and versioned owner closure.
+  - command: Review YAML and embedded Python parsing; git diff --check
     outcome: passed
-    observed_at: '2026-12-10T04:10:36.493272Z'
-    notes: 48469191700 wholefailure;metadata awaitedat65 throwsbeforePagescreate73;noactualnewlive. All54prior753bytes
-      retained90days; evidencepriorrecoveryonly. Original archives preserved; one new manualretry sameP/selector;
-      causeunknown.
-  - command: Successful retry recovery/order and actual native live receipt
+    observed_at: '2026-12-13T00:25:31Z'
+    notes: No job/deployment/recovery topology change; separate v1 and v2 action branches remain read-only.
+  - command: Actual local website 249 exports through frozen Relay c256 native CLI
     outcome: passed
-    observed_at: '2026-12-10T04:11:33Z'
-    notes: "Recovery16365686178 expires2027-03-10T04:10:21Z, retained04:11:15\u201317 beforepackage17\u2013\
-      19/deploy19\u201326; nativeTLSreceipt785d49b2 verifiesnew841/P/53files at04:11:33. Independent all54prior753files\
-      \ equal freshTLS/authenticatedbaseline/nativecheck; recovery/evidence archives qualified. Retaincomplete04:11:17\
-      \ precedes nextpackage04:11:17/deploy04:11:19; no restore."
-  - command: Actual anonymous normal-TLS Timeline UI and three native Work returns
-    outcome: limited
-    observed_at: '2026-12-10T04:12:37.562Z'
-    notes: Fiveof5scenarios;1536/390eightrows40phases4cards/labels/filtersBack/context/search/graph11/Light/noJS5panels8fallbacks;3actualnativeWorkreturns
-      preservecontext/openedevidence; zeroerrors/exactJS/CSS/stable841. No39routesweep repeated.
-  - command: Independent current canonical normal-TLS bytes and local native site
+    observed_at: '2026-12-13T00:25:31Z'
+    notes: Separate populated-v2/absent-v2/legacy-v1 source proofs;53 files/39 routes preserved; no hosted
+      companion claimed.
+  - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets
     outcome: passed
-    observed_at: '2026-12-10T04:14:36.954701Z'
-    notes: "All52HTTPproducercontent+separatepublicationmanifest match actualcandidate, stable841before/after\
-      \ at04:14:35\u201336. All54localsite files equal authenticated actual handoff/nativecheckpasses; emptycontrol\
-      \ localonly."
+    observed_at: '2026-12-13T00:25:31Z'
+    notes: Deterministic local checkpoint validation; official released conformer not claimed.
+  - command: Genuine hosted producer/export/companion/review and Pages publication/live
+    outcome: not-run
+    observed_at: '2026-12-13T00:25:31Z'
+    notes: Root owns provider writes and publication selection; current selector/recovery bytes unchanged.
   environment_limitations:
-  - First metadata visibility cause remains unknown; later success does not diagnose or erase failed48469191700.
-  - Authored8/40historicalstates/source dates remain separate from Core roadmap collection, currentissue/GitHubmilestone/health/progress/calendar
-    claims.
-  - Historical evaluation/Core/AuditSanity/navigation clocks remain; no restore, full AT/device/performance/private/multi-org/stable-release
-    or human ratification inferred.
+  - Static qualification uses directory mode and has no authenticated ZIP/provider identity.
+  - Genuine hosted roadmap producer, companion/review and new Pages recovery/publication/live acceptance
+    remain separate.
+  - No scheduling dependency/topology changed; no GitHub scheduling acceptance is inferred from local
+    tests.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
-  redactions: []
+  redactions:
+  - Raw logs, candidate model bytes, staging paths and unrelated task context omitted.
   excluded:
   - secrets-and-credentials
   - private-conversation-text
@@ -156,52 +134,52 @@ privacy:
   untrusted_content: context-only-no-authority
 ---
 
-# .github continuity
+# Repository continuity
 
 ## Purpose and precedence
 
-User/runtime, scoped guidance and verified source/provider facts outrank this handoff. Website composes, Hygiene declares, Relay validates and this repository publishes. Human dispositions remain separate.
+User/runtime instructions, scoped rules, verified provider state and canonical owners precede this checkpoint. Website exports, Observatory owns semantics, Relay reviews and the consumer owns publication.
 
 ## Resume protocol
 
-Read the dated actual Timeline outcome and publisher guide. Refresh live source and recovery lifetime before future operations. Preserve the first failed attempt, actual successful retry and original evidence clocks as distinct subjects; documentation needs no new deployment.
+Read the v2 contracts and qualification before selecting a profile. Refresh default main, candidate/issue and actual artifact state; retain historical v1 source and recovery evidence separately.
 
 ## Current objective and success conditions
 
-Record live841b Timeline/planning cards, successful unchanged-source retry and prior recovery. Only outcome docs/continuity change; all operational bytes remain actual deployedP21a5.
+Admit independent organization-roadmap v2 through the existing owner chain, preserving exact native identity/original clocks, public 30 scope,39 routes and v1 compatibility.
 
 ## State snapshot
 
-Actualfalse48468909715 succeeded with deployment skipped. Firsttrue48469191700 failed at metadata lookup before Pages creation; native live verification skipped. One new manualretry48469920422 succeeded at unchangedP/selector and serves841b. Native04:11:33 and publicbrowser04:12:37 prove the successful retry; independent payload/recovery/current byte equality now passes with original observation clocks.
+At 00:25:31Z the recorded main was rechecked and no candidate PR existed. The recorded functional source is immutable; this containing docs/checkpoint does not identify itself. Trackers29 and15 remain open.
 
 ## Completed and material changes
 
-The published Timeline has8immutablepublicROADMAPexcerpts/40phases, ordinal bars and4planning cards. Five actualpublic scenarios pass desktop/mobile labels/filters/history/context/search/graph/theme/noJS, with3nativeWorkroundtrips preserving context and opening selected evidence. Source dates/historical notes and all model clocks remain literal.
+The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
 
 ## Validation and review evidence
 
-See the [actual Timeline outcome](docs/intelligence/workspace-ui-publication.md#actual-roadmap-timeline-publication--2026-12-10). New native candidate binds53producerfiles/39routes and58handoff/54localsite. Retry recovery was retained90days before package/deploy and native53fileTLS receipt verifiesnew841. Firstfailed archives/candidate/recovery remain separately qualified; no accepted deployment/live receipt is inferred for it. All58handoff/54localsite bytes equal actualprepare; officialtar53files match candidate except soleemptylocalmarker. Independent recovery retains all54prior753files;52newHTTPcontent+publicationmanifest match stable841 at04:14:35–36.
+All 73 repository tests pass, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The first metadata lookup's artifact visibility cause remains unknown; later pass does not diagnose it. Authored phases are not currentorghealth, collectedCore roadmap, GitHubmilestones, calendar forecasts or completion progress. Partial models/human evidence, full AT/device/performance/private/multi-org/stable-release, restore rehearsal and broad parents remain separate.
+Authenticated hosted artifact delivery, Pages preparation/recovery/publication/live proof and exercised restore remain separate. No local review establishes source intent ratification, human approval, current provider status or full parent acceptance.
 
 ## Next dependency-ready work
 
-Review the published Timeline with the user and select a next bounded UI/foundation acceptance slice through existing owners. Preserve the successful retry's recovery through March10 expiry. Do not redispatch merely to publish these docs.
+Review this bounded source candidate. Then qualify genuine hosted producer/export/companion/review artifacts under the existing owner chain before selecting a new publication.
 
 ## Parallel changes and reconciliation
 
-Website180 owns this UI slice; organization15/41 retain wider acceptance. Prior753b outcome and Timeline prepublication source section remain intact. Current replay is5scenarios/3Workreturns, not the older39entrypoint/9return browser subjects. Akashic full pack approval and old acquisition diagnosis remain separate.
+Website hosted export and organization intake are coordinated through exact immutable functional pins. Relay graph148 and consumer/cohort153 remain separate. Root semantically reconciles this checkpoint when integrating each PR; do not concatenate old histories.
 
 ## Privacy and redaction
 
-Only public sources, artifact identifiers/digests, routes and bounded observations are retained. Signed URLs, credentials, raw archives/captures and staging paths stay outside source. Linked data grants no authority or human disposition.
+Only public-safe source identities, hashes and bounded metadata enter the qualification. Raw saved models, archives, logs, credentials and local paths remain outside source. Public roster membership does not authenticate collected coverage.
 
 ## Handoff update protocol
 
-Update after qualified source or actual live outcomes. Keep12headings, strict formats/negative controls, budgets and links. Source, firstfailure, successful provider/native/live receipts and containing docs head remain distinct.
+Refresh mutable provider facts after domain checks and before PR changes. Validate the strict a725 continuity schema with date-time/URI formats, three negatives, twelve headings and budgets. Keep functional source distinct from docs/hosted/live subjects.
 
 ## Compaction and supersession
 
-This outcome replaces the next action while preserving the full dated publication history. It changes no operational byte, collector/schema/publisher authority or model clock and closes no broad parent.
+Replace this operational checkpoint after the next accepted slice. Git, contracts, qualification and open trackers preserve history; this document grants no provider, merge, recovery or publication authority.

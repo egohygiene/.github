@@ -47,7 +47,7 @@ class CurrentPublicCompanion(unittest.TestCase):
                         "workflow_path": ".github/workflows/synthetic-unit.yml", "run_id": 1, "run_attempt": 1},
                     "presentation_sha256": self.model, "presentation_state": "partial"},
                 "audits": copy.deepcopy(unavailable), "sanity": copy.deepcopy(unavailable)}}
-        self.manifest = {"producer": self.producer, "target": SUBJECT.TARGET,
+        self.manifest = {"schema": "egohygiene.website.organization-intelligence-export/v1", "producer": self.producer, "target": SUBJECT.TARGET,
             "as_of": self.receipt["evaluated_at"], "models": {
                 "core": {"state": "available", "presentation_sha256": self.model},
                 "audits": {"state": "unavailable", "presentation_sha256": None},
@@ -144,6 +144,84 @@ class CurrentPublicCompanion(unittest.TestCase):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 self.verify(args)
             self.assertFalse(Path(args.output).exists())
+
+
+class OrganizationRoadmapCompanion(unittest.TestCase):
+    def setUp(self):
+        self.fixture = CurrentPublicCompanion()
+        self.fixture.setUp()
+        self.addCleanup(self.fixture.doCleanups)
+        self.receipt = self.fixture.receipt
+        self.manifest = self.fixture.manifest
+        self.receipt["schema"] = "egohygiene.website.organization-intelligence-model-selection-receipt/v2"
+        self.manifest["schema"] = "egohygiene.website.organization-intelligence-export/v2"
+        self.model = {"state": "partial", "schema": "egohygiene.observatory.organization-roadmap/v1",
+            "contract_version": "1.0.0-alpha.1", "input_sha256": "2" * 64,
+            "presentation_sha256": "3" * 64, "as_of": "2026-12-08T04:00:00Z",
+            "owner": {"repository": "egohygiene/observatory", "revision": "d" * 40}}
+        self.manifest["organization_roadmap"] = copy.deepcopy(self.model)
+        self.receipt["organization_roadmap"] = {"model": copy.deepcopy(self.model), "selection": {
+            "state": "available", "code": "NONE", "source_as_of": self.model["as_of"],
+            "source": {"repository": "egohygiene/observatory", "revision": "e" * 40,
+                "workflow_path": ".github/workflows/synthetic-roadmap.yml", "run_id": 2, "run_attempt": 1},
+            "presentation_sha256": self.model["presentation_sha256"], "presentation_state": "partial"}}
+
+    def bind(self):
+        args = self.fixture.bind()
+        args.export_profile = "v2"
+        return args
+
+    def test_exact_native_model_transport_source_and_original_clock(self):
+        args = self.bind(); self.fixture.verify(args)
+        retained = json.loads(Path(args.output).read_bytes())
+        self.assertEqual(retained["organization_roadmap"]["model"], self.model)
+        self.assertEqual(set(retained["modules"]), set(SUBJECT.MODULES))
+
+    def test_default_v1_cannot_admit_v2_and_v2_cannot_admit_v1(self):
+        args = self.bind(); args.export_profile = "v1"
+        with self.assertRaises(ValueError): self.fixture.verify(args)
+        self.receipt["schema"] = self.receipt["schema"].replace("/v2", "/v1")
+        args = self.bind()
+        with self.assertRaises(ValueError): self.fixture.verify(args)
+
+    def test_crossed_native_input_owner_presentation_or_original_clock_denied(self):
+        original = copy.deepcopy(self.receipt)
+        for field in ("input_sha256", "owner", "presentation_sha256", "as_of"):
+            self.receipt.clear(); self.receipt.update(copy.deepcopy(original))
+            self.receipt["organization_roadmap"]["model"][field] = None
+            args = self.bind()
+            with self.subTest(field=field), self.assertRaises(ValueError): self.fixture.verify(args)
+            self.assertFalse(Path(args.output).exists())
+        for field, item in (("source_as_of", "2026-12-08T04:01:00Z"),
+                ("presentation_state", "available"), ("presentation_sha256", "f" * 64)):
+            self.receipt.clear(); self.receipt.update(copy.deepcopy(original))
+            self.receipt["organization_roadmap"]["selection"][field] = item
+            args = self.bind()
+            with self.subTest(field=field), self.assertRaises(ValueError): self.fixture.verify(args)
+            self.assertFalse(Path(args.output).exists())
+
+    def test_unavailable_native_binding_is_explicit_and_core_stays_closed(self):
+        model = self.manifest["organization_roadmap"]
+        model.update(state="unavailable", input_sha256=None, presentation_sha256=None, as_of=None)
+        model["owner"]["revision"] = None
+        self.receipt["organization_roadmap"] = {"model": copy.deepcopy(model), "selection":
+            copy.deepcopy(self.receipt["modules"]["audits"])}
+        args = self.bind(); self.fixture.verify(args)
+        Path(args.output).unlink()
+        self.receipt["modules"]["organization_roadmap"] = {}
+        args = self.bind()
+        with self.assertRaises(ValueError): self.fixture.verify(args)
+
+    def test_private_roadmap_source_denied_without_output_or_disclosure(self):
+        self.receipt["organization_roadmap"]["selection"]["source"]["repository"] = "egohygiene/egohygiene"
+        args = self.bind()
+        arguments = [sys.executable, "-I", str(ROOT / "scripts/verify_intelligence_model_selection.py")]
+        for key, value in vars(args).items(): arguments.extend(["--" + key.replace("_", "-"), value])
+        result = subprocess.run(arguments, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 1)
+        self.assertEqual(result.stdout, "")
+        self.assertEqual(result.stderr, "Public model selection receipt denied; deployment remains disabled\n")
+        self.assertFalse(Path(args.output).exists())
 
 
 if __name__ == "__main__":
