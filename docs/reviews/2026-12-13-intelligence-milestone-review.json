@@ -1,0 +1,760 @@
+{
+  "checked_at": "2026-12-13T01:41:09Z",
+  "cli_state_evidence": {
+    "actual_failed_workspace_path_attribution": false,
+    "after_alignment_prepare_result": "success; final source-stability guard passed; deploy skipped",
+    "after_alignment_prepare_run": 49051265962,
+    "diagnostics_source": "0bf48304fc298eaeaf1c113be29394c728d05283",
+    "local_official_client_probe": "docs/reviews/2026-12-13-gh-private-state-probe.json",
+    "private_profile_alignment_source": "4179abf7a29697af01ce85168f4292eedd72eebd"
+  },
+  "documentation_base": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+  "documentation_only_no_republication": true,
+  "human_and_release_gates": [
+    "Hygiene #47 ADR-0001, proposed Cargo ADR-0026 and Holon ADR-0012 require their owning human disposition.",
+    "Akashic #235 source/rights/usage identity-pack review and Search #42 pause remain separate.",
+    "Holon #41 exact released-input admission, Relay #101, EgoLint #5 and organization release policy #20 retain release/install/distribution acceptance.",
+    "Source/tests/merge/publication are not human approval, signed distribution, stable release or consumer apply authorization."
+  ],
+  "issue_status": {
+    "checked_at": "2026-12-13T01:33:06Z",
+    "closed": 1,
+    "open": 9,
+    "provider_IO": true,
+    "workstreams": [
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "V2 model selection/export is merged and the existing organization host receives the genuine export.",
+        "number": 27,
+        "remaining_engineering": [
+          "Review remaining shell/module and root-site/host criteria with the existing organization publisher."
+        ],
+        "repository": "egohygiene/egohygiene.io",
+        "review_prs": [
+          "https://github.com/egohygiene/egohygiene.io/pull/189",
+          "https://github.com/egohygiene/egohygiene.io/pull/190"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "Implement and host the Organization Intelligence control plane",
+        "updated_at": "2026-09-26T18:09:47Z",
+        "url": "https://github.com/egohygiene/egohygiene.io/issues/27"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "The native organization-roadmap artifact, v2 export/review and public projection preserve source identity.",
+        "number": 29,
+        "remaining_engineering": [
+          "Five proposed initiatives and 21 referenced nodes have zero supplied repository observations; finish drill-down, full accessibility and partial/private-state acceptance."
+        ],
+        "repository": "egohygiene/.github",
+        "review_prs": [
+          "https://github.com/egohygiene/.github/pull/97",
+          "https://github.com/egohygiene/.github/pull/98",
+          "https://github.com/egohygiene/.github/pull/99",
+          "https://github.com/egohygiene/.github/pull/102"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "Add an organization-level /roadmap/ quest-line to Organization Intelligence",
+        "updated_at": "2026-09-26T18:09:45Z",
+        "url": "https://github.com/egohygiene/.github/issues/29"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "The six-snapshot cohort and scoped Akashic completion are recorded.",
+        "number": 31,
+        "remaining_engineering": [
+          "Continue the existing applicability/publication matrix one eligible repository at a time; retain ADR-first ordering and Holon/human/hosting holds."
+        ],
+        "repository": "egohygiene/pace",
+        "review_prs": [
+          "https://github.com/egohygiene/pace/pull/42"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "[Capability 2] Complete populated repository roadmaps across the eligible fleet",
+        "updated_at": "2026-09-26T19:31:20Z",
+        "url": "https://github.com/egohygiene/pace/issues/31"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "The actual six-snapshot fleet artifact is provider-qualified and reproduced natively.",
+        "number": 153,
+        "remaining_engineering": [
+          "Complete host refresh/stale/failed-refresh and wider namespace/inventory acceptance; preserve the first failed Relay run as unexplained."
+        ],
+        "repository": "egohygiene/relay",
+        "review_prs": [
+          "https://github.com/egohygiene/relay/pull/220",
+          "https://github.com/egohygiene/relay/pull/221",
+          "https://github.com/egohygiene/relay/pull/223"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "\u2728 [feature] Collect and refresh public fleet snapshots for Organization Intelligence",
+        "updated_at": "2026-10-18T13:43:25Z",
+        "url": "https://github.com/egohygiene/relay/issues/153"
+      },
+      {
+        "closed_at": "2026-12-13T00:44:25Z",
+        "delivered_checkpoint": "Actual native source, publisher, complete public files, browser layouts and fixed rollback proof accepted; issue closed.",
+        "number": 197,
+        "remaining_engineering": [
+          "Maintain refresh; preserve independent localization quality failures, Search #42 pause and identity-pack human gate."
+        ],
+        "repository": "egohygiene/akashic",
+        "review_prs": [
+          "https://github.com/egohygiene/akashic/pull/244",
+          "https://github.com/egohygiene/akashic/pull/245"
+        ],
+        "state": "closed",
+        "state_reason": "completed",
+        "title": "[Roadmap canary] Publish real roadmap evidence in Repository Intelligence",
+        "updated_at": "2026-12-13T00:45:50Z",
+        "url": "https://github.com/egohygiene/akashic/issues/197"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "The existing /roadmap/ repository perspective presents six source-pinned Hygiene steps.",
+        "number": 30,
+        "remaining_engineering": [
+          "Reconcile the still-undeployed /roadmap/hygiene/ declaration and canonical mapping through Hygiene #25 before complete central-host acceptance."
+        ],
+        "repository": "egohygiene/egohygiene.io",
+        "review_prs": [
+          "https://github.com/egohygiene/egohygiene.io/pull/190"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "[Roadmap host] Publish repository roadmap projections for central-mode consumers",
+        "updated_at": "2026-09-26T18:09:48Z",
+        "url": "https://github.com/egohygiene/egohygiene.io/issues/30"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "Empty/direct/depth-two authored graph canaries, complete bundle equality and keyboard/mobile/noJS source proof are merged.",
+        "number": 148,
+        "remaining_engineering": [
+          "Qualify one explicit hosted consumer through the existing manual source/publication handoff; preserve stale declarations and uncollected inventories."
+        ],
+        "repository": "egohygiene/relay",
+        "review_prs": [
+          "https://github.com/egohygiene/relay/pull/222"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "\u2728 [feature] Project declared dependency evidence into Intelligence builds",
+        "updated_at": "2026-12-10T00:42:00Z",
+        "url": "https://github.com/egohygiene/relay/issues/148"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "Actual normal A9, exact predecessor841 restore and normal5f resume are qualified through the same publisher with complete recovery before deployment.",
+        "number": 15,
+        "remaining_engineering": [
+          "Reconcile original Optiflow/direct-summary/root-host and broader AT/scale/fault/private acceptance; keep human/release decisions separate."
+        ],
+        "repository": "egohygiene/.github",
+        "review_prs": [
+          "https://github.com/egohygiene/.github/pull/97",
+          "https://github.com/egohygiene/.github/pull/98",
+          "https://github.com/egohygiene/.github/pull/99",
+          "https://github.com/egohygiene/.github/pull/100",
+          "https://github.com/egohygiene/.github/pull/101",
+          "https://github.com/egohygiene/.github/pull/102",
+          "https://github.com/egohygiene/.github/pull/103",
+          "https://github.com/egohygiene/.github/pull/104",
+          "https://github.com/egohygiene/.github/pull/105"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "Complete organization Intelligence portal at .github/intelligence/",
+        "updated_at": "2026-12-09T13:24:58Z",
+        "url": "https://github.com/egohygiene/.github/issues/15"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "Coordinate-neutral Organization/User plans and bounded native handoff are owner-validated; native_plan remains null.",
+        "number": 41,
+        "remaining_engineering": [
+          "Admit exact released artifacts and native contexts/overrides, then one complete reviewed candidate/apply/recovery; retain human/security/observe floors."
+        ],
+        "repository": "egohygiene/holon",
+        "review_prs": [
+          "https://github.com/egohygiene/holon/pull/115"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "Generalize Holon into a portable organization bootstrapper for downstream consumers",
+        "updated_at": "2026-09-06T22:47:45Z",
+        "url": "https://github.com/egohygiene/holon/issues/41"
+      },
+      {
+        "closed_at": null,
+        "delivered_checkpoint": "Observe-only alpha.1 Cargo policy/schemas and proposed ADR-0026 are merged; real locked/offline Cargo 71-node proof and 438-test gate are retained.",
+        "number": 133,
+        "remaining_engineering": [
+          "Extend existing EgoLint selector/report diagnostics and bounded downstream adoption; human policy/release disposition remains separate."
+        ],
+        "repository": "egohygiene/hygiene",
+        "review_prs": [
+          "https://github.com/egohygiene/hygiene/pull/136"
+        ],
+        "state": "open",
+        "state_reason": null,
+        "title": "\ud83c\udfd7\ufe0f [architecture] Define the Rust Cargo manifest and lockfile contract",
+        "updated_at": "2026-12-10T06:14:37Z",
+        "url": "https://github.com/egohygiene/hygiene/issues/133"
+      }
+    ]
+  },
+  "kind": "dated-public-engineering-milestone-review",
+  "limits": [
+    "This review records the bounded engineering checkpoint, not completion of all ten original issue acceptance matrices.",
+    "The issue snapshot and selected source/model clocks remain dated; new publication does not retime old captured repository observations or authored intent.",
+    "Artifact chain verification, actual provider records, native live receipts, independent normal-TLS reads and browser acceptance are distinct subjects.",
+    "No private workspace paths, signed URLs, raw reports/models/archives, process logs, credentials or personal context are copied."
+  ],
+  "next_milestone_sequence": [
+    {
+      "action": "Reconcile delivered operator evidence against remaining existing acceptance criteria and route/host differences.",
+      "owner_issues": [
+        "https://github.com/egohygiene/.github/issues/15",
+        "https://github.com/egohygiene/.github/issues/29",
+        "https://github.com/egohygiene/egohygiene.io/issues/27",
+        "https://github.com/egohygiene/egohygiene.io/issues/30"
+      ]
+    },
+    {
+      "action": "Continue one eligible cohort/adoption row and one explicit graph consumer using existing source/transport/publication interfaces.",
+      "owner_issues": [
+        "https://github.com/egohygiene/pace/issues/31",
+        "https://github.com/egohygiene/pace/issues/13",
+        "https://github.com/egohygiene/relay/issues/153",
+        "https://github.com/egohygiene/relay/issues/148"
+      ]
+    },
+    {
+      "action": "Qualify released artifact/native context admission and bounded owner-native Cargo diagnostics before downstream apply/enforcement.",
+      "owner_issues": [
+        "https://github.com/egohygiene/holon/issues/41",
+        "https://github.com/egohygiene/hygiene/issues/133"
+      ]
+    }
+  ],
+  "operations": {
+    "normal": {
+      "browser": {
+        "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "errors_count": 0,
+        "finished_at": "2026-12-13T01:08:11.741Z",
+        "native_roundtrip_repositories": [
+          "egohygiene/identity",
+          "egohygiene/akashic",
+          "egohygiene/empathy"
+        ],
+        "publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+        "represented_consumer_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "scenarios": [
+          {
+            "name": "actual desktop, mobile and 320px layout with theme persistence",
+            "status": "passed"
+          },
+          {
+            "name": "organization and repository roadmap perspectives preserve six pinned Hygiene steps",
+            "status": "passed"
+          },
+          {
+            "name": "three actual native Work roundtrips retain repository/view/query and open evidence",
+            "status": "passed"
+          },
+          {
+            "name": "320px no-JavaScript static evidence, sources and navigation remain visible",
+            "status": "passed"
+          }
+        ],
+        "scope": "Bounded actual-public normal-TLS browser acceptance; no interception, mocks, certificate bypass, provider writes or preview.",
+        "source_record_sha256": "f2ea27562a1963feaee99faa837c53c7a2111e4feb1f7c6730c2f28f40afc85c",
+        "started_at": "2026-12-13T01:07:45.646Z",
+        "status": "passed"
+      },
+      "chain": {
+        "complete_preimage_files": 54,
+        "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "evidence_archive_sha256": "fe94c881c841415937335bd805dbe70633515349a5870b51a891a17873b1e146",
+        "evidence_artifact_id": 16648462866,
+        "handoff_archive_sha256": "fa0601d4d81e6bc7231d0dbc40643620bf6f6d4b7760768cc842eb0a7f353bfd",
+        "handoff_artifact_id": 16647439860,
+        "metadata_subject": "current-controller",
+        "mode": "normal",
+        "native_live_receipt_sha256": "2e953e719ced2a7d0909a11726289b40a9485aff12b647980f92e26699df2c82",
+        "native_verified_at": "2026-12-13T01:04:00Z",
+        "official_pages_archive_sha256": "d834a484e505073962d9f20380d82c242a0682c1de8e383b0bc676cd4e6c24d4",
+        "official_pages_artifact_id": 16648263609,
+        "official_tar_files": 53,
+        "old_metadata_rebound": false,
+        "prior_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+        "producer_53_bytes_preserved": true,
+        "producer_files": 53,
+        "publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+        "published": true,
+        "record_kind": "independent-originals-chain-check; provider authentication and remote live checks remain separate",
+        "recovery_archive_sha256": "4bb5fdff240c7c847e750b3e3e7a126cad844b87a424b8c9f056726e56a3d3b2",
+        "recovery_artifact_id": 16648183962,
+        "recovery_before_packaging_and_deployment": true,
+        "represented_consumer_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "routes": 39,
+        "run_attempt": 1,
+        "run_id": 49048960627,
+        "selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+        "site_files": 54,
+        "source_record_sha256": "2efe20c6fd17e10bf4d9710ce648f67f8b9e4deff2793c3f6e0801379dd60cc2",
+        "status": "offline-actual-pages-publish-chain-qualified"
+      },
+      "http": {
+        "certificate_bypass": false,
+        "checked_at": "2026-12-13T01:07:17.337286+00:00",
+        "controller_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "empty_nojekyll": "verified locally; no public HTTP claim",
+        "files_including_publication": 54,
+        "http_content_files": 53,
+        "publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+        "publication_stable_before_after": true,
+        "represented_consumer_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+        "routes": 39,
+        "source_record_sha256": "d504f0b0de9dd6d4c952f1412229a8c5d13564003306c3d8f1d743e3826ff313",
+        "status": "actual-public-normal-TLS-bytes-qualified"
+      }
+    },
+    "restore": {
+      "browser": {
+        "scope": "The exact previous 54-file publication, native live receipt and independent normal-TLS proof are qualified; no new restore browser suite is claimed.",
+        "status": "not-run-as-a-new-suite"
+      },
+      "chain": {
+        "complete_preimage_files": 54,
+        "controller_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "evidence_archive_sha256": "5223d913322631f5ce478960c8f92db25fa66fb3b74ac4b4a69499ba1a67ed15",
+        "evidence_artifact_id": 16649850777,
+        "handoff_archive_sha256": "7e9eb08047c11c2e7eabaa8edd3dbbccdd9bbdd5b176d81c26f7dab51bf47f1a",
+        "handoff_artifact_id": 16649067922,
+        "metadata_subject": "original-prior-consumer",
+        "mode": "restore",
+        "native_live_receipt_sha256": "64937e3145313abba75fe35c4720b5ed0b9f6835abfdbb8920a7d7685821b55d",
+        "native_verified_at": "2026-12-13T01:32:01Z",
+        "official_pages_archive_sha256": "a140c4cd2202e5d8100f20d36c415fca5e026fc1b1cb1e1fa852426b8a36470d",
+        "official_pages_artifact_id": 16648843777,
+        "official_tar_files": 53,
+        "old_metadata_rebound": false,
+        "prior_publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+        "producer_53_bytes_preserved": true,
+        "producer_files": 53,
+        "publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+        "published": true,
+        "record_kind": "independent-originals-chain-check; provider authentication and remote live checks remain separate",
+        "recovery_archive_sha256": "e71e44c8ee01de3835dac377a0d6d27696bf5eea6426eaec7104b94bdef8050b",
+        "recovery_artifact_id": 16649038169,
+        "recovery_before_packaging_and_deployment": true,
+        "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+        "routes": 39,
+        "run_attempt": 1,
+        "run_id": 49051516910,
+        "selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+        "site_files": 54,
+        "source_record_sha256": "c5644ad052db20aed270848bedb58f0c6eaa52d98323dcb104bf6a05b1b53db5",
+        "status": "offline-actual-pages-publish-chain-qualified"
+      },
+      "http": {
+        "certificate_bypass": false,
+        "checked_at": "2026-12-13T01:33:40.971021+00:00",
+        "controller_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "empty_nojekyll": "verified locally; no public HTTP claim",
+        "files_including_publication": 54,
+        "http_content_files": 53,
+        "publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+        "publication_stable_before_after": true,
+        "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+        "routes": 39,
+        "source_record_sha256": "42c853247d6cfc7bfbd491f8692d0a4edae2bab6a9c71022c7967900a61dcaba",
+        "status": "actual-public-normal-TLS-bytes-qualified"
+      }
+    },
+    "resume": {
+      "browser": {
+        "errors_count": 0,
+        "finished_at": "2026-12-13T01:38:30.566Z",
+        "native_roundtrip_repositories": [],
+        "pinned_hygiene_sources": [
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L173",
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L196",
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L222",
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L244",
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L266",
+          "https://github.com/egohygiene/hygiene/blob/aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad/ROADMAP.md#L314"
+        ],
+        "publication_sha256": "5f4c9d35488a61caf4a0ceebacb984a5559f9237814a24d600cfdf6d9a236345",
+        "publication_stable": true,
+        "scenarios": [],
+        "scope": "One fresh mobile canonical Roadmap check after normal resume; prior full A9 browser coverage applies to the identical 53 producer files.",
+        "source": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "source_record_sha256": "83d08c5de3a99f0262a3b88ce52771ed8a84142972fd1a7204bc27c073cdd205",
+        "started_at": "2026-12-13T01:38:27.865Z",
+        "status": "passed",
+        "url": "https://egohygiene.github.io/.github/roadmap/?view=repositories&repository=egohygiene%2Fhygiene",
+        "viewport": {
+          "content": 390,
+          "width": 390
+        }
+      },
+      "chain": {
+        "complete_preimage_files": 54,
+        "controller_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "evidence_archive_sha256": "fe933b95a46810bfd3fb85b0a0d839b4d617c6e7a5c1eab211da5b367cc1a7a3",
+        "evidence_artifact_id": 16649209909,
+        "handoff_archive_sha256": "9e38d6da3bb68c66f5dba2fd6c364960ab6a897b9a09ee24aca2c8575dcc3637",
+        "handoff_artifact_id": 16648933629,
+        "metadata_subject": "current-controller",
+        "mode": "resume",
+        "native_live_receipt_sha256": "1f19faa3566f36a3f11da57d0d7e24ea77fa967efa7428a615b9f62b336ef7e5",
+        "native_verified_at": "2026-12-13T01:34:51Z",
+        "official_pages_archive_sha256": "9dab90e03a6d30af9dc10cc4a230a50555df8d2c21c955ed68923e70a42ebb2a",
+        "official_pages_artifact_id": 16649498986,
+        "official_tar_files": 53,
+        "old_metadata_rebound": false,
+        "prior_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+        "producer_53_bytes_preserved": true,
+        "producer_files": 53,
+        "publication_sha256": "5f4c9d35488a61caf4a0ceebacb984a5559f9237814a24d600cfdf6d9a236345",
+        "published": true,
+        "record_kind": "independent-originals-chain-check; provider authentication and remote live checks remain separate",
+        "recovery_archive_sha256": "c1f55bceb1fc0d57ccd2c7e6e04e087e7a3bbb65fd5d9634482b29453ccebfd3",
+        "recovery_artifact_id": 16649349508,
+        "recovery_before_packaging_and_deployment": true,
+        "represented_consumer_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "routes": 39,
+        "run_attempt": 1,
+        "run_id": 49051767575,
+        "selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+        "site_files": 54,
+        "source_record_sha256": "c677cb021e6560d911b839556c97e29399c44f397e45204956a5e6d96fa8fe23",
+        "status": "offline-actual-pages-publish-chain-qualified"
+      },
+      "http": {
+        "certificate_bypass": false,
+        "checked_at": "2026-12-13T01:36:38.061769+00:00",
+        "controller_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "empty_nojekyll": "verified locally; no public HTTP claim",
+        "files_including_publication": 54,
+        "http_content_files": 53,
+        "publication_sha256": "5f4c9d35488a61caf4a0ceebacb984a5559f9237814a24d600cfdf6d9a236345",
+        "publication_stable_before_after": true,
+        "represented_consumer_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+        "routes": 39,
+        "source_record_sha256": "abab53a05aa8fda5bf71e12234c965d5c65f9329a9419cee8e4e1de71e7ebc63",
+        "status": "actual-public-normal-TLS-bytes-qualified"
+      }
+    }
+  },
+  "operator_result": {
+    "changed_handoff_members_from_initial_normal": [
+      "site/organization-intelligence-publication.json",
+      "publication.json"
+    ],
+    "controller": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+    "final_publication_sha256": "5f4c9d35488a61caf4a0ceebacb984a5559f9237814a24d600cfdf6d9a236345",
+    "hygiene_sources": 6,
+    "initial_publication_sha256": "a9f00ef1094af746d326f770ad0e5e7cabf3bcb6b8b05769c4333bb31bbaebb7",
+    "mobile_canonical": "passed",
+    "producer_files_byte_identical": 53,
+    "restored_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+    "status": "normal-restore-resume-complete"
+  },
+  "pre_outcome_provider_inventory": {
+    "affected_repositories": 8,
+    "containing_documentation_pr_excluded_from_slice_count": true,
+    "observed_at": "2026-12-13T01:40:59.572740+00:00",
+    "open_pull_requests_before_outcome_pr": 0,
+    "path": "docs/reviews/2026-12-13-milestone-provider-inventory.json",
+    "sha256": "50e5f52b8569d22c8f7b754e0bbef739b17821e4518da99fe770f807e66a21f2",
+    "verified_merged_slices": 23
+  },
+  "preserved_failures": [
+    {
+      "repository": "egohygiene/relay",
+      "run_id": 49045435201,
+      "scope": "Source acquisition failed; later same-source success and passing offline replay do not diagnose its original cause."
+    },
+    {
+      "repository": "egohygiene/.github",
+      "run_id": 49047507156,
+      "scope": "First cancellation fixture did not produce a cancelled prerequisite; denial assertion failed and acceptance remains false."
+    },
+    {
+      "repository": "egohygiene/.github",
+      "run_id": 49049691481,
+      "scope": "First restore prepare failed generic admission without endpoint/guard phase; no artifacts or deployment; exact cause unknown."
+    },
+    {
+      "repository": "egohygiene/.github",
+      "run_id": 49050534038,
+      "scope": "Instrumented restore prepare reached controller-stability and failed there; actual hosted HEAD/dirty paths unobserved; no deployment."
+    }
+  ],
+  "represented_scope": {
+    "audits": {
+      "code": "INPUT_STALE",
+      "presentation_sha256": null,
+      "presentation_state": "unavailable",
+      "source": null,
+      "source_as_of": null,
+      "state": "stale"
+    },
+    "core_aggregation_as_of": "2026-12-13T00:32:22Z",
+    "core_presentation_state": "partial",
+    "core_record_states": {
+      "unknown": 6
+    },
+    "core_supplied_snapshots": [
+      {
+        "observed_at": "2026-12-09T06:45:51Z",
+        "repository": "egohygiene/akashic",
+        "represented_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+        "snapshot_digest": "sha256:81de67754720283d5a64b2f44daf4d73d3345970ebaf6cbe9ce2b545ca157996",
+        "snapshot_id": "egohygiene/akashic@e525fcecf81fdc661f862631cb34ba4bc819951a"
+      },
+      {
+        "observed_at": "2026-12-09T08:03:31Z",
+        "repository": "egohygiene/empathy",
+        "represented_commit": "8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
+        "snapshot_digest": "sha256:1f672a49ae3d2c5f41872cbe1e1f49da32d59f6a42b03be59f529833d163bce4",
+        "snapshot_id": "egohygiene/empathy@8688538ed5202cbbb63f41a0eb432a6d1a65ba46"
+      },
+      {
+        "observed_at": "2026-12-13T00:24:27Z",
+        "repository": "egohygiene/holon",
+        "represented_commit": "5040bbcddb797d8008414b1583894caf7148b41d",
+        "snapshot_digest": "sha256:c0466a3fddfc4c78e9d33dd4b73d676d0287fcd694dd2a5ed406e79cf7b4fded",
+        "snapshot_id": "egohygiene/holon@5040bbcddb797d8008414b1583894caf7148b41d"
+      },
+      {
+        "observed_at": "2026-12-13T00:24:25Z",
+        "repository": "egohygiene/hygiene",
+        "represented_commit": "aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad",
+        "snapshot_digest": "sha256:1c57d991a9ca8eecc04159da773937c4a035635656aee61e5cfd91bf5cc1095a",
+        "snapshot_id": "egohygiene/hygiene@aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad"
+      },
+      {
+        "observed_at": "2026-12-09T11:09:16Z",
+        "repository": "egohygiene/identity",
+        "represented_commit": "f153c2ad5d96d50fd7219def8c55ce03a83110ee",
+        "snapshot_digest": "sha256:b027ed09746190c8ab20561b81b84578209e80189e453c037ffbc337bd27b2ba",
+        "snapshot_id": "egohygiene/identity@f153c2ad5d96d50fd7219def8c55ce03a83110ee"
+      },
+      {
+        "observed_at": "2026-12-13T00:28:16Z",
+        "repository": "egohygiene/relay",
+        "represented_commit": "8a368d3f904e8e12d20160a41e029f61cb0c35ec",
+        "snapshot_digest": "sha256:d371d1cacfeb9cd3fdc113da300820ae08a51f6778424213d7cb363ba6bf86c3",
+        "snapshot_id": "egohygiene/relay@8a368d3f904e8e12d20160a41e029f61cb0c35ec"
+      }
+    ],
+    "independent_directory_identities": 30,
+    "logical_routes": 39,
+    "navigation_assessed_at": "2026-12-09T11:16:04Z",
+    "old_publication_map_rows": 3,
+    "organization_roadmap": {
+      "boundary": "Five declared initiatives and twenty-one referenced nodes have zero supplied repository observations. Partial strategy/topology is not current provider execution, source intent ratification or progress percentage.",
+      "declared_repository_nodes": 21,
+      "initiatives": 5,
+      "matched_repository_observations": 0,
+      "model": {
+        "as_of": "2026-12-13T00:25:19Z",
+        "contract_version": "1.0.0-alpha.1",
+        "input_sha256": "c3c33aa28ca31204df2f63e3536ec8b56237578f848ced0bca3fc7ffb59b001a",
+        "owner": {
+          "repository": "egohygiene/observatory",
+          "revision": "5d8e8a2f47daa29e63c154f78931254f3b07692b"
+        },
+        "presentation_sha256": "c78c36653055af9a43c7f50c6c844cb8e3a61030a8b7462fb4b66e4caf539b1c",
+        "schema": "egohygiene.observatory.organization-roadmap/v1",
+        "state": "partial"
+      },
+      "owner_contract": {
+        "approval": null,
+        "contract_version": "1.0.0-alpha.1",
+        "lock_sha256": "5abaf7d81d5922a0637803d9a489f972db5d160721b3cf977de57308fdbcbc91",
+        "owner": "egohygiene/hygiene",
+        "revision": "d51043f1e4d2ddc22ef4534bd0d65c0053afcbda",
+        "schema": "egohygiene.organization-roadmap/v1",
+        "status": "proposed"
+      },
+      "selection": {
+        "code": "NONE",
+        "presentation_sha256": "c78c36653055af9a43c7f50c6c844cb8e3a61030a8b7462fb4b66e4caf539b1c",
+        "presentation_state": "partial",
+        "source": {
+          "repository": "egohygiene/observatory",
+          "revision": "726c84825aa83d0b0ba964216a442ee802386887",
+          "run_attempt": 1,
+          "run_id": 49045541151,
+          "workflow_path": ".github/workflows/ci.yml"
+        },
+        "source_as_of": "2026-12-13T00:25:19Z",
+        "state": "available"
+      },
+      "supplied_repository_observations": 0
+    },
+    "producer_files": 53,
+    "sanity": {
+      "code": "INPUT_STALE",
+      "presentation_sha256": null,
+      "presentation_state": "unavailable",
+      "source": null,
+      "source_as_of": null,
+      "state": "stale"
+    }
+  },
+  "source_slice_count": 23,
+  "source_slices": [
+    {
+      "merge_revision": "a7c0a35d7153c1f3218607e9134c197636855a06",
+      "pull_request": 244,
+      "repository": "egohygiene/akashic",
+      "url": "https://github.com/egohygiene/akashic/pull/244"
+    },
+    {
+      "merge_revision": "8a368d3f904e8e12d20160a41e029f61cb0c35ec",
+      "pull_request": 220,
+      "repository": "egohygiene/relay",
+      "url": "https://github.com/egohygiene/relay/pull/220"
+    },
+    {
+      "merge_revision": "aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad",
+      "pull_request": 135,
+      "repository": "egohygiene/hygiene",
+      "url": "https://github.com/egohygiene/hygiene/pull/135"
+    },
+    {
+      "merge_revision": "5040bbcddb797d8008414b1583894caf7148b41d",
+      "pull_request": 114,
+      "repository": "egohygiene/holon",
+      "url": "https://github.com/egohygiene/holon/pull/114"
+    },
+    {
+      "merge_revision": "02b70c60c97ce85ec64957ce3ef8247ad83dbc30",
+      "pull_request": 189,
+      "repository": "egohygiene/egohygiene.io",
+      "url": "https://github.com/egohygiene/egohygiene.io/pull/189"
+    },
+    {
+      "merge_revision": "726c84825aa83d0b0ba964216a442ee802386887",
+      "pull_request": 39,
+      "repository": "egohygiene/observatory",
+      "url": "https://github.com/egohygiene/observatory/pull/39"
+    },
+    {
+      "merge_revision": "a058a330a2e86408dfa654abbbe73cd7cdaf731c",
+      "pull_request": 221,
+      "repository": "egohygiene/relay",
+      "url": "https://github.com/egohygiene/relay/pull/221"
+    },
+    {
+      "merge_revision": "23aff2b9776e5acfb010f62ca199c1cc44b8f098",
+      "pull_request": 97,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/97"
+    },
+    {
+      "merge_revision": "c78f4e525cab4b4ab5881fc67b00dc9b6d563928",
+      "pull_request": 115,
+      "repository": "egohygiene/holon",
+      "url": "https://github.com/egohygiene/holon/pull/115"
+    },
+    {
+      "merge_revision": "e3ed09dc52c6d1aa597eaf597976f9e608942586",
+      "pull_request": 136,
+      "repository": "egohygiene/hygiene",
+      "url": "https://github.com/egohygiene/hygiene/pull/136"
+    },
+    {
+      "merge_revision": "74710f6c78e60bf84b3190eed7194c8bf2383c9c",
+      "pull_request": 222,
+      "repository": "egohygiene/relay",
+      "url": "https://github.com/egohygiene/relay/pull/222"
+    },
+    {
+      "merge_revision": "2f389b8a3900c6ea461f394f490ef83327377fd7",
+      "pull_request": 98,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/98"
+    },
+    {
+      "merge_revision": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+      "pull_request": 190,
+      "repository": "egohygiene/egohygiene.io",
+      "url": "https://github.com/egohygiene/egohygiene.io/pull/190"
+    },
+    {
+      "merge_revision": "e0eb9a8f3d6c85d5d60c991856701729ff7e09fc",
+      "pull_request": 99,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/99"
+    },
+    {
+      "merge_revision": "cd6a86488c26557e93ca85db23f3a8594b1c231a",
+      "pull_request": 245,
+      "repository": "egohygiene/akashic",
+      "url": "https://github.com/egohygiene/akashic/pull/245"
+    },
+    {
+      "merge_revision": "1573d2a9376615223eed44e6e5b787f72b898190",
+      "pull_request": 223,
+      "repository": "egohygiene/relay",
+      "url": "https://github.com/egohygiene/relay/pull/223"
+    },
+    {
+      "merge_revision": "fe3cc92808090d9151f2d248f0c170c3c27cc362",
+      "pull_request": 42,
+      "repository": "egohygiene/pace",
+      "url": "https://github.com/egohygiene/pace/pull/42"
+    },
+    {
+      "merge_revision": "2335e94f4e19bc62611d2a804945bb77bb3ea2e2",
+      "pull_request": 100,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/100"
+    },
+    {
+      "merge_revision": "122b97fcac5fd261607fe1112d4380915808f396",
+      "pull_request": 101,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/101"
+    },
+    {
+      "merge_revision": "530b7b5910d9371a864ef64a9fb8f2617eceab16",
+      "pull_request": 102,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/102"
+    },
+    {
+      "merge_revision": "bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48",
+      "pull_request": 103,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/103"
+    },
+    {
+      "merge_revision": "1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b",
+      "pull_request": 104,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/104"
+    },
+    {
+      "merge_revision": "5bd5f7e18b3611a9e7dd295543970e8152c81f6a",
+      "pull_request": 105,
+      "repository": "egohygiene/.github",
+      "url": "https://github.com/egohygiene/.github/pull/105"
+    }
+  ],
+  "status": "bounded-engineering-checkpoint-qualified"
+}
