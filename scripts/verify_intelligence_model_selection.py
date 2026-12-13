@@ -110,9 +110,12 @@ def verify(args):
     value = document(raw)
     # Reject a nonpublic receipt before inspecting source identities or counts.
     require(type(value) is dict and value.get("visibility") == "public")
+    profile = getattr(args, "export_profile", "v1")
+    require(profile in {"v1", "v2"})
     closed(value, {"schema", "contract_version", "visibility", "publication", "producer", "target",
-                   "evaluated_at", "export_manifest_sha256", "modules"})
-    require(value["schema"] == "egohygiene.website.organization-intelligence-model-selection-receipt/v1"
+                   "evaluated_at", "export_manifest_sha256", "modules"} |
+                   ({"organization_roadmap"} if profile == "v2" else set()))
+    require(value["schema"] == "egohygiene.website.organization-intelligence-model-selection-receipt/" + profile
             and value["contract_version"] == "1.0.0-alpha.1" and value["publication"] == "review-only"
             and value["target"] == TARGET)
     expected_producer = {"repository": "egohygiene/egohygiene.io", "revision": args.producer_commit}
@@ -120,21 +123,47 @@ def verify(args):
     manifest_raw = read(args.export_manifest)
     require(digest(manifest_raw) == args.manifest_sha256)
     manifest = document(manifest_raw)
-    require(manifest["producer"] == expected_producer and manifest["target"] == TARGET
+    require(manifest.get("schema") == "egohygiene.website.organization-intelligence-export/" + profile
+            and manifest["producer"] == expected_producer and manifest["target"] == TARGET
             and manifest["as_of"] == value["evaluated_at"])
     evaluated = instant(value["evaluated_at"])
     for path in (args.export_artifact_metadata, args.selection_artifact_metadata):
         require(evaluated <= instant(document(read(path))["created_at"], provider=True))
     allowed = public_names()
     closed(value["modules"], MODULES)
-    for module in MODULES:
-        record = closed(value["modules"][module], {"state", "code", "source_as_of", "source", "presentation_sha256", "presentation_state"})
+    closed(manifest["models"], MODULES)
+    records = [(value["modules"][module], manifest["models"][module], None) for module in MODULES]
+    if profile == "v2":
+        require(manifest.get("schema") == "egohygiene.website.organization-intelligence-export/v2")
+        roadmap = closed(value["organization_roadmap"], {"selection", "model"})
+        model = closed(roadmap["model"], {"state", "schema", "contract_version", "input_sha256",
+            "presentation_sha256", "as_of", "owner"})
+        require(model == manifest.get("organization_roadmap")
+                and model["schema"] == "egohygiene.observatory.organization-roadmap/v1"
+                and model["contract_version"] == "1.0.0-alpha.1")
+        owner = closed(model["owner"], {"repository", "revision"})
+        require(owner["repository"] == "egohygiene/observatory"
+                and model["state"] in {"available", "partial", "unavailable", "incompatible", "error"})
+        admitted = model["state"] in {"available", "partial"}
+        if admitted:
+            require(type(model["input_sha256"]) is str and SHA.fullmatch(model["input_sha256"])
+                    and type(owner["revision"]) is str and REVISION.fullmatch(owner["revision"])
+                    and instant(model["as_of"]) <= evaluated)
+        else:
+            require(model["input_sha256"] is None and model["as_of"] is None and owner["revision"] is None)
+        records.append((roadmap["selection"], {"state": "available" if admitted else "unavailable",
+            "presentation_sha256": model["presentation_sha256"]}, model))
+    for selected, model, roadmap_model in records:
+        record = closed(selected, {"state", "code", "source_as_of", "source", "presentation_sha256", "presentation_state"})
         require(record["state"] in {"available", "partial", "unavailable", "stale", "incompatible"})
         require(record["presentation_state"] in {"available", "partial", "stale", "unavailable", "incompatible", "error"})
         admitted = record["state"] in {"available", "partial"}
-        model = manifest["models"][module]
         require((model["state"] == "available") == admitted
                 and record["presentation_sha256"] == model["presentation_sha256"])
+        if roadmap_model is not None:
+            require(record["presentation_state"] == roadmap_model["state"])
+            if admitted:
+                require(record["source_as_of"] == roadmap_model["as_of"])
         if admitted:
             provenance = record["source"]
             require(type(provenance) is dict and provenance.get("repository") in allowed)
@@ -163,6 +192,7 @@ def main():
     for name in ("archive", "archive-sha256", "receipt-sha256", "manifest-sha256", "producer-commit", "export-manifest",
                  "export-artifact-metadata", "selection-artifact-metadata", "output"):
         parser.add_argument("--" + name, required=True)
+    parser.add_argument("--export-profile", choices=("v1", "v2"), default="v1")
     try:
         verify(parser.parse_args())
     except Exception:

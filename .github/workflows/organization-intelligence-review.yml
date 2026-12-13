@@ -43,19 +43,19 @@ on:
         required: true
         default: static
         type: choice
-        options: [static, retained-models]
+        options: [static, retained-models, retained-models-v2]
       selection_artifact_id:
-        description: Exact companion selection receipt artifact ID; required only for retained-models.
+        description: Exact companion selection receipt artifact ID; required for either retained-model producer.
         required: false
         default: ""
         type: string
       selection_archive_sha256:
-        description: Raw companion ZIP SHA-256; required only for retained-models.
+        description: Raw companion ZIP SHA-256; required for either retained-model producer.
         required: false
         default: ""
         type: string
       selection_receipt_sha256:
-        description: Raw model-selection-receipt.json SHA-256; required only for retained-models.
+        description: Raw model-selection-receipt.json SHA-256; required for either retained-model producer.
         required: false
         default: ""
         type: string
@@ -93,6 +93,7 @@ jobs:
           REQUESTED_MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
           PRODUCER_PROFILE: ${{ inputs.producer_profile }}
           SELECTION_ARTIFACT_ID: ${{ inputs.selection_artifact_id }}
+          EXPORT_PROFILE: ${{ inputs.producer_profile == 'retained-models-v2' && 'v2' || 'v1' }}
           SELECTION_ARCHIVE_SHA256: ${{ inputs.selection_archive_sha256 }}
           SELECTION_RECEIPT_SHA256: ${{ inputs.selection_receipt_sha256 }}
         run: |
@@ -117,13 +118,14 @@ jobs:
           for key in ("REQUESTED_ARCHIVE_SHA256", "REQUESTED_MANIFEST_SHA256"):
               require(re.fullmatch(r"[a-f0-9]{64}", os.environ[key]))
           profile = os.environ["PRODUCER_PROFILE"]
-          require(profile in {"static", "retained-models"})
+          require(profile in {"static", "retained-models", "retained-models-v2"})
           selection_keys = ("SELECTION_ARTIFACT_ID", "SELECTION_ARCHIVE_SHA256", "SELECTION_RECEIPT_SHA256")
-          if profile == "retained-models":
+          if profile in {"retained-models", "retained-models-v2"}:
               require(re.fullmatch(r"[1-9][0-9]{0,19}", os.environ["SELECTION_ARTIFACT_ID"]))
               require(all(re.fullmatch(r"[a-f0-9]{64}", os.environ[key]) for key in selection_keys[1:]))
           else:
               require(not any(os.environ[key] for key in selection_keys))
+          version = "v2" if profile == "retained-models-v2" else "v1"
           maximum = 64 * 1024 * 1024
           resource.setrlimit(resource.RLIMIT_FSIZE, (maximum, maximum))
           work = Path(".cache/organization-intelligence/transport")
@@ -142,7 +144,7 @@ jobs:
           require(producer.get("full_name") == "egohygiene/egohygiene.io"
               and producer.get("private") is False and producer.get("visibility") == "public")
           run_endpoint = prefix + "/actions/runs/" + os.environ["REQUESTED_RUN_ID"]
-          if profile == "retained-models":
+          if profile in {"retained-models", "retained-models-v2"}:
               run_endpoint += "/attempts/" + os.environ["REQUESTED_RUN_ATTEMPT"]
           run = json.loads(capture(run_endpoint, "run.json").read_bytes())
           require(run.get("id") == int(os.environ["REQUESTED_RUN_ID"])
@@ -150,11 +152,11 @@ jobs:
               and run.get("head_sha") == os.environ["REQUESTED_PRODUCER_COMMIT"]
               and run.get("head_branch") == "main" and run.get("event") == "workflow_dispatch"
               and run.get("status") == "completed" and run.get("conclusion") == "success"
-              and run.get("path") == (".github/workflows/intelligence-model-artifacts-export.yml" if profile == "retained-models"
+              and run.get("path") == (".github/workflows/intelligence-model-artifacts-export.yml" if profile in {"retained-models", "retained-models-v2"}
                   else ".github/workflows/intelligence-static-export.yml")
               and run.get("head_repository", {}).get("full_name") == "egohygiene/egohygiene.io")
           artifact = json.loads(capture(prefix + "/actions/artifacts/" + os.environ["REQUESTED_ARTIFACT_ID"], "artifact.json").read_bytes())
-          expected_name = "organization-intelligence-static-v1-" + os.environ["REQUESTED_RUN_ID"] + "-" + os.environ["REQUESTED_RUN_ATTEMPT"]
+          expected_name = "organization-intelligence-static-" + version + "-" + os.environ["REQUESTED_RUN_ID"] + "-" + os.environ["REQUESTED_RUN_ATTEMPT"]
           require(artifact.get("id") == int(os.environ["REQUESTED_ARTIFACT_ID"])
               and artifact.get("expired") is False and artifact.get("name") == expected_name
               and artifact.get("digest") == "sha256:" + os.environ["REQUESTED_ARCHIVE_SHA256"]
@@ -163,7 +165,7 @@ jobs:
               and artifact.get("workflow_run", {}).get("head_sha") == os.environ["REQUESTED_PRODUCER_COMMIT"])
           archive = capture(prefix + "/actions/artifacts/" + os.environ["REQUESTED_ARTIFACT_ID"] + "/zip", "export.zip")
           require(hashlib.sha256(archive.read_bytes()).hexdigest() == os.environ["REQUESTED_ARCHIVE_SHA256"])
-          if profile == "retained-models":
+          if profile in {"retained-models", "retained-models-v2"}:
               def provider_time(value):
                   require(isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?Z", value))
                   return datetime.fromisoformat(value.replace("Z", "+00:00"))
@@ -176,7 +178,7 @@ jobs:
                   "selection-artifact.json").read_bytes())
               require(companion.get("id") == int(os.environ["SELECTION_ARTIFACT_ID"])
                   and companion.get("expired") is False
-                  and companion.get("name") == "organization-intelligence-model-selection-v1-"
+                  and companion.get("name") == "organization-intelligence-model-selection-" + version + "-"
                       + os.environ["REQUESTED_RUN_ID"] + "-" + os.environ["REQUESTED_RUN_ATTEMPT"]
                   and companion.get("digest") == "sha256:" + os.environ["SELECTION_ARCHIVE_SHA256"]
                   and type(companion.get("size_in_bytes")) is int and 0 < companion["size_in_bytes"] <= 262144
@@ -193,6 +195,7 @@ jobs:
 
       - name: Verify producer-owned export for review
         id: verify
+        if: inputs.producer_profile != 'retained-models-v2'
         uses: egohygiene/relay/actions/repository-intelligence-static-intake@97c9e9dc06e0fc1ed4a933db431b13954c8807cd
         with:
           archive: .cache/organization-intelligence/transport/export.zip
@@ -210,18 +213,41 @@ jobs:
           navigation-publications-sha256: b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce
           navigation-as-of: "2026-12-09T11:16:04Z"
 
+      - name: Verify producer-owned v2 export for review
+        id: verifyv2
+        if: inputs.producer_profile == 'retained-models-v2'
+        uses: egohygiene/relay/actions/repository-intelligence-static-intake@c25644b6791078f8ff42d3b0168434d29c9552fd
+        with:
+          export-profile: v2
+          archive: .cache/organization-intelligence/transport/export.zip
+          archive-sha256: ${{ inputs.archive_sha256 }}
+          manifest-sha256: ${{ inputs.manifest_sha256 }}
+          producer-commit: ${{ inputs.producer_commit }}
+          origin: ${{ inputs.origin }}
+          base-path: ${{ inputs.base_path }}
+          output-directory: .cache/organization-intelligence/verified
+          # Independently reviewed controller sources, never files from export.zip.
+          # Directory owner970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b; website owner69f22441b585c554dd6482f619fb3f67e540d974.
+          navigation-directory: docs/intelligence/repository-directory.json
+          navigation-directory-sha256: f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4
+          navigation-publications: publication/sources/repository-publications-2026-12-09.json
+          navigation-publications-sha256: b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce
+          navigation-as-of: "2026-12-09T11:16:04Z"
+
       - name: Bind the retained-model companion to the verified export
-        if: inputs.producer_profile == 'retained-models'
+        if: inputs.producer_profile == 'retained-models' || inputs.producer_profile == 'retained-models-v2'
         shell: bash
         env:
+          EXPORT_PROFILE: ${{ inputs.producer_profile == 'retained-models-v2' && 'v2' || 'v1' }}
           SELECTION_ARCHIVE_SHA256: ${{ inputs.selection_archive_sha256 }}
           SELECTION_RECEIPT_SHA256: ${{ inputs.selection_receipt_sha256 }}
           EXPORT_MANIFEST_SHA256: ${{ inputs.manifest_sha256 }}
           PRODUCER_COMMIT: ${{ inputs.producer_commit }}
-          REVIEW_DIRECTORY: ${{ steps.verify.outputs.review-directory }}
+          REVIEW_DIRECTORY: ${{ steps.verify.outputs.review-directory || steps.verifyv2.outputs.review-directory }}
         run: |
           set -euo pipefail
           python3 -I scripts/verify_intelligence_model_selection.py \
+            --export-profile "$EXPORT_PROFILE" \
             --archive .cache/organization-intelligence/transport/selection.zip \
             --archive-sha256 "$SELECTION_ARCHIVE_SHA256" --receipt-sha256 "$SELECTION_RECEIPT_SHA256" \
             --manifest-sha256 "$EXPORT_MANIFEST_SHA256" --producer-commit "$PRODUCER_COMMIT" \
@@ -234,7 +260,7 @@ jobs:
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
         with:
           name: organization-intelligence-review-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ steps.verify.outputs.review-directory }}
+          path: ${{ steps.verify.outputs.review-directory || steps.verifyv2.outputs.review-directory }}
           if-no-files-found: error
           include-hidden-files: true
           retention-days: 7
