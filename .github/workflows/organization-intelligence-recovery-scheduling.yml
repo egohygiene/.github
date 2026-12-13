@@ -1,7 +1,7 @@
 # Copyright 2026 Ego Hygiene
 # SPDX-License-Identifier: MIT
 name: Organization Intelligence recovery scheduling fixture
-run-name: Read-only recovery scheduling fixture
+run-name: Read-only recovery ${{ inputs.operation || 'publish' }} / ${{ inputs.scenario || 'success' }} / downstream=${{ inputs.allow_downstream }} / ${{ github.event_name }}
 
 on:
   pull_request:
