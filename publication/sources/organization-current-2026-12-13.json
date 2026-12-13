@@ -1,0 +1,431 @@
+{
+  "assessment": {
+    "core": {
+      "boundary": "Six supplied public snapshots form a partial Core projection, with unknown record states and per-domain gaps retained. Three older snapshot clocks remain unchanged; none is retimed to the aggregation clock.",
+      "observation_window": {
+        "earliest": "2026-12-09T06:45:51Z",
+        "latest": "2026-12-13T00:28:16Z"
+      },
+      "record_states": {
+        "unknown": 6
+      },
+      "snapshots": [
+        {
+          "observed_at": "2026-12-09T06:45:51Z",
+          "repository": "egohygiene/akashic",
+          "represented_commit": "e525fcecf81fdc661f862631cb34ba4bc819951a",
+          "snapshot_digest": "sha256:81de67754720283d5a64b2f44daf4d73d3345970ebaf6cbe9ce2b545ca157996",
+          "snapshot_id": "egohygiene/akashic@e525fcecf81fdc661f862631cb34ba4bc819951a"
+        },
+        {
+          "observed_at": "2026-12-09T08:03:31Z",
+          "repository": "egohygiene/empathy",
+          "represented_commit": "8688538ed5202cbbb63f41a0eb432a6d1a65ba46",
+          "snapshot_digest": "sha256:1f672a49ae3d2c5f41872cbe1e1f49da32d59f6a42b03be59f529833d163bce4",
+          "snapshot_id": "egohygiene/empathy@8688538ed5202cbbb63f41a0eb432a6d1a65ba46"
+        },
+        {
+          "observed_at": "2026-12-13T00:24:27Z",
+          "repository": "egohygiene/holon",
+          "represented_commit": "5040bbcddb797d8008414b1583894caf7148b41d",
+          "snapshot_digest": "sha256:c0466a3fddfc4c78e9d33dd4b73d676d0287fcd694dd2a5ed406e79cf7b4fded",
+          "snapshot_id": "egohygiene/holon@5040bbcddb797d8008414b1583894caf7148b41d"
+        },
+        {
+          "observed_at": "2026-12-13T00:24:25Z",
+          "repository": "egohygiene/hygiene",
+          "represented_commit": "aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad",
+          "snapshot_digest": "sha256:1c57d991a9ca8eecc04159da773937c4a035635656aee61e5cfd91bf5cc1095a",
+          "snapshot_id": "egohygiene/hygiene@aec67dc6f1556f5deb8cb8e6bc120d9b4625d2ad"
+        },
+        {
+          "observed_at": "2026-12-09T11:09:16Z",
+          "repository": "egohygiene/identity",
+          "represented_commit": "f153c2ad5d96d50fd7219def8c55ce03a83110ee",
+          "snapshot_digest": "sha256:b027ed09746190c8ab20561b81b84578209e80189e453c037ffbc337bd27b2ba",
+          "snapshot_id": "egohygiene/identity@f153c2ad5d96d50fd7219def8c55ce03a83110ee"
+        },
+        {
+          "observed_at": "2026-12-13T00:28:16Z",
+          "repository": "egohygiene/relay",
+          "represented_commit": "8a368d3f904e8e12d20160a41e029f61cb0c35ec",
+          "snapshot_digest": "sha256:d371d1cacfeb9cd3fdc113da300820ae08a51f6778424213d7cb363ba6bf86c3",
+          "snapshot_id": "egohygiene/relay@8a368d3f904e8e12d20160a41e029f61cb0c35ec"
+        }
+      ],
+      "state": "partial",
+      "supplied_repository_snapshots": 6
+    },
+    "export_evaluated_at": "2026-12-13T00:38:57Z",
+    "implemented": "The sealed export implements the landing and nineteen Intelligence UI surfaces. UI delivery, input availability, domain coverage and human acceptance remain independent.",
+    "logical_routes": 39,
+    "models": {
+      "audits": {
+        "contract_version": "1.0.0-alpha.1",
+        "presentation_sha256": null,
+        "schema": "egohygiene.observatory.fleet-audits/v1",
+        "state": "unavailable"
+      },
+      "core": {
+        "contract_version": "1.0.0-alpha.2",
+        "presentation_sha256": "9e1a816aae5b6708444e202d0b31e3dc5609e06c30bcb19d10c1d4178f800bf8",
+        "schema": "egohygiene.observatory.repository-intelligence-fleet/v1",
+        "state": "available"
+      },
+      "sanity": {
+        "contract_version": "1.0.0-alpha.1",
+        "presentation_sha256": null,
+        "schema": "egohygiene.observatory.fleet-sanity/v1",
+        "state": "unavailable"
+      }
+    },
+    "module_as_of": {
+      "audits": null,
+      "core": "2026-12-13T00:32:22Z",
+      "sanity": null
+    },
+    "modules": {
+      "audits": {
+        "code": "INPUT_STALE",
+        "presentation_sha256": null,
+        "presentation_state": "unavailable",
+        "source": null,
+        "source_as_of": null,
+        "state": "stale"
+      },
+      "core": {
+        "code": "PARTIAL",
+        "presentation_sha256": "9e1a816aae5b6708444e202d0b31e3dc5609e06c30bcb19d10c1d4178f800bf8",
+        "presentation_state": "partial",
+        "source": {
+          "repository": "egohygiene/relay",
+          "revision": "a058a330a2e86408dfa654abbbe73cd7cdaf731c",
+          "run_attempt": 1,
+          "run_id": 49046266555,
+          "workflow_path": ".github/workflows/repository-intelligence.yml"
+        },
+        "source_as_of": "2026-12-13T00:32:22Z",
+        "state": "partial"
+      },
+      "sanity": {
+        "code": "INPUT_STALE",
+        "presentation_sha256": null,
+        "presentation_state": "unavailable",
+        "source": null,
+        "source_as_of": null,
+        "state": "stale"
+      }
+    },
+    "navigation": {
+      "assessed_at": "2026-12-09T11:16:04Z",
+      "directory": {
+        "local_path": "docs/intelligence/repository-directory.json",
+        "path": "docs/intelligence/repository-directory.json",
+        "repository": "egohygiene/.github",
+        "revision": "970cfa5f055edd640c37f5b7da9cb8f08bd0eb3b",
+        "sha256": "f755177919e9b1fa272812fc6f239560271112e9b12bec5b0e616e359203a8c4"
+      },
+      "is_model_coverage": false,
+      "public_directory_identities": 30,
+      "publication_rows": 3,
+      "publications": {
+        "local_path": "publication/sources/repository-publications-2026-12-09.json",
+        "path": "contracts/organization-intelligence/export/selections/public-fleet-source-2026-12-09.publications.json",
+        "repository": "egohygiene/egohygiene.io",
+        "revision": "69f22441b585c554dd6482f619fb3f67e540d974",
+        "sha256": "b04658667d7dd75031a5e1239be136861b3a93967d75045378067f46cf52c4ce"
+      }
+    },
+    "operator_assessed_at": "2026-12-13T00:50:00Z",
+    "organization_roadmap": {
+      "boundary": "Five declared initiatives and twenty-one referenced nodes have zero supplied repository observations. Partial strategy/topology is not current provider execution, source intent ratification or progress percentage.",
+      "declared_repository_nodes": 21,
+      "initiatives": 5,
+      "matched_repository_observations": 0,
+      "model": {
+        "as_of": "2026-12-13T00:25:19Z",
+        "contract_version": "1.0.0-alpha.1",
+        "input_sha256": "c3c33aa28ca31204df2f63e3536ec8b56237578f848ced0bca3fc7ffb59b001a",
+        "owner": {
+          "repository": "egohygiene/observatory",
+          "revision": "5d8e8a2f47daa29e63c154f78931254f3b07692b"
+        },
+        "presentation_sha256": "c78c36653055af9a43c7f50c6c844cb8e3a61030a8b7462fb4b66e4caf539b1c",
+        "schema": "egohygiene.observatory.organization-roadmap/v1",
+        "state": "partial"
+      },
+      "owner_contract": {
+        "approval": null,
+        "contract_version": "1.0.0-alpha.1",
+        "lock_sha256": "5abaf7d81d5922a0637803d9a489f972db5d160721b3cf977de57308fdbcbc91",
+        "owner": "egohygiene/hygiene",
+        "revision": "d51043f1e4d2ddc22ef4534bd0d65c0053afcbda",
+        "schema": "egohygiene.organization-roadmap/v1",
+        "status": "proposed"
+      },
+      "selection": {
+        "code": "NONE",
+        "presentation_sha256": "c78c36653055af9a43c7f50c6c844cb8e3a61030a8b7462fb4b66e4caf539b1c",
+        "presentation_state": "partial",
+        "source": {
+          "repository": "egohygiene/observatory",
+          "revision": "726c84825aa83d0b0ba964216a442ee802386887",
+          "run_attempt": 1,
+          "run_id": 49045541151,
+          "workflow_path": ".github/workflows/ci.yml"
+        },
+        "source_as_of": "2026-12-13T00:25:19Z",
+        "state": "available"
+      },
+      "supplied_repository_observations": 0
+    },
+    "other_surfaces": "Sixteen registry surfaces retain unknown applicability/delivery; no not-applicable decision or implementation is inferred.",
+    "publication_at_assessment": "reviewed-v2-candidate-unpublished",
+    "scope_boundary": "Core partial with six supplied snapshots, a separate partial organization roadmap with zero repository observations, explicit stale unavailable Audits/Sanity, and thirty independent directory identities. No current-head, whole-organization health, human approval or percentage-completion claim.",
+    "site_files": 53,
+    "stale_inputs": {
+      "audits": {
+        "boundary": "The selected historical input exceeds the unchanged age policy; its public presentation/source descriptors stay null. Historical findings or available counts are not copied into this candidate.",
+        "result": {
+          "code": "INPUT_STALE",
+          "presentation_sha256": null,
+          "presentation_state": "unavailable",
+          "source": null,
+          "source_as_of": null,
+          "state": "stale"
+        },
+        "selected_transport": {
+          "archive_sha256": "7e9165a2424600af0a602cf47258b962fb4199ef98c7a8211a0da988ec6deb8d",
+          "artifact_id": 16173944693,
+          "artifact_name": "repository-intelligence-real-review-v1-48077296449-1",
+          "manifest_sha256": "9990ef2aa6ab2596e38ed77ba865909aa48003cbb7adec54665d4430d88ab104",
+          "maximum_age_seconds": 86400,
+          "producer_repository": "egohygiene/.github",
+          "producer_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "visibility": "public",
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        }
+      },
+      "sanity": {
+        "boundary": "The selected historical input exceeds the unchanged age policy; its public presentation/source descriptors stay null. Historical findings or available counts are not copied into this candidate.",
+        "result": {
+          "code": "INPUT_STALE",
+          "presentation_sha256": null,
+          "presentation_state": "unavailable",
+          "source": null,
+          "source_as_of": null,
+          "state": "stale"
+        },
+        "selected_transport": {
+          "archive_sha256": "7e9165a2424600af0a602cf47258b962fb4199ef98c7a8211a0da988ec6deb8d",
+          "artifact_id": 16173944693,
+          "artifact_name": "repository-intelligence-real-review-v1-48077296449-1",
+          "manifest_sha256": "9990ef2aa6ab2596e38ed77ba865909aa48003cbb7adec54665d4430d88ab104",
+          "maximum_age_seconds": 86400,
+          "producer_repository": "egohygiene/.github",
+          "producer_revision": "c4f843ad6aa30a178cf9407d1bb600843986fdc4",
+          "run_attempt": 1,
+          "run_id": 48077296449,
+          "visibility": "public",
+          "workflow_path": ".github/workflows/repository-intelligence-canary.yml"
+        }
+      }
+    }
+  },
+  "authority": {
+    "adr": "Source, review and publication do not supply human architecture/strategy approval.",
+    "publication": "This packet records bounded existing artifact identities. The existing owner-reviewed selector, prepare, explicit manual publication, complete prior recovery and live verification gates remain separate."
+  },
+  "limits": [
+    "Actual E/R ordinary artifact delivery and native review are distinct from Pages preparation, publication, live verification and exercised restore/resume.",
+    "No containing commit identifies itself; the next declaration selects this already committed packet by immutable revision.",
+    "The old publication map/navigation clock remains December9 11:16:04Z and is not refreshed to the new Core aggregation clock.",
+    "Raw models, archives, reports, logs, private paths, credentials and signed URLs remain outside this public packet."
+  ],
+  "prior_live_publication": {
+    "consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "producer_revision": "7045901c9ef3836448c03ce179eff1007be27958",
+    "publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+    "run_attempt": 1,
+    "run_id": 48469920422,
+    "status": "Separate previously observed live publication. The then-served complete site must be freshly captured and retained before any new deployment; this packet does not refresh live or recovery acceptance."
+  },
+  "producer_export": {
+    "run_attempt": 1,
+    "run_id": 49046919099,
+    "selection_archive_sha256": "ebf269736255ceb925b3d249a988249850afe69c2404a2e59bb7e5ddcf7036e5",
+    "selection_artifact_id": 16647835729,
+    "selector_sha256": "e3e6f7600bcd41c5fe79eb66504dfab0511e8489327352aee38c13c4d2f644da",
+    "static_archive_sha256": "eb6b94ede473e041d986cfa72cebf8ce0a8d6331dceb6ced3bab4275eed93435",
+    "static_artifact_id": 16646973560
+  },
+  "producer_revision": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+  "provider_qualification": {
+    "checked_at": "2026-12-13T00:50:00Z",
+    "checks": {
+      "export": {
+        "artifacts": [
+          {
+            "created_at": "2026-12-13T00:41:33Z",
+            "digest": "sha256:eb6b94ede473e041d986cfa72cebf8ce0a8d6331dceb6ced3bab4275eed93435",
+            "expired": false,
+            "expires_at": "2027-01-12T00:41:33Z",
+            "id": 16646973560,
+            "name": "organization-intelligence-static-v2-49046919099-1",
+            "size_in_bytes": 894091
+          },
+          {
+            "created_at": "2026-12-13T00:41:34Z",
+            "digest": "sha256:ebf269736255ceb925b3d249a988249850afe69c2404a2e59bb7e5ddcf7036e5",
+            "expired": false,
+            "expires_at": "2027-01-12T00:41:33Z",
+            "id": 16647835729,
+            "name": "organization-intelligence-model-selection-v2-49046919099-1",
+            "size_in_bytes": 1045
+          }
+        ],
+        "branch": "main",
+        "event": "workflow_dispatch",
+        "intentional_inactive_conclusion": "skipped",
+        "intentional_inactive_step": "Inspect source identity after an export failure",
+        "job_conclusion": "success",
+        "job_id": 150866458625,
+        "job_name": "export",
+        "repository": "egohygiene/egohygiene.io",
+        "required_steps": [
+          {
+            "conclusion": "success",
+            "name": "Select retained public model bytes without running their code"
+          },
+          {
+            "conclusion": "success",
+            "name": "Build the existing sealed organization export"
+          },
+          {
+            "conclusion": "success",
+            "name": "Bind the admitted presentations to a separate selection receipt"
+          },
+          {
+            "conclusion": "success",
+            "name": "Retain existing sealed static bytes for review"
+          },
+          {
+            "conclusion": "success",
+            "name": "Retain only the public selection receipt separately"
+          }
+        ],
+        "run_attempt": 1,
+        "run_conclusion": "success",
+        "run_id": 49046919099,
+        "source_revision": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+        "workflow_path": ".github/workflows/intelligence-model-artifacts-export.yml"
+      },
+      "review": {
+        "artifacts": [
+          {
+            "created_at": "2026-12-13T00:45:00Z",
+            "digest": "sha256:31ec7197e41b73263fd6d34cbb3410dd3f75e5ad90c8d288e69517cf345c36f6",
+            "expired": false,
+            "expires_at": "2026-12-20T00:45:00Z",
+            "id": 16646864292,
+            "name": "organization-intelligence-review-49047307150-1",
+            "size_in_bytes": 897083
+          }
+        ],
+        "branch": "main",
+        "event": "workflow_dispatch",
+        "intentional_inactive_conclusion": "skipped",
+        "intentional_inactive_step": "Verify producer-owned export for review",
+        "job_conclusion": "success",
+        "job_id": 150867733413,
+        "job_name": "review",
+        "repository": "egohygiene/.github",
+        "required_steps": [
+          {
+            "conclusion": "success",
+            "name": "Admit exact public producer run and download retained ZIP"
+          },
+          {
+            "conclusion": "success",
+            "name": "Verify producer-owned v2 export for review"
+          },
+          {
+            "conclusion": "success",
+            "name": "Bind the retained-model companion to the verified export"
+          },
+          {
+            "conclusion": "success",
+            "name": "Retain verified review site and receipt"
+          }
+        ],
+        "run_attempt": 1,
+        "run_conclusion": "success",
+        "run_id": 49047307150,
+        "source_revision": "e0eb9a8f3d6c85d5d60c991856701729ff7e09fc",
+        "workflow_path": ".github/workflows/organization-intelligence-review.yml"
+      }
+    },
+    "companion_verifier_sha256": "7c41456ec4dbd992c75885769732ddb24651acb467fe6998204948459e578281",
+    "containing_source_packet_revision": null,
+    "deployment_authorized_by_intake": false,
+    "native_v2_receipt_exact_bytes_recomputed": true,
+    "offline_original_module_join_sha256": {
+      "audits/archive.zip": "7e9165a2424600af0a602cf47258b962fb4199ef98c7a8211a0da988ec6deb8d",
+      "audits/artifact.json": "74a953979c5db8dbfab1060fc0a781bca83bc8d527d7504de20659b9c810c667",
+      "audits/repository.json": "8407a2b49d357a89107054161300b91b104474f97c193ae4fc6ef910cc247308",
+      "audits/run.json": "b6727ba052ef3757d22e427195dcdb2b86239380cb03812277ddcd5ebbd360a2",
+      "core/archive.zip": "5816a148422c61ef2b72ce569d596c2b678949e0a333bf7634f29de9919a349f",
+      "core/artifact.json": "f00e71d7edacae20ab0d57544e2346b2e511f41fecd4b94d0effaee03e615b67",
+      "core/repository.json": "ef6d4ad35fb3f85c6a53523dae22f711299a807a33c6a91eb1904557ed1ceb11",
+      "core/run.json": "29707456a1dd5eea2c81590fa52dab29f4d37ea40f04dd9856cac0f1ced734e1",
+      "organization_roadmap/archive.zip": "3e0c98ece6f90d3a72ec418b6b511a2303453bdaa6b2afb115ef0b3a12e3b844",
+      "organization_roadmap/artifact.json": "59874f77cc1aefe20659c29beedf4a049473ac38dd438cb54a944faed2d69aeb",
+      "organization_roadmap/repository.json": "1c3b14b38e4df17c2b1e8283c5b76323bb048db28c786c06887178022523e23a",
+      "organization_roadmap/run.json": "3a3407fd1fb927263cec0938cb97ef8b7cb0455b022dc7ce00ff06e6b1d2d844",
+      "sanity/archive.zip": "7e9165a2424600af0a602cf47258b962fb4199ef98c7a8211a0da988ec6deb8d",
+      "sanity/artifact.json": "74a953979c5db8dbfab1060fc0a781bca83bc8d527d7504de20659b9c810c667",
+      "sanity/repository.json": "8407a2b49d357a89107054161300b91b104474f97c193ae4fc6ef910cc247308",
+      "sanity/run.json": "b6727ba052ef3757d22e427195dcdb2b86239380cb03812277ddcd5ebbd360a2"
+    },
+    "original_companion_bytes_preserved": true,
+    "original_export_manifest_site_bytes_equal_review": true,
+    "provider_IO": true,
+    "raw_archives_match_selected_digests": true,
+    "raw_provider_capture_sha256": {
+      "export": {
+        "jobs.json": "fdda25681439c108a21b98035f732afdd7abcd4c492c5e35cee6beb303ffbdfe",
+        "run.json": "e401505a05b0e8d4f7251f2288f85f528126da694a226235376216645b83dde8",
+        "selection-artifact.json": "26314483c7cf63c129fa383ada230805515ef4073b7399067be3ca479f9fc3f0",
+        "selection.json": "e3e6f7600bcd41c5fe79eb66504dfab0511e8489327352aee38c13c4d2f644da",
+        "static-artifact.json": "62895ea265683591de3e5134572bb5b6836b9730b6e097cb91797a99ef2b78cc"
+      },
+      "review": {
+        "artifact.json": "5d1459a1827f04f6f9249c63647a0389d6cc55150a3af9ec5d5cec550a182068",
+        "jobs.json": "92529932345e9a5bfb047d04ac20bbcff708c89a7986629d57aeb1e260be38cb",
+        "run.json": "00803a94ad666be8a62783d0b093a0a59fd4acc04e91a0e1f69e218e6bef464f"
+      }
+    },
+    "static_owner_revision": "c25644b6791078f8ff42d3b0168434d29c9552fd"
+  },
+  "publication_repository": "egohygiene/.github",
+  "review": {
+    "archive_sha256": "31ec7197e41b73263fd6d34cbb3410dd3f75e5ad90c8d288e69517cf345c36f6",
+    "artifact_id": 16646864292,
+    "consumer_revision": "e0eb9a8f3d6c85d5d60c991856701729ff7e09fc",
+    "intake_receipt_sha256": "a548ef28a77aedbbb7fedd9b87da9ee096693220556430eb2d89c139431c03e8",
+    "manifest_sha256": "217ff4dfb4454297fe42cd4c5ef99984d1d0177e36c629868c49ccde6c54ae6f",
+    "producer_revision": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc",
+    "run_attempt": 1,
+    "run_id": 49047307150,
+    "selection_receipt_sha256": "30b5984f6ca6d1f07fa2ba44e5ec6b7d6d286c8138ff1b88e7868d4535aa9b7d"
+  },
+  "schema": "egohygiene.github.organization-intelligence-source/v1",
+  "semantic_owner": "egohygiene/.github",
+  "source_compositor": "egohygiene/egohygiene.io",
+  "target": {
+    "base_path": "/.github/",
+    "origin": "https://egohygiene.github.io"
+  }
+}

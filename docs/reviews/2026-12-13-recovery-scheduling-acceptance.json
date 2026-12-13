@@ -1,0 +1,164 @@
+{
+  "status": "actual-read-only-scheduling-matrix-passed",
+  "qualified_at": "2026-12-13T00:55:08.894129+00:00",
+  "source": "122b97fcac5fd261607fe1112d4380915808f396",
+  "workflow_path": ".github/workflows/organization-intelligence-recovery-scheduling.yml",
+  "workflow_sha256": "eb2322b73ec2c73b5fbd919f9c6fa435dd47acf4f65a163354fdb839c7356cb0",
+  "authority": {
+    "contents": "read",
+    "secrets": false,
+    "write_permissions": false,
+    "pages_upload": false,
+    "deployment": false,
+    "protected_environment": false
+  },
+  "cases": [
+    {
+      "case": "pr-denial",
+      "run_id": 49048016748,
+      "run_attempt": 1,
+      "source": "52c3b62778e00724c7017730331571c3ca68f649",
+      "event": "pull_request",
+      "run_conclusion": "success",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "success",
+        "guarded_downstream": "skipped",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": false,
+      "raw_capture_sha256": {
+        "run": "a1f8c71e155ecdc2774089974cbcef857bd8ba287b2925c4ccd3ae84a8347612",
+        "jobs": "b1eeff070001f2c9f77755e940e04dcc01cf70b703d5c74ec26fcbb6628de0ee"
+      },
+      "operation": "publish",
+      "scenario": "success",
+      "allow_downstream": "absent-on-PR",
+      "actual_display_title": "Read-only recovery publish / success / downstream= / pull_request"
+    },
+    {
+      "case": "publish",
+      "run_id": 49048023851,
+      "run_attempt": 1,
+      "source": "122b97fcac5fd261607fe1112d4380915808f396",
+      "event": "workflow_dispatch",
+      "run_conclusion": "success",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "success",
+        "guarded_downstream": "success",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": true,
+      "raw_capture_sha256": {
+        "run": "b665c4192d8dd3ac3503654ef24e47098d6b3ee67aea9cdd5742f4a88628c121",
+        "jobs": "b5d8b2b2843194280d07e456369a6ab253d78bac0682f78c09c0f569f0e7556b"
+      },
+      "operation": "publish",
+      "scenario": "success",
+      "allow_downstream": "true",
+      "actual_display_title": "Read-only recovery publish / success / downstream=true / workflow_dispatch"
+    },
+    {
+      "case": "restore",
+      "run_id": 49048026748,
+      "run_attempt": 1,
+      "source": "122b97fcac5fd261607fe1112d4380915808f396",
+      "event": "workflow_dispatch",
+      "run_conclusion": "success",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "success",
+        "guarded_downstream": "success",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": true,
+      "raw_capture_sha256": {
+        "run": "1769343a99018a7dec0be7e86aa9eac939401697e904227ddf00c5a8b7fd6af0",
+        "jobs": "0d9385a46945f9da0c03fe2497dc2746d27de7cf0e8b321003d0c255c1a7a3f5"
+      },
+      "operation": "restore",
+      "scenario": "success",
+      "allow_downstream": "true",
+      "actual_display_title": "Read-only recovery restore / success / downstream=true / workflow_dispatch"
+    },
+    {
+      "case": "manual-denial",
+      "run_id": 49048029318,
+      "run_attempt": 1,
+      "source": "122b97fcac5fd261607fe1112d4380915808f396",
+      "event": "workflow_dispatch",
+      "run_conclusion": "success",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "success",
+        "guarded_downstream": "skipped",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": false,
+      "raw_capture_sha256": {
+        "run": "2648a9c38496a358829b64ca0529a2d8a6cdabe6b9cf99543540f47fc913dfe8",
+        "jobs": "bfa3f38ca010240a5f7d52afeab6c88264817434bcbd7a879af2a4c3d20f26d9"
+      },
+      "operation": "restore",
+      "scenario": "success",
+      "allow_downstream": "false",
+      "actual_display_title": "Read-only recovery restore / success / downstream=false / workflow_dispatch"
+    },
+    {
+      "case": "failed-prerequisite",
+      "run_id": 49048031575,
+      "run_attempt": 1,
+      "source": "122b97fcac5fd261607fe1112d4380915808f396",
+      "event": "workflow_dispatch",
+      "run_conclusion": "failure",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "failure",
+        "guarded_downstream": "skipped",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": false,
+      "raw_capture_sha256": {
+        "run": "d5a1f578649eeed52fa4f2a27aa5af8b9999b1154ca95ed49e4690712ed3b996",
+        "jobs": "fed626ac267a1ecdafe01facb0dc4db9a541bd14b7726bc55ef0560c4b331c43"
+      },
+      "operation": "restore",
+      "scenario": "failure",
+      "allow_downstream": "true",
+      "actual_display_title": "Read-only recovery restore / failure / downstream=true / workflow_dispatch"
+    },
+    {
+      "case": "cancelled-prerequisite",
+      "run_id": 49048034042,
+      "run_attempt": 1,
+      "source": "122b97fcac5fd261607fe1112d4380915808f396",
+      "event": "workflow_dispatch",
+      "run_conclusion": "cancelled",
+      "job_conclusions": {
+        "skipped_ancestor": "skipped",
+        "select_operation": "cancelled",
+        "guarded_downstream": "cancelled",
+        "denial_evidence": "success"
+      },
+      "guarded_steps_executed": false,
+      "raw_capture_sha256": {
+        "run": "ea8518f7d4b13b6bbb740d56dc8c176ca215928068f2d706f7756ecda0377bfc",
+        "jobs": "50994552415faee5acda70d2a285334660637df0e5ebb3bdf8e9dab9bee33cc9"
+      },
+      "operation": "restore",
+      "scenario": "cancel",
+      "allow_downstream": "true",
+      "actual_display_title": "Read-only recovery restore / cancel / downstream=true / workflow_dispatch"
+    }
+  ],
+  "preserved_first_attempt": {
+    "run_id": 49047507156,
+    "run_conclusion": "cancelled",
+    "select_operation": "failure",
+    "denial_evidence": "failure",
+    "acceptance": false,
+    "reason": "Original always() prerequisite continued after actual cancellation request; actual cancelled prerequisite was not exercised."
+  },
+  "scope": "Scheduling fixture only; production prepare, deployment, restore, live bytes and resume remain separate evidence."
+}
