@@ -7,14 +7,15 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:25:31Z'
+  updated_at: '2026-12-13T00:34:42Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Admit the independent organization-roadmap v2 export through the existing review owner chain.
+  purpose: Bind all preserved v2 module source clocks to the exact export manifest.
   includes:
+  - Exact v2 Core/Audits/Sanity source clock and null-state joins after independent review.
   - Explicit closed v2 manifest/receipt profile with original native source identity and clocks.
   - V1 compatibility, public 30 admission, unchanged route/resource constraints and sanitized denial.
   - Local source qualification separated from authenticated hosted artifacts and publication.
@@ -38,8 +39,9 @@ scope:
   - docs/intelligence/hosted-organization-roadmap-intake.md
   - docs/reviews/2026-12-13-organization-roadmap-v2-intake.json
 work:
-  objective: Admit the independent organization-roadmap v2 export through the existing review owner chain.
+  objective: Bind all preserved v2 module source clocks to the exact export manifest.
   success_conditions:
+  - Deny every v2 module clock mismatch or missing/extra manifest clock slot while retaining v1.
   - Keep Core/Audits/Sanity closed and native roadmap identity outside Core.
   - Bind exact source, schema, digest, state and original clock without changing producer bytes.
   - Preserve v1, public 30 scope, native39 routes and existing publication/recovery authority.
@@ -59,23 +61,22 @@ work:
     depends_on: []
 state:
   base:
-    revision: a6b673093b36343658aba8a187fa95299927e87e
+    revision: 23aff2b9776e5acfb010f62ca199c1cc44b8f098
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:25:31Z'
+    verified_at: '2026-12-13T00:34:42Z'
   candidate:
     branch: feat/29-hosted-roadmap-v2-review-20261213
-    revision: 5df17acb89d59b7f8c222b96e4f580b923879601
+    revision: 381c38c03c5482f7b2bc9c88c64593be5f27a87f
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T00:25:31Z'
-    default_branch_revision: a6b673093b36343658aba8a187fa95299927e87e
+    observed_at: '2026-12-13T00:34:42Z'
+    default_branch_revision: 23aff2b9776e5acfb010f62ca199c1cc44b8f098
     issue_state: open
     pull_request_state: not-applicable
-    notes: Raw read-only provider GETs confirm this default main and no open PR for the candidate branch.
-      Organization29 and15 stay open. Functional source is separate from the containing documentation
-      revision.
+    notes: Fetched actual main23aff after prior intake PR97 merged. This successor repairs the independently
+      found three-module clock gap; no new review artifact or publication is claimed.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#15
@@ -88,9 +89,14 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:25:31Z'
+  reviewed_at: '2026-12-13T00:34:42Z'
   reviewed_by: Codex
   evidence:
+  - command: python3 -m unittest discover -s tests
+    outcome: passed
+    observed_at: '2026-12-13T00:34:42Z'
+    notes: 74 tests; independent three-module clock repro now denied, along with missing/extra/null-state
+      clock controls. V1 remains compatible.
   - command: python3 -m unittest discover -s tests
     outcome: passed
     observed_at: '2026-12-13T00:25:31Z'
@@ -146,19 +152,19 @@ Read the v2 contracts and qualification before selecting a profile. Refresh defa
 
 ## Current objective and success conditions
 
-Admit independent organization-roadmap v2 through the existing owner chain, preserving exact native identity/original clocks, public 30 scope,39 routes and v1 compatibility.
+Repair every preserved v2 module clock join through the existing owner chain, preserving original identity/clocks, public scope,39 routes and v1 compatibility.
 
 ## State snapshot
 
-At 00:25:31Z the recorded main was rechecked and no candidate PR existed. The recorded functional source is immutable; this containing docs/checkpoint does not identify itself. Trackers29 and15 remain open.
+Actual main23aff includes prior intake PR97. This successor binds all three preserved v2 module clocks after independent review; its functional revision is separate from this containing checkpoint. Trackers29 and15 remain open.
 
 ## Completed and material changes
 
-The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
+The v2 verifier now requires every Core/Audits/Sanity clock to match its exact closed manifest slot, including null-state consistency. The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
 
 ## Validation and review evidence
 
-All 73 repository tests pass, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
+All 74 repository tests pass after the independent three-module clock repair, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
 
 ## Blockers, risks, unknowns, and deferred work
 

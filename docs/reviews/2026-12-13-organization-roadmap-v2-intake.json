@@ -84,6 +84,18 @@
     "Model derivation is producer-declared, not replayed by static intake; no browser script executes.",
     "No Pages preparation, recovery, deployment, live verification, human approval or issue closure is claimed."
   ],
+  "module_clock_followup": {
+    "change": "V2 now joins each Core/Audits/Sanity source_as_of exactly to its closed manifest.module_as_of slot, including null-state consistency; v1 is unchanged.",
+    "finding": "Independent review found the initial v2 verifier joined only the roadmap clock; this bounded follow-up repairs the preserved three-module clocks.",
+    "functional_revision": "381c38c03c5482f7b2bc9c88c64593be5f27a87f",
+    "negative_controls": "Every module clock mismatch, missing/extra clock slots and null admitted clock deny output.",
+    "observed_at": "2026-12-13T00:34:42Z",
+    "tests": {
+      "command": "python3 -m unittest discover -s tests",
+      "count": 74,
+      "outcome": "passed"
+    }
+  },
   "observed_at": "2026-12-13T00:20:55Z",
   "publication": "review-only",
   "qualification": "local-source-intake",
