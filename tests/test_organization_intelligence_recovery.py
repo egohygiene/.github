@@ -8,6 +8,8 @@ import hashlib
 import importlib.util
 import io
 import json
+import subprocess
+import sys
 import os
 from pathlib import Path
 import tempfile
@@ -195,6 +197,72 @@ class RetainedRecovery(unittest.TestCase):
         def changed_archive(values, prefix): values[prefix + "/actions/artifacts/2/zip"] = b"changed archive"
         with patch.object(PAGES.subprocess, "run", side_effect=self.provider(changed_archive)), self.assertRaises(ValueError):
             PAGES.acquire_recovery(output, self.selected)
+
+
+class RecoveryAdmissionDiagnostics(unittest.TestCase):
+    def setUp(self):
+        self.fixture = RetainedRecovery()
+        self.fixture.setUp()
+        self.addCleanup(self.fixture.doCleanups)
+
+    def test_failed_transport_reports_only_closed_request_phase_and_http_status(self):
+        prefix = "/repos/egohygiene/.github"
+        cases = [(prefix, "recovery-repository-transport"),
+            (prefix + "/actions/runs/1/attempts/1", "recovery-run-transport"),
+            (prefix + "/actions/runs/1/attempts/1/jobs?per_page=100", "recovery-jobs-transport"),
+            (prefix + "/actions/artifacts/2", "recovery-artifact-transport"),
+            (prefix + "/actions/artifacts/2/zip", "recovery-archive-transport")]
+        for index, (endpoint, phase) in enumerate(cases):
+            original = self.fixture.provider()
+            def failed(command, **kwargs):
+                if command[6] == endpoint:
+                    kwargs["stderr"].write(b"gh: PROTECTED_DIAGNOSTIC_CANARY path=/private/cache signed-url=hidden (HTTP 403)\n")
+                    raise subprocess.CalledProcessError(1, command)
+                return original(command, **kwargs)
+            output = self.fixture.root / ("diagnostic" + str(index)); output.mkdir()
+            with self.subTest(phase=phase), patch.object(PAGES, "_restore_phase", "current-selection"), \
+                    patch.object(PAGES.subprocess, "run", side_effect=failed):
+                with self.assertRaises(PAGES.RecoveryTransportFailure) as caught:
+                    PAGES.acquire_recovery(output, self.fixture.selected)
+                diagnostic = PAGES.restore_diagnostic(caught.exception)
+            self.assertEqual(diagnostic, {"phase": phase, "failure": "transport-http", "http_status": 403, "exit_code": 1})
+            self.assertNotIn("PROTECTED", json.dumps(diagnostic))
+            self.assertNotIn("private", json.dumps(diagnostic))
+            self.assertFalse((output / "site").exists())
+
+    def test_stderr_status_scan_is_bounded_and_unknown_failure_has_no_payload(self):
+        def failed(command, **kwargs):
+            kwargs["stderr"].write(b"X" * 8192 + b"(HTTP 404) PRIVATE_MARKER")
+            raise subprocess.CalledProcessError(17, ["PRIVATE_MARKER"])
+        output = self.fixture.root / "bounded"; output.mkdir()
+        with patch.object(PAGES, "_restore_phase", "current-selection"), patch.object(PAGES.subprocess, "run", side_effect=failed):
+            with self.assertRaises(PAGES.RecoveryTransportFailure) as caught:
+                PAGES.acquire_recovery(output, self.fixture.selected)
+            diagnostic = PAGES.restore_diagnostic(caught.exception)
+        self.assertEqual(diagnostic, {"phase": "recovery-repository-transport", "failure": "transport-exit", "exit_code": 17})
+        with patch.object(PAGES, "_restore_phase", "relay-owner"):
+            self.assertEqual(PAGES.restore_diagnostic(ValueError("PRIVATE_MARKER")), {"phase": "relay-owner", "failure": "admission-rejected"})
+            self.assertEqual(PAGES.restore_diagnostic(OSError("PRIVATE_MARKER")), {"phase": "relay-owner", "failure": "local-io-unavailable"})
+
+    def test_actual_cli_emits_sanitized_restore_phase_and_preserves_normal_generic_denial(self):
+        arguments = ["pages", "prepare", "--selection", "PRIVATE_PATH", "--selection-sha256", "0" * 64,
+            "--relay-source", "PRIVATE_PATH", "--hygiene-source", "PRIVATE_PATH", "--output", "PRIVATE_PATH"]
+        def owner_denied(args, owners):
+            PAGES.restore_stage("relay-owner")
+            raise ValueError("PRIVATE_DIAGNOSTIC_CANARY")
+        for operation in ("restore", "publish"):
+            output = io.StringIO()
+            with self.subTest(operation=operation), patch.object(PAGES, "_restore_phase", None), \
+                    patch.object(sys, "argv", arguments + ["--operation", operation]), \
+                    patch.object(PAGES, "prepare_with_owners", side_effect=owner_denied), contextlib.redirect_stderr(output):
+                self.assertEqual(PAGES.main(), 1)
+            lines = output.getvalue().splitlines()
+            self.assertEqual(lines[0], PAGES.DENIED)
+            self.assertEqual(len(lines), 2 if operation == "restore" else 1)
+            if operation == "restore":
+                diagnostic = json.loads(lines[1].removeprefix("Restore admission diagnostic: "))
+                self.assertEqual(diagnostic, {"phase": "relay-owner", "failure": "admission-rejected"})
+            self.assertNotIn("PRIVATE", output.getvalue())
 
 
 class RecoverySchedulingCondition(unittest.TestCase):

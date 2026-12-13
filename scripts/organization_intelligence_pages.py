@@ -19,6 +19,7 @@ import resource
 import subprocess
 import sys
 import tempfile
+import tempfile
 import types
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -30,6 +31,50 @@ MAXIMUM = 80 * 1024 * 1024
 HEX40 = re.compile(r"[a-f0-9]{40}")
 HEX64 = re.compile(r"[a-f0-9]{64}")
 DENIED = "Organization Intelligence Pages admission denied"
+
+
+RESTORE_PHASES = frozenset({
+    "current-selection", "restore-selection", "navigation", "controller", "output-path",
+    "relay-owner", "hygiene-owner", "declaration", "recovery-repository-transport",
+    "recovery-repository-admission", "recovery-run-transport", "recovery-run-admission",
+    "recovery-jobs-transport", "recovery-jobs-admission", "recovery-job-admission",
+    "recovery-step-admission", "recovery-artifact-transport", "recovery-artifact-admission",
+    "recovery-lifetime-admission", "recovery-archive-transport", "recovery-archive-admission",
+    "recovery-archive-digest", "recovery-archive-structure", "prior-metadata-admission",
+    "prior-owners-admission", "recovery-inventory-admission", "recovery-site-bytes",
+    "write-restore-handoff", "controller-stability",
+})
+_restore_phase = None
+
+
+def restore_stage(phase):
+    global _restore_phase
+    if _restore_phase is not None:
+        require(phase in RESTORE_PHASES)
+        _restore_phase = phase
+
+
+class RecoveryTransportFailure(ValueError):
+    def __init__(self, failure, *, http_status=None, exit_code=None):
+        super().__init__(DENIED)
+        self.failure = failure
+        self.http_status = http_status
+        self.exit_code = exit_code
+
+
+def restore_diagnostic(error):
+    """Only closed source-owned categories and bounded numeric status escape."""
+    require(_restore_phase in RESTORE_PHASES)
+    value = {"phase": _restore_phase, "failure": "admission-rejected" if isinstance(error, ValueError)
+             else "local-io-unavailable" if isinstance(error, OSError) else "internal-error"}
+    if isinstance(error, RecoveryTransportFailure):
+        require(error.failure in {"transport-http", "transport-exit", "transport-timeout"})
+        value["failure"] = error.failure
+        if type(error.http_status) is int and 100 <= error.http_status <= 599:
+            value["http_status"] = error.http_status
+        if type(error.exit_code) is int and -255 <= error.exit_code <= 255:
+            value["exit_code"] = error.exit_code
+    return value
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -309,9 +354,24 @@ def acquire_recovery(output, selected):
         path = transport / name
         def limit():
             resource.setrlimit(resource.RLIMIT_FSIZE, (MAXIMUM, MAXIMUM))
-        with path.open("xb") as destination:
-            subprocess.run(["gh", "api", "--hostname", "github.com", "--method", "GET", endpoint],
-                stdout=destination, stderr=subprocess.DEVNULL, env=environment, check=True, timeout=90, preexec_fn=limit)
+        categories = {"repository.json": "recovery-repository", "run.json": "recovery-run",
+                      "jobs.json": "recovery-jobs", "artifact.json": "recovery-artifact",
+                      "recovery.zip": "recovery-archive"}
+        restore_stage(categories[name] + "-transport")
+        # Raw stderr never enters a public log or handoff. Read only a bounded
+        # prefix to recognize gh's numeric HTTP status, then discard the file.
+        with path.open("xb") as destination, tempfile.TemporaryFile() as errors:
+            try:
+                subprocess.run(["gh", "api", "--hostname", "github.com", "--method", "GET", endpoint],
+                    stdout=destination, stderr=errors, env=environment, check=True, timeout=90, preexec_fn=limit)
+            except subprocess.CalledProcessError as error:
+                errors.seek(0)
+                status = re.search(rb"\(HTTP ([1-5][0-9]{2})\)", errors.read(8192))
+                raise RecoveryTransportFailure("transport-http" if status else "transport-exit",
+                    http_status=int(status[1]) if status else None, exit_code=error.returncode) from None
+            except subprocess.TimeoutExpired:
+                raise RecoveryTransportFailure("transport-timeout") from None
+        restore_stage(categories[name] + "-admission")
         return read(path, MAXIMUM)
     prefix = "/repos/egohygiene/.github"
     repository = document(capture(prefix, "repository.json"))
@@ -330,11 +390,13 @@ def acquire_recovery(output, selected):
     candidates = [job for job in jobs["jobs"] if job.get("name") == "deploy"]
     require(len(candidates) == 1)
     job = candidates[0]
+    restore_stage("recovery-job-admission")
     require(job.get("run_id") == selected["run_id"] and job.get("run_attempt") == selected["run_attempt"]
             and job.get("head_sha") == selected["controller_revision"] and job.get("status") == "completed"
             and job.get("conclusion") in {"success", "failure", "cancelled"}
             and type(job.get("steps")) is list and 1 <= len(job["steps"]) <= 64)
     admitted_steps = []
+    restore_stage("recovery-step-admission")
     for name in ("Recheck every file at the deployment boundary", "Require the exact GitHub project target",
                  "Capture and verify the prior site before deployment", "Retain the recovery point before deployment"):
         matches = [step for step in job["steps"] if step.get("name") == name]
@@ -354,10 +416,12 @@ def acquire_recovery(output, selected):
             and artifact.get("workflow_run", {}).get("head_sha") == selected["controller_revision"]
             and type(artifact.get("size_in_bytes")) is int and 0 < artifact["size_in_bytes"] <= MAXIMUM)
     now = datetime.now(timezone.utc)
+    restore_stage("recovery-lifetime-admission")
     require(instant(run["run_started_at"]) <= instant(artifact["created_at"]) <= instant(run["updated_at"]) <= now
             and instant(artifact["expires_at"]) > now
             and instant(admitted_steps[-1]["started_at"]) <= instant(artifact["created_at"]) <= instant(admitted_steps[-1]["completed_at"]))
     raw = capture(prefix + f"/actions/artifacts/{selected['artifact_id']}/zip", "recovery.zip")
+    restore_stage("recovery-archive-digest")
     require(len(raw) == artifact["size_in_bytes"] and digest(raw) == selected["archive_sha256"])
     write(output / "recovery-acquisition.json", encoded({
         "schema": "egohygiene.github.organization-intelligence-recovery-acquisition/v1", "repository": "egohygiene/.github",
@@ -369,6 +433,7 @@ def acquire_recovery(output, selected):
 
 def restored_site(output, files, directories, selected):
     """Verify the complete retained site, preserving its original native metadata."""
+    restore_stage("prior-metadata-admission")
     require("recovery.json" in files and "site/" + PUBLICATION in files)
     record = closed(document(files["recovery.json"]), {"state", "prior_publication_sha256"})
     require(record == {"state": "retained-prior-site", "prior_publication_sha256": selected["prior_publication_sha256"]}
@@ -380,6 +445,7 @@ def restored_site(output, files, directories, selected):
     # Original owner identities are kept intact and never rebound to current
     # owner code. Recovery survives expiration of the separate short-lived
     # review artifact; the authenticated recovery stores every exact old byte.
+    restore_stage("prior-owners-admission")
     owners = closed(prior.get("owners"), {"relay", "hygiene"})
     for owner in owners.values():
         closed(owner, {"revision", "files"})
@@ -388,6 +454,7 @@ def restored_site(output, files, directories, selected):
         for name, checksum in owner["files"].items():
             relative(name)
             require(type(checksum) is str and HEX64.fullmatch(checksum))
+    restore_stage("recovery-inventory-admission")
     rows = prior.get("files")
     require(type(rows) is list and len(rows) + 1 == selected["site_file_count"])
     names = [relative(row["path"]) for row in rows]
@@ -400,12 +467,13 @@ def restored_site(output, files, directories, selected):
             and len({name.casefold() for name in set(files) | directories}) == len(set(files) | directories))
     # Validate target, acquisition, closed inventory/routes and all bytes before
     # any recovered content enters the staged deployment site.
-    import tempfile
+    restore_stage("recovery-site-bytes")
     with tempfile.TemporaryDirectory(prefix="organization-recovery-check-") as temporary:
         checked = Path(temporary) / "site"
         for name in sorted(expected - {"recovery.json"}):
             write(checked / name.removeprefix("site/"), files[name])
         check(checked, deployable=True)
+    restore_stage("write-restore-handoff")
     for name in sorted(expected - {"recovery.json"}):
         write(output / name, files[name])
     write(output / "publication.json", files["site/" + PUBLICATION])
@@ -416,9 +484,12 @@ def prepare_restore(args, value, selected, relay, output, revision):
     output.mkdir(mode=0o700)
     try:
         archive = acquire_recovery(output, selected["recovery"])
+        restore_stage("recovery-archive-structure")
         files, directories = relay.input_archive(archive, selected["recovery"]["archive_sha256"])
         prior = restored_site(output, files, directories, selected["recovery"])
+        restore_stage("controller-stability")
         require(source_revision(ROOT) == revision)
+        restore_stage("write-restore-handoff")
         write(output / "selection.json", read(args.selection, 65536))
         write(output / "recovery-selection.json", read(args.recovery_selection, 65536))
         write(output / "operation.json", encoded({"schema": "egohygiene.github.organization-intelligence-pages-operation/v1",
@@ -433,21 +504,30 @@ def prepare_restore(args, value, selected, relay, output, revision):
 
 
 def prepare(args):
+    global _restore_phase
+    _restore_phase = "current-selection" if getattr(args, "operation", "publish") == "restore" else None
     with ExitStack() as owners:
         return prepare_with_owners(args, owners)
 
 
 def prepare_with_owners(args, owners):
     value = selection(args.selection, args.selection_sha256)
+    restore_stage("restore-selection")
     selected_operation = operation(args)
+    restore_stage("navigation")
     navigation = navigation_inputs(value)
+    restore_stage("controller")
     revision = source_revision(ROOT)
+    restore_stage("output-path")
     output = local(args.output)
     require(ROOT not in output.parents and output not in ROOT.parents and output != ROOT
             and output.parent.is_dir() and not output.exists())
+    restore_stage("relay-owner")
     relay, _ = owners.enter_context(owner_source(args.relay_source, value["owners"]["relay"], "pages_relay_intake",
                          "actions/repository-intelligence-static-intake/scripts/static_intake.py"))
+    restore_stage("hygiene-owner")
     hygiene, hygiene_root = owners.enter_context(owner_source(args.hygiene_source, value["owners"]["hygiene"], "pages_hygiene_surfaces", "tools/organization_hosting.py"))
+    restore_stage("declaration")
     declaration_raw = read(ROOT / value["declaration"]["path"])
     require(digest(declaration_raw) == value["declaration"]["sha256"])
     declaration = document(declaration_raw)
@@ -661,8 +741,10 @@ def main():
             checked_site(args)
         else:
             {"prepare": prepare, "capture-recovery": capture_recovery, "verify-live": verify_live}[args.command](args)
-    except Exception:
+    except Exception as error:
         print(DENIED, file=sys.stderr)
+        if _restore_phase is not None:
+            print("Restore admission diagnostic: " + json.dumps(restore_diagnostic(error), sort_keys=True), file=sys.stderr)
         return 1
     return 0
 
