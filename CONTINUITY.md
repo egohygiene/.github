@@ -7,23 +7,21 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T01:08:09Z'
+  updated_at: '2026-12-13T01:18:21Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
   superseded_by: null
 scope:
-  purpose: Select the genuine normal-publication recovery preimage for an exact reviewed 841 restore while
-    preserving current resume inputs.
+  purpose: Expose bounded restore failure phases without changing admission or selecting a speculative
+    cause.
   includes:
-  - Actual normal P49048960627 recovery artifact16648183962 and exact old841/21a5/54-file identity.
-  - Closed active recovery selector bound to unchanged currentd218, code, owners, declaration and sourcepacketS450.
-  - Fresh provider/job/step/byte qualification and local native restore preparation separated from actual
-    restore.
+  - Preserved actual prepare-only49049691481 failure with no deployment and unavailable original cause.
+  - Closed restore-only phase/status diagnostics and private bounded stderr handling.
+  - Unchanged admission predicates/GET/environment/workflow/owners/d218/d19 and positive local byte preservation.
   excludes:
-  - No production code/workflow/owner/declaration/current-selector/source-clock changes.
-  - No hosted restore preparation, actual restore/live/resume or human approval supplied by this source
-    slice.
+  - No permission, source selection, native-owner, workflow scheduling or acceptance-boundary relaxation.
+  - No actual diagnostic hosted result, restore/live/resume or cause inferred from local adapter tests.
   precedence:
   - user-and-runtime-instructions
   - scoped-repository-instructions
@@ -35,52 +33,54 @@ scope:
   - ARCHITECTURE.md
   - docs/issue-routing.md
   - scripts/organization_intelligence_pages.py
+  - tests/test_organization_intelligence_recovery.py
   - publication/organization-intelligence-selection.json
   - publication/organization-intelligence-recovery-selection.json
-  - publication/contracts/organization-intelligence-recovery-selection.v1.schema.json
-  - docs/intelligence/organization-roadmap-v2-restore-selection.md
-  - docs/reviews/2026-12-13-organization-roadmap-v2-restore-selection.json
-  - docs/reviews/2026-12-13-recovery-scheduling-acceptance.json
+  - docs/intelligence/restore-admission-diagnostics.md
+  - docs/reviews/2026-12-13-restore-admission-diagnostics.json
 work:
-  objective: Select the genuine normal-publication recovery preimage for an exact reviewed 841 restore
-    while preserving current resume inputs.
+  objective: Expose bounded restore failure phases without changing admission or selecting a speculative
+    cause.
   success_conditions:
-  - Bind the exact genuine current-run recovery archive, source/attempt/job/step/lifetime and complete54oldbytes.
-  - Preserve original841publicationmetadata and21a5representedrevision independently of currentcontroller.
-  - Keep current code/owners/declaration/S450/d218 byte-unchanged and normal53producerbyte resume explicit.
+  - Identify only closed source-owned failure phases and bounded numeric transport status without raw
+    payload or credentials.
+  - Preserve every existing admission predicate, GET/environment/timeout, workflow gate and operational
+    input hash.
+  - Keep first actual failure separate and require actual diagnostic prepare-only evidence before a cause
+    or corrective rule change.
   active_issue:
     provider: github
     id: egohygiene/.github#15
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: qualify-hosted-restore-prepare
-    description: Review and integrate the exact active recovery selection, then qualify the actual hosted
-      restore prepare handoff before explicit restore/current-preimage/live/resume operations.
+    id: observe-instrumented-hosted-restore-prepare
+    description: Review/integrate diagnostics, then inspect the actual instrumented prepare-only failure
+      phase before any evidenced corrective change or actual restore.
     readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/15
-    - https://github.com/egohygiene/.github/actions/runs/49048960627
+    - https://github.com/egohygiene/.github/actions/runs/49049691481
     depends_on: []
 state:
   base:
-    revision: 530b7b5910d9371a864ef64a9fb8f2617eceab16
+    revision: bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48
     ref: refs/heads/main
-    verified_at: '2026-12-13T01:08:09Z'
+    verified_at: '2026-12-13T01:18:21Z'
   candidate:
-    branch: ops/org-intelligence-restore-selection-20261213
-    revision: 12c5d5ea6f95a52c9ab9361759d484cce2d022e1
+    branch: fix/restore-admission-diagnostics-20261213
+    revision: 0bf48304fc298eaeaf1c113be29394c728d05283
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T01:08:09Z'
-    default_branch_revision: 530b7b5910d9371a864ef64a9fb8f2617eceab16
+    observed_at: '2026-12-13T01:18:21Z'
+    default_branch_revision: bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fresh raw provider read confirms main530 and open15. Normal P49048960627/1 completed successfully
-      at530 with native publish/live steps passed. This candidate selects its genuine preimage but claims
-      no hosted restore, live restore or resume.
+    notes: Fetched actual mainbebd and inspected genuine run49049691481/raw jobs/log. Prepare failed with
+      generic denial; deploy skipped. Root separately qualified unchanged currentA9 normal HTTP/browser.
+      No actual instrumented result or restore is claimed.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#29
@@ -93,44 +93,42 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T01:08:09Z'
+  reviewed_at: '2026-12-13T01:18:21Z'
   reviewed_by: Codex
   evidence:
-  - command: Closed active recovery selection schema plus exact native parser
+  - command: Actual first restore prepare49049691481/1 raw run/jobs/log inspection
+    outcome: failed
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: Native prepare generic denial after about4.5seconds; deploy skipped. Original exact request/guard
+      cause remains unavailable.
+  - command: python3 -m unittest discover -s tests
     outcome: passed
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: P49048960627/1 artifact16648183962, ZIP4bb5, expires2027-03-13T01:03:00Z; bound currentd218
-      and old841/21a5.
-  - command: Fresh actual source/run/job/step/artifact/timing and native complete archive verification
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: 87 tests; five closed GET failure phases, bounded8KiB scan, protected marker redaction and
+      sanitized CLI/unchanged normal denial.
+  - command: AST admission-predicate/GET/environment/workflow/selector comparison and independent read-only
+      review
     outcome: passed
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: Successful capture/upload before packaging/deployment; all54oldsitebytes equal original841cache,
-      with original metadata preserved.
-  - command: Actual local native prepare_restore with fresh metadata and genuine ZIP adapter
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: All prior require predicates across15functions and request/environment/timeout semantics unchanged;
+      no material peer finding.
+  - command: Positive local native restore replay with fresh metadata/exact genuine ZIP adapter
     outcome: passed
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: Functional12c5d5e; old21a5 represented check passes, currentcontroller substitution denied.
-      Explicit local preparation only.
-  - command: Current code/workflow/owner/declaration/currentselector/sourcepacket byte comparison
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: Old841/21a5/54sitefiles/53producerfiles/39routes remain exact; this does not reproduce hosted
+      token transport.
+  - command: Strict a725 CONT formats/three negatives/headings/budgets and git diff --check
     outcome: passed
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: All baseline hashes match530; no mutation of S450 or d218 or original clocks.
-  - command: python3 -m unittest discover -s tests; strict a725 CONT formats/three negatives/headings/budgets
-      and git diff --check
-    outcome: passed
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: 84 repository tests and deterministic local checkpoint checks; no official conformer claim.
-  - command: Actual hosted restore preparation, complete current capture, restore/live/resume
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: Deterministic local checkpoint verification; no official conformance or cause claim.
+  - command: Actual instrumented prepare-only failure phase, restore/live/resume
     outcome: not-run
-    observed_at: '2026-12-13T01:08:09Z'
-    notes: Separate root-owned acceptance; later normal resume changes consumer metadata relativeinitiala9
-      while preserving53producerbytes.
+    observed_at: '2026-12-13T01:18:21Z'
+    notes: Root-owned separate evidence; actual restore stays blocked until cause/resolution is reviewed.
   environment_limitations:
-  - Local gh broker requires inherited environment for public metadata and exact cached genuine ZIP adapter;
-    production credential environment and source are unchanged.
-  - Normal native publish/live steps are observed successful; independent browser/broad live acceptance
-    is not asserted by this selection.
-  - Active recovery selection is a reviewed input, not evidence that the old site has been restored.
+  - Original generic hosted log cannot identify which request or admission predicate failed.
+  - Local broker adapter success is not proof of hosted GITHUB_TOKEN transport.
+  - Only closed phases/numeric statuses escape; raw stderr/URLs/paths/bodies/credentials are discarded.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -150,48 +148,48 @@ privacy:
 
 ## Purpose and precedence
 
-User/runtime, scoped rules, verified provider evidence and canonical owners outrank this checkpoint. The existing publisher retains deployment/recovery authority; current and historical owner profiles remain independent.
+User/runtime, scoped rules, actual provider evidence and canonical owners outrank this checkpoint. Diagnostics explain an observation; they grant no permission or admission change.
 
 ## Resume protocol
 
-Read the active recovery selector and dated qualification. Refresh exact run/artifact/lifetime, current live preimage and actual hosted preparation before any explicit restore operation. Preserve current d218 and source S450.
+Read the preserved failed attempt and diagnostic source qualification. Refresh exact actual endpoint/run/artifact metadata, then inspect an instrumented prepare-only phase before naming a cause or changing a guard.
 
 ## Current objective and success conditions
 
-Select the exact genuine normal-P recovery preimage for an old 841 restore, preserving all 54 old bytes and old 21a5 metadata while keeping current code/owners/declaration/selector and normal resume unchanged.
+Expose bounded restore-only phase/status diagnostics while preserving every admission predicate, GET/environment/timeout/workflow and both operational hashes.
 
 ## State snapshot
 
-Actual main 530 and open 15 were refreshed. Normal P49048960627/1 completed successfully with native publication/live steps passed for a9f00ef1. This containing checkpoint is distinct from functional 12c5d5e local restore preparation. No actual hosted restore or resume is claimed.
+Actual main bebd contains the active restore selector. Run 49049691481 failed native prepare with generic denial, no deployment and unchanged current A9. Functional 0bf source is separate from this containing docs checkpoint; no actual instrumented result exists here.
 
 ## Completed and material changes
 
-Adds the closed active recovery selection for artifact 16648183962/4bb5, bound to current d218 and exact old 841/21a5. All baseline code/workflow/owner/declaration/source inputs are byte-identical to 530. The native safe ZIP/complete inventory checks preserve old publication metadata without rebinding it.
+Restore prepare now tracks only closed phase categories and numeric HTTP/exit classifications from a private bounded stderr scan. Raw data and exception prose never enter public logs/handoffs. Publish-mode denial remains generic; no transport/admission rule is relaxed.
 
 ## Validation and review evidence
 
-Fresh same-repository run/source/attempt/job/step/artifact/lifetime checks pass. Actual capture/upload precede packaging/deployment. All 54 old site bytes match the original 841 cache. Local native preparation accepts old 21a5 and denies current controller as represented revision. All 84 tests, strict checkpoint checks and whitespace pass. Corrected six-case scheduling acceptance remains separately recorded.
+All 87 tests and independent review pass. Prior require predicates across 15 functions, GET/environment/timeout/workflow and d218/d19 remain unchanged. Positive local adapter preparation preserves old 841/21a5 and all 54 site bytes. Strict checkpoint checks pass; no actual cause is inferred.
 
 ## Blockers, risks, unknowns, and deferred work
 
-The genuine hosted restore prepare handoff, complete current preimage, explicit restore publish, old live verification and normal resume remain separate gates. A later normal resume preserves 53 producer bytes but changes consumer metadata/publicationdigest relative initial a9. No human approval or broader 15/29 acceptance is inferred.
+The first actual failure remains unexplained. Actual instrumented prepare-only evidence precedes a corrective decision, and actual restore stays blocked. Local adapter success does not reproduce hosted GITHUB_TOKEN transport. Restore/live/resume and broad parent acceptance remain separate.
 
 ## Next dependency-ready work
 
-Review and integrate this selector, then run the existing exact-hash hosted restore prepare-only action. Inspect its genuine handoff before explicit restore deployment with complete current recovery, followed by separate actual old live and normal resume verification.
+Root reviews/integrates this bounded diagnostic source and observes exact prepare-only phase/status evidence. Read the actual relevant endpoint metadata before an evidenced correction or further public operation.
 
 ## Parallel changes and reconciliation
 
-Normal publication/native-live outcome and independent browser/live qualification remain separate operational evidence. The corrected actual scheduling matrix is accepted; the first failed cancellation attempt stays unaccepted. Root owns all provider writes and semantically reconciles future checkpoints.
+Normal current A9 HTTP/browser qualification is separately complete; this source does not alter that site or retime source inputs. Preserve first 49049691481 independently of later diagnostic runs. Root owns all provider writes and operational checkpoint reconciliation.
 
 ## Privacy and redaction
 
-Only public source/artifact identities, bounded conclusions, hashes and clocks enter source. Raw site/ZIP/provider/process bytes, credentials, redirects and local paths stay outside source. No local proof mints a hosted restore receipt.
+Only closed category strings and bounded numeric status/exit values are emitted. Temporary raw stderr, signed URLs, credentials, response bodies, paths and exception prose stay out of public logs/artifacts/source.
 
 ## Handoff update protocol
 
-Refresh mutable source/artifact/live facts after validation and before PR changes. Preserve functional versus containing source, original old metadata, unchanged current inputs and strict schema/formats/negative controls/headings/budgets.
+Refresh actual phase/endpoint facts before a repair claim. Preserve functional/containing/provider subjects, first failure, immutable d218/d19 and strict schema/formats/negative controls/headings/budgets.
 
 ## Compaction and supersession
 
-Replace this source checkpoint after genuine hosted restore preparation or actual operation acceptance. Git, contracts and dated qualification retain history; this handoff grants no new deployment or human authority.
+Replace this diagnostic checkpoint after actual hosted observation or an evidenced fix. Git and dated qualification preserve history; local tests do not establish a hosted cause or restore success.

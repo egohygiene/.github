@@ -1,0 +1,71 @@
+{
+  "all_existing_require_predicates_ast_identical": true,
+  "checked_at": "2026-12-13T01:17:53Z",
+  "diagnostics": {
+    "closed_phase_categories": true,
+    "credentials_permissions_timeouts_requests_and_admission_predicates_unchanged": true,
+    "independent_review": "passed-no-material-finding",
+    "normal_generic_denial_unchanged": true,
+    "numeric_http_status_and_exit_only": true,
+    "raw_stderr_emitted": false,
+    "raw_stderr_retained_in_handoff": false,
+    "scope": "restore prepare only",
+    "stderr_status_scan_maximum_bytes": 8192,
+    "tests": 87
+  },
+  "functional_revision": "0bf48304fc298eaeaf1c113be29394c728d05283",
+  "limits": [
+    "Fresh metadata/exact genuine ZIP local adapter does not reproduce hosted GITHUB_TOKEN transport.",
+    "Original49049691481 failed without phase diagnostics; exact cause remains unavailable until an instrumented hosted prepare-only observation.",
+    "No actual restore deployment or live restore is performed."
+  ],
+  "old_publication_sha256": "841bdc6d0c0ab576a33923e9aa65bc3d8d2eae279b924009ad504eb259c9de9c",
+  "original_hosted_failure": {
+    "deploy_conclusion": "skipped",
+    "exact_transport_or_admission_cause": "unavailable-original-log-only-reports-generic-denial",
+    "failed_step": {
+      "completed_at": "2026-12-13T01:11:13Z",
+      "conclusion": "failure",
+      "name": "Reauthenticate and verify the unchanged review site and declaration",
+      "number": 6,
+      "started_at": "2026-12-13T01:11:08Z",
+      "status": "completed"
+    },
+    "no_restore_deployment": true,
+    "prepare_job_id": 150875504261,
+    "raw_capture_sha256": {
+      "failed.log": "837dbed02531ee526c28df7d0fbf938eab3a56f46f94bad766a242e8f26b43e6",
+      "jobs.json": "ac0b4ebca6ddbb838bc3ae93bdb61f5b241f2aeb6b9667e94138f2bbcfecd6f1",
+      "run.json": "af89be3e50fd61c785c4aa3cc4fe981ea99208807c3ac580996e0bc854f677e0"
+    },
+    "run_attempt": 1,
+    "run_conclusion": "failure",
+    "run_id": 49049691481,
+    "source_revision": "bebd65d80267c6b37e60e48ac9ae3a90e5dd2f48"
+  },
+  "positive_local_adapter_restore_preparation": "passed",
+  "predicate_functions": {
+    "acquire": 5,
+    "acquire_recovery": 11,
+    "capture_recovery": 3,
+    "check": 4,
+    "checked_site": 1,
+    "navigation_inputs": 4,
+    "operation": 3,
+    "owner_source": 4,
+    "prepare_restore": 1,
+    "prepare_with_owners": 11,
+    "publication": 8,
+    "recovery_selection": 7,
+    "restored_site": 8,
+    "selection": 9,
+    "verify_live": 2
+  },
+  "producer_files": 53,
+  "recovery_selection_sha256": "d19f14b1d91cb88f95b38689623432beae8b8208b5b73a4fa83bceae42872215",
+  "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+  "routes": 39,
+  "selection_sha256": "d218f69464355b772508b8c2c42112bcd6b30f78746953613d1405941642e3b3",
+  "site_files": 54,
+  "workflow_permissions_and_publication_inputs_unchanged": true
+}
