@@ -70,3 +70,11 @@ each original clock must equal its exact closed slot, including null-state
 consistency. V1 keeps its historical contract. All 74 repository tests pass,
 including each module mismatch, missing/extra clock slots and a null admitted
 clock; every negative writes no output. Genuine hosted review remains separate.
+
+The native-denial follow-up at `f6b23288467e8731dc39f27c98ac35ed3e02933d`
+keeps isolated `incompatible` / `OWNER_INPUT_DENIED` modules usable: the export
+retains the original selected-input clock, while the denied companion redacts
+source identity and clock. This one closed state requires an unavailable model,
+a valid nonnull original clock and no healthy presentation. All other module
+clock joins remain exact. All 75 tests pass, including every module's legitimate
+native denial and source/clock/code/state/null-clock failure controls.
