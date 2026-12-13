@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:52:32Z'
+  updated_at: '2026-12-13T00:54:11Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -39,6 +39,7 @@ scope:
   - publication/organization-site-surfaces.json
   - publication/organization-intelligence-selection.json
   - docs/intelligence/organization-pages-recovery.md
+  - .github/workflows/organization-intelligence-recovery-scheduling.yml
 work:
   objective: Select the actual reviewed organization-roadmap v2 export with honest six-snapshot and stale-input
     scope.
@@ -64,9 +65,9 @@ work:
     depends_on: []
 state:
   base:
-    revision: 2335e94f4e19bc62611d2a804945bb77bb3ea2e2
+    revision: 122b97fcac5fd261607fe1112d4380915808f396
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:47:42Z'
+    verified_at: '2026-12-13T00:54:30Z'
   candidate:
     branch: ops/org-intelligence-roadmap-delivery-20261213
     revision: null
@@ -74,11 +75,11 @@ state:
     handoff_state: in-progress
   live:
     status: verified
-    observed_at: '2026-12-13T00:47:42Z'
-    default_branch_revision: 2335e94f4e19bc62611d2a804945bb77bb3ea2e2
+    observed_at: '2026-12-13T00:54:30Z'
+    default_branch_revision: 122b97fcac5fd261607fe1112d4380915808f396
     issue_state: open
     pull_request_state: not-applicable
-    notes: Raw provider GET verified main2335 and open15/29. Actual E/R source/run/artifact/step/lifetime
+    notes: Raw provider GET verified main122 and open15/29. Actual E/R source/run/artifact/step/lifetime
       checks passed at00:50. This source checkpoint claims no new Pages preparation, deployment or live
       successor; prior841 remains separate.
   parallel_changes:
@@ -93,34 +94,35 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:52:32Z'
+  reviewed_at: '2026-12-13T00:54:11Z'
   reviewed_by: Codex
   evidence:
   - command: Fresh actual E49046919099/1 and R49047307150/1 read-only provider and original ZIP/native/companion
       joins
     outcome: passed
-    observed_at: '2026-12-13T00:52:32Z'
+    observed_at: '2026-12-13T00:54:11Z'
     notes: Exact source/branch/event/attempt/job/required-step/artifact/digest/lifetime;53files/39routes
       and original clocks retained.
   - command: Public-safe source packet JSON and exact represented-scope checks
     outcome: passed
-    observed_at: '2026-12-13T00:52:32Z'
+    observed_at: '2026-12-13T00:54:11Z'
     notes: Six supplied Core snapshots,5roadmapinitiatives/21references/0suppliedobservations; stale Audits/Sanity/null
       descriptors and separate30directory/old3publication navigation.
   - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets and git diff --check
     outcome: passed
-    observed_at: '2026-12-13T00:52:32Z'
+    observed_at: '2026-12-13T00:54:11Z'
     notes: Deterministic local handoff verification; official released conformer not claimed.
   - command: Actual new Pages prepare, current recovery, deployment, restore/resume and live proof
     outcome: not-run
-    observed_at: '2026-12-13T00:52:32Z'
+    observed_at: '2026-12-13T00:54:11Z'
     notes: Separate root-owned acceptance gates; retained archive/review is not publication.
   environment_limitations:
   - Original provider archives are separately retained outside source; fresh provider digests match exact
     authenticated originals.
   - Current live841 and future current-site recovery remain separate; no active recovery selector is introduced.
-  - Recovery fixture actual cancellation acceptance is being repaired independently; no completion is
-    inferred here.
+  - Recovery fixture fixture-only cancellation repair is merged in main122; its repeated actual matrix
+    remains pending. Initial49047507156 lacked a cancelled prerequisite and remains a separate unsuccessful
+    attempt.
 privacy:
   classification: public-repository
   contains_sensitive_data: false
@@ -152,7 +154,7 @@ Select the actual reviewed v2 source through the existing publisher with honest 
 
 ## State snapshot
 
-Actual main 2335 and open15/29 were checked. E49046919099 at website606 and R49047307150 at org e0 succeeded with exact ordinary artifact receipts. This candidate has no new Pages/live outcome; prior841 remains separate.
+Actual main 122 and open15/29 were checked. E49046919099 at website606 and R49047307150 at org e0 succeeded with exact ordinary artifact receipts. This candidate has no new Pages/live outcome; prior841 remains separate.
 
 ## Completed and material changes
 
@@ -172,7 +174,7 @@ Root reviews this source and qualifies an actual exact-hash Pages prepare-only h
 
 ## Parallel changes and reconciliation
 
-Recovery scheduling cancellation acceptance proceeds separately; its initial unsuccessful attempt remains preserved. The source packet does not close that gate. Root owns provider writes/publication and semantically reconciles incoming fixture checkpoint changes before source integration.
+The fixture-only cancellation repair from main 122 is integrated; its new actual matrix is pending. Initial49047507156 lacked a cancelled prerequisite and remains preserved separately. The source packet does not close that gate. Root owns provider writes/publication and semantically reconciles incoming fixture checkpoint changes before source integration.
 
 ## Privacy and redaction
 
