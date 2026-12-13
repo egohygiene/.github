@@ -155,6 +155,8 @@ class OrganizationRoadmapCompanion(unittest.TestCase):
         self.manifest = self.fixture.manifest
         self.receipt["schema"] = "egohygiene.website.organization-intelligence-model-selection-receipt/v2"
         self.manifest["schema"] = "egohygiene.website.organization-intelligence-export/v2"
+        self.manifest["module_as_of"] = {module: self.receipt["modules"][module]["source_as_of"]
+            for module in SUBJECT.MODULES}
         self.model = {"state": "partial", "schema": "egohygiene.observatory.organization-roadmap/v1",
             "contract_version": "1.0.0-alpha.1", "input_sha256": "2" * 64,
             "presentation_sha256": "3" * 64, "as_of": "2026-12-08T04:00:00Z",
@@ -176,6 +178,21 @@ class OrganizationRoadmapCompanion(unittest.TestCase):
         retained = json.loads(Path(args.output).read_bytes())
         self.assertEqual(retained["organization_roadmap"]["model"], self.model)
         self.assertEqual(set(retained["modules"]), set(SUBJECT.MODULES))
+
+    def test_three_module_original_clocks_and_null_states_join_exactly(self):
+        original = copy.deepcopy(self.manifest["module_as_of"])
+        for module in SUBJECT.MODULES:
+            self.manifest["module_as_of"] = dict(original)
+            self.manifest["module_as_of"][module] = "2026-12-08T04:29:27Z"
+            args = self.bind()
+            with self.subTest(module=module), self.assertRaises(ValueError): self.fixture.verify(args)
+            self.assertFalse(Path(args.output).exists())
+        for clocks in (None, {"core": original["core"]}, {**original, "organization_roadmap": None},
+                {**original, "core": None}):
+            self.manifest["module_as_of"] = clocks
+            args = self.bind()
+            with self.subTest(clocks=clocks), self.assertRaises(ValueError): self.fixture.verify(args)
+            self.assertFalse(Path(args.output).exists())
 
     def test_default_v1_cannot_admit_v2_and_v2_cannot_admit_v1(self):
         args = self.bind(); args.export_profile = "v1"
