@@ -96,6 +96,17 @@
       "outcome": "passed"
     }
   },
+  "native_denial_clock_followup": {
+    "change": "Preserve isolated incompatible/OWNER_INPUT_DENIED: native-denied input retains the valid original manifest clock while companion source metadata stays null. All admitted/other unavailable module clocks still join exactly.",
+    "controls": "All three native-denied modules pass; exposed source, companion clock, healthy state, wrong code or missing original clock deny output.",
+    "functional_revision": "f6b23288467e8731dc39f27c98ac35ed3e02933d",
+    "observed_at": "2026-12-13T00:38:26Z",
+    "tests": {
+      "command": "python3 -m unittest discover -s tests",
+      "count": 75,
+      "outcome": "passed"
+    }
+  },
   "observed_at": "2026-12-13T00:20:55Z",
   "publication": "review-only",
   "qualification": "local-source-intake",
