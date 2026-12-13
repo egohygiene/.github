@@ -60,3 +60,13 @@ ordinary hosted artifact or genuine hosted companion. The existing separate
 Pages prepare, complete prior recovery, explicit publication and live byte/browser
 verification remain future gates under [issue15](https://github.com/egohygiene/.github/issues/15).
 No restore exercise, human approval or full parent acceptance is claimed.
+
+## Three-module clock follow-up
+
+Independent review found the initial v2 verifier joined the roadmap clock but
+left Core, Audits and Sanity clocks unbound to `manifest.module_as_of`. Functional
+source `381c38c03c5482f7b2bc9c88c64593be5f27a87f` repairs that v2-only gap:
+each original clock must equal its exact closed slot, including null-state
+consistency. V1 keeps its historical contract. All 74 repository tests pass,
+including each module mismatch, missing/extra clock slots and a null admitted
+clock; every negative writes no output. Genuine hosted review remains separate.
