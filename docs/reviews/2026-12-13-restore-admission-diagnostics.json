@@ -61,6 +61,36 @@
     "selection": 9,
     "verify_live": 2
   },
+  "private_cli_environment_followup": {
+    "all_existing_require_predicates_ast_identical": true,
+    "change": "Recovery now matches the existing normal private GH_CONFIG_DIR/XDG_STATE_HOME, prompt/pager/language and bounded proxy/certificate allowlist. HOME and unrelated credentials remain absent.",
+    "checked_at": "2026-12-13T01:26:26Z",
+    "functional_revision": "4179abf7a29697af01ce85168f4292eedd72eebd",
+    "instrumented_observation": {
+      "actual_workspace_head_or_dirty_paths": "unobserved",
+      "all_prior_restore_admission_phases_reached": true,
+      "conclusion": "failure",
+      "deploy_conclusion": "skipped",
+      "diagnostic": {
+        "failure": "admission-rejected",
+        "phase": "controller-stability"
+      },
+      "prepare_job_id": 150878295402,
+      "run_attempt": 1,
+      "run_id": 49050534038,
+      "source_revision": "1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b"
+    },
+    "limits": [
+      "The official2.96.0 disposable client probe demonstrates relative state writes with the three-variable profile and private placement with scoped roots.",
+      "Actual failed hosted workspace paths/HEAD were not captured; neither prior failed run is assigned an exact path/cause.",
+      "A successful actual after-alignment prepare-only observation must prove current checkout stability."
+    ],
+    "probe_path": "docs/reviews/2026-12-13-gh-private-state-probe.json",
+    "probe_sha256": "6e686c2517c22027cf728fabf8fcb98a2b5e572f73b342f24719cc2f710edd8a",
+    "source_guard_preserved": true,
+    "tests": 88,
+    "workflow_and_d218_d19_unchanged": true
+  },
   "producer_files": 53,
   "recovery_selection_sha256": "d19f14b1d91cb88f95b38689623432beae8b8208b5b73a4fa83bceae42872215",
   "represented_consumer_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",

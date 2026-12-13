@@ -46,3 +46,31 @@ source, permission or admission rule. This diagnostic source does not establish
 a cause, fix an evidenced transport defect, authorize an actual restore, or
 supply restore/live/resume success. No speculative public operation follows
 from its local tests.
+
+## Private CLI state parity follow-up
+
+Actual instrumented [49050534038/1](https://github.com/egohygiene/.github/actions/runs/49050534038/attempts/1)
+at `1673f3f889b9ba06bdcf18578bf1f1a1acc5bf6b` reported
+`admission-rejected` at `controller-stability`, with deployment skipped. Thus
+recovery transport and earlier run/job/step/lifetime/archive/old-byte admission
+reached the final source recheck. Actual HEAD or dirty paths were not captured;
+this does not retrospectively identify the original 49049691481 cause.
+
+Recovery's three-variable CLI environment omitted private configuration/state
+roots already present in normal acquisition. The [official gh2.96.0 disposable
+probe](../reviews/2026-12-13-gh-private-state-probe.json) directly shows the known
+device-state file created under the disposable working directory with that
+baseline, even on an unsuccessful API request. Scoped GH_CONFIG_DIR and
+XDG_STATE_HOME instead keep the working directory unchanged and place state
+privately. The receipt excludes raw output, device contents and machine paths.
+It demonstrates client behavior without claiming the unobserved hosted dirty path.
+
+Functional `4179abf7a29697af01ce85168f4292eedd72eebd` aligns recovery with the
+existing normal private environment: absolute output-owned config/state roots,
+noninteractive prompt/pager/language settings and the same bounded proxy/
+certificate allowlist. HOME, alternate credentials and unrelated environment
+remain excluded. All source/admission guards, GET arguments/check/timeout,
+workflow and d218/d19 inputs remain unchanged. All 88 tests pass, including all five
+GETs receiving identical absolute private roots outside the source checkout.
+An actual after-alignment prepare-only observation remains required before any
+restore operation; the final source-stability guard is preserved.

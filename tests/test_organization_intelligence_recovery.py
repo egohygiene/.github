@@ -179,6 +179,37 @@ class RetainedRecovery(unittest.TestCase):
             with self.subTest(step=index), patch.object(PAGES.subprocess, "run", side_effect=self.provider(unsuccessful_step)), self.assertRaises(ValueError):
                 PAGES.acquire_recovery(output, self.selected)
 
+    def test_recovery_cli_state_and_config_match_the_existing_private_normal_profile(self):
+        output = self.root / "private-cli"; output.mkdir()
+        request = self.provider()
+        seen = []
+        def scoped(command, **kwargs):
+            environment = kwargs["env"]; seen.append(dict(environment))
+            for name, child in (("GH_CONFIG_DIR", "gh-config"), ("XDG_STATE_HOME", "gh-state")):
+                path = Path(environment[name])
+                self.assertTrue(path.is_absolute())
+                self.assertEqual(path, output / child)
+                self.assertNotEqual(path, ROOT)
+                self.assertNotIn(ROOT, path.parents)
+            self.assertNotIn("HOME", environment)
+            self.assertNotIn("GITHUB_TOKEN", environment)
+            self.assertNotIn("PRIVATE_UNRELATED_CREDENTIAL", environment)
+            self.assertEqual(environment["GH_TOKEN"], "synthetic-current-token")
+            self.assertEqual(environment["GH_HOST"], "github.com")
+            self.assertEqual(environment["GH_PROMPT_DISABLED"], "1")
+            self.assertEqual(environment["GH_PAGER"], "cat")
+            self.assertEqual(environment["LANG"], "C.UTF-8")
+            self.assertEqual(environment["HTTPS_PROXY"], "http://proxy.example.invalid")
+            self.assertEqual(environment["SSL_CERT_FILE"], "/synthetic/ca.pem")
+            return request(command, **kwargs)
+        with patch.dict(os.environ, {"GH_TOKEN": "synthetic-current-token", "GITHUB_TOKEN": "not-forwarded",
+                "HOME": "/synthetic/home", "PRIVATE_UNRELATED_CREDENTIAL": "not-forwarded",
+                "HTTPS_PROXY": "http://proxy.example.invalid", "SSL_CERT_FILE": "/synthetic/ca.pem"}), \
+                patch.object(PAGES.subprocess, "run", side_effect=scoped):
+            PAGES.acquire_recovery(output, self.selected)
+        self.assertEqual(len(seen), 5)
+        self.assertTrue(all(value == seen[0] for value in seen))
+
     def test_provider_source_attempt_lifetime_namespace_or_digest_cannot_cross(self):
         cases = [("repo", "private", True), ("run", "head_sha", "0" * 40), ("run", "run_attempt", 2),
             ("run", "path", ".github/workflows/unrelated.yml"), ("run", "conclusion", "timed_out"),

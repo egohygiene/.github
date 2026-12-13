@@ -348,8 +348,16 @@ def operation(args):
 def acquire_recovery(output, selected):
     transport = output / "restore-transport"
     transport.mkdir(mode=0o700)
+    # Match the existing normal-acquisition profile: gh state/config must never
+    # fall back to the checked-out source when HOME is intentionally absent.
     environment = {"PATH": os.environ.get("PATH", ""), "GH_TOKEN": os.environ.get("GH_TOKEN", ""),
-                   "GH_HOST": "github.com"}
+        "GH_HOST": "github.com", "GH_PROMPT_DISABLED": "1", "GH_PAGER": "cat", "LANG": "C.UTF-8",
+        "GH_CONFIG_DIR": str(output / "gh-config"), "XDG_STATE_HOME": str(output / "gh-state")}
+    for key in ("HTTPS_PROXY", "HTTP_PROXY", "ALL_PROXY", "NO_PROXY", "https_proxy", "http_proxy",
+                "all_proxy", "no_proxy", "SSL_CERT_FILE", "SSL_CERT_DIR", "REQUESTS_CA_BUNDLE",
+                "CURL_CA_BUNDLE", "NODE_EXTRA_CA_CERTS"):
+        if key in os.environ:
+            environment[key] = os.environ[key]
     def capture(endpoint, name):
         path = transport / name
         def limit():
