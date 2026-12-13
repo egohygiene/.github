@@ -1,0 +1,117 @@
+# Copyright 2026 Ego Hygiene
+# SPDX-License-Identifier: MIT
+name: Organization Intelligence recovery scheduling fixture
+run-name: Read-only recovery scheduling fixture
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/organization-intelligence-recovery-scheduling.yml
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Closed synthetic handoff mode; no public bytes or deployment.
+        type: choice
+        options: [publish, restore]
+        default: restore
+        required: true
+      scenario:
+        description: Cancel scenario waits for the operator to cancel this fixture run.
+        type: choice
+        options: [success, failure, cancel]
+        default: success
+        required: true
+      allow_downstream:
+        description: Exercise the guarded read-only downstream job.
+        type: boolean
+        default: true
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: organization-intelligence-recovery-scheduling-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  skipped_ancestor:
+    if: false
+    runs-on: ubuntu-24.04
+    steps:
+      - run: python3 -c 'raise SystemExit("Unexpected skipped ancestor execution")'
+  select_operation:
+    needs: skipped_ancestor
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      represented-consumer-revision: ${{ steps.select.outputs.represented-consumer-revision }}
+    steps:
+      - name: Select a synthetic represented revision after a skipped ancestor
+        id: select
+        env:
+          FIXTURE_OPERATION: ${{ inputs.operation || 'publish' }}
+          FIXTURE_SCENARIO: ${{ inputs.scenario || 'success' }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import time
+          operation = os.environ["FIXTURE_OPERATION"]
+          scenario = os.environ["FIXTURE_SCENARIO"]
+          assert operation in {"publish", "restore"} and scenario in {"success", "failure", "cancel"}
+          if scenario == "failure":
+              raise SystemExit("Deliberate read-only prerequisite failure")
+          if scenario == "cancel":
+              print("Waiting for operator cancellation; no public operation", flush=True)
+              time.sleep(150)
+              raise SystemExit("Cancellation was not exercised")
+          represented = ("a" if operation == "publish" else "b") * 40
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("represented-consumer-revision=" + represented + "\n")
+          print("Synthetic handoff selected; no public operation")
+          PY
+  guarded_downstream:
+    needs: select_operation
+    if: >-
+      !cancelled() && needs.select_operation.result == 'success' &&
+      github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' &&
+      inputs.allow_downstream
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Check the selected synthetic revision without deployment
+        env:
+          FIXTURE_OPERATION: ${{ inputs.operation }}
+          REPRESENTED_CONSUMER_REVISION: ${{ needs.select_operation.outputs.represented-consumer-revision }}
+        run: |
+          python3 - <<'PY'
+          import os
+          expected = ("a" if os.environ["FIXTURE_OPERATION"] == "publish" else "b") * 40
+          assert os.environ["REPRESENTED_CONSUMER_REVISION"] == expected
+          print("Read-only guarded handoff accepted; no public operation")
+          PY
+  denial_evidence:
+    needs: [skipped_ancestor, select_operation, guarded_downstream]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Inspect scheduling conclusions only
+        env:
+          FIXTURE_EVENT: ${{ github.event_name }}
+          FIXTURE_SCENARIO: ${{ inputs.scenario || 'success' }}
+          FIXTURE_ALLOWED: ${{ inputs.allow_downstream }}
+          ANCESTOR_RESULT: ${{ needs.skipped_ancestor.result }}
+          SELECT_RESULT: ${{ needs.select_operation.result }}
+          DOWNSTREAM_RESULT: ${{ needs.guarded_downstream.result }}
+        run: |
+          python3 - <<'PY'
+          import os
+          assert os.environ["ANCESTOR_RESULT"] == "skipped"
+          allowed = (os.environ["FIXTURE_EVENT"] == "workflow_dispatch"
+                     and os.environ["FIXTURE_SCENARIO"] == "success"
+                     and os.environ["FIXTURE_ALLOWED"] == "true")
+          assert os.environ["DOWNSTREAM_RESULT"] == ("success" if allowed else "skipped")
+          print("Read-only scheduling conclusions inspected")
+          PY

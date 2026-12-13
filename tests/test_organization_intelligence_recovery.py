@@ -130,6 +130,15 @@ class RetainedRecovery(unittest.TestCase):
                 "digest": "sha256:" + PAGES.digest(self.archive), "workflow_run": {"id": 1, "head_sha": "f" * 40},
                 "size_in_bytes": len(self.archive), "created_at": "2026-12-10T00:01:00Z", "expires_at": "2099-01-01T00:00:00Z"},
             prefix + "/actions/artifacts/2/zip": self.archive}
+        steps = []
+        for index, name in enumerate(("Recheck every file at the deployment boundary", "Require the exact GitHub project target",
+                "Capture and verify the prior site before deployment", "Retain the recovery point before deployment")):
+            steps.append({"name": name, "number": index + 1, "status": "completed", "conclusion": "success",
+                "started_at": f"2026-12-10T00:00:{index * 10:02d}Z",
+                "completed_at": "2026-12-10T00:01:00Z" if index == 3 else f"2026-12-10T00:00:{index * 10 + 5:02d}Z"})
+        values[prefix + "/actions/runs/1/attempts/1/jobs?per_page=100"] = {"total_count": 1, "jobs": [
+            {"name": "deploy", "run_id": 1, "run_attempt": 1, "head_sha": "f" * 40,
+                "status": "completed", "conclusion": "success", "steps": steps}]}
         if mutate: mutate(values, prefix)
         def request(command, *, stdout, **kwargs):
             self.assertEqual(command[:6], ["gh", "api", "--hostname", "github.com", "--method", "GET"])
@@ -143,9 +152,31 @@ class RetainedRecovery(unittest.TestCase):
             path = PAGES.acquire_recovery(output, self.selected)
         self.assertEqual(path.read_bytes(), self.archive)
 
+    def test_failed_or_cancelled_run_needs_successful_exact_predeployment_steps(self):
+        for conclusion in ("failure", "cancelled"):
+            def completed(values, prefix):
+                values[prefix + "/actions/runs/1/attempts/1"]["conclusion"] = conclusion
+                values[prefix + "/actions/runs/1/attempts/1/jobs?per_page=100"]["jobs"][0]["conclusion"] = conclusion
+            output = self.root / conclusion; output.mkdir()
+            with patch.object(PAGES.subprocess, "run", side_effect=self.provider(completed)):
+                PAGES.acquire_recovery(output, self.selected)
+            self.assertEqual(json.loads((output / "recovery-acquisition.json").read_bytes())["run_conclusion"], conclusion)
+        for field, replacement in (("run_attempt", 2), ("head_sha", "0" * 40), ("name", "unrelated")):
+            def wrong_job(values, prefix): values[prefix + "/actions/runs/1/attempts/1/jobs?per_page=100"]["jobs"][0][field] = replacement
+            output = self.root / field; output.mkdir()
+            with self.subTest(field=field), patch.object(PAGES.subprocess, "run", side_effect=self.provider(wrong_job)), self.assertRaises(ValueError):
+                PAGES.acquire_recovery(output, self.selected)
+        for index in range(4):
+            def unsuccessful_step(values, prefix):
+                values[prefix + "/actions/runs/1/attempts/1"]["conclusion"] = "failure"
+                values[prefix + "/actions/runs/1/attempts/1/jobs?per_page=100"]["jobs"][0]["steps"][index]["conclusion"] = "cancelled"
+            output = self.root / ("step" + str(index)); output.mkdir()
+            with self.subTest(step=index), patch.object(PAGES.subprocess, "run", side_effect=self.provider(unsuccessful_step)), self.assertRaises(ValueError):
+                PAGES.acquire_recovery(output, self.selected)
+
     def test_provider_source_attempt_lifetime_namespace_or_digest_cannot_cross(self):
         cases = [("repo", "private", True), ("run", "head_sha", "0" * 40), ("run", "run_attempt", 2),
-            ("run", "path", ".github/workflows/unrelated.yml"), ("run", "conclusion", "failure"),
+            ("run", "path", ".github/workflows/unrelated.yml"), ("run", "conclusion", "timed_out"),
             ("artifact", "expired", True), ("artifact", "expires_at", "2000-01-01T00:00:00Z"),
             ("artifact", "created_at", "2099-01-01T00:00:00Z"), ("artifact", "name", "unrelated"),
             ("artifact", "size_in_bytes", len(self.archive) + 1), ("artifact", "digest", "sha256:" + "0" * 64)]

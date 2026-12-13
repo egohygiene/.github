@@ -322,7 +322,30 @@ def acquire_recovery(output, selected):
             and run.get("head_sha") == selected["controller_revision"] and run.get("head_branch") == "main"
             and run.get("head_repository", {}).get("full_name") == "egohygiene/.github"
             and run.get("event") == "workflow_dispatch" and run.get("status") == "completed"
-            and run.get("conclusion") == "success" and run.get("path") == ".github/workflows/organization-intelligence-pages.yml")
+            and run.get("conclusion") in {"success", "failure", "cancelled"}
+            and run.get("path") == ".github/workflows/organization-intelligence-pages.yml")
+    jobs = document(capture(prefix + f"/actions/runs/{selected['run_id']}/attempts/{selected['run_attempt']}/jobs?per_page=100", "jobs.json"))
+    require(type(jobs.get("jobs")) is list and type(jobs.get("total_count")) is int
+            and jobs["total_count"] == len(jobs["jobs"]) and 1 <= len(jobs["jobs"]) <= 32)
+    candidates = [job for job in jobs["jobs"] if job.get("name") == "deploy"]
+    require(len(candidates) == 1)
+    job = candidates[0]
+    require(job.get("run_id") == selected["run_id"] and job.get("run_attempt") == selected["run_attempt"]
+            and job.get("head_sha") == selected["controller_revision"] and job.get("status") == "completed"
+            and job.get("conclusion") in {"success", "failure", "cancelled"}
+            and type(job.get("steps")) is list and 1 <= len(job["steps"]) <= 64)
+    admitted_steps = []
+    for name in ("Recheck every file at the deployment boundary", "Require the exact GitHub project target",
+                 "Capture and verify the prior site before deployment", "Retain the recovery point before deployment"):
+        matches = [step for step in job["steps"] if step.get("name") == name]
+        require(len(matches) == 1)
+        step = matches[0]
+        require(step.get("status") == "completed" and step.get("conclusion") == "success"
+                and type(step.get("number")) is int and step["number"] > 0
+                and instant(run["run_started_at"]) <= instant(step["started_at"]) <= instant(step["completed_at"]) <= instant(run["updated_at"]))
+        require(not admitted_steps or admitted_steps[-1]["number"] < step["number"]
+                and instant(admitted_steps[-1]["completed_at"]) <= instant(step["started_at"]))
+        admitted_steps.append({key: step[key] for key in ("name", "number", "status", "conclusion", "started_at", "completed_at")})
     artifact = document(capture(prefix + f"/actions/artifacts/{selected['artifact_id']}", "artifact.json"))
     require(artifact.get("id") == selected["artifact_id"] and artifact.get("expired") is False
             and artifact.get("name") == f"organization-intelligence-pages-recovery-{selected['run_id']}-{selected['run_attempt']}"
@@ -332,9 +355,15 @@ def acquire_recovery(output, selected):
             and type(artifact.get("size_in_bytes")) is int and 0 < artifact["size_in_bytes"] <= MAXIMUM)
     now = datetime.now(timezone.utc)
     require(instant(run["run_started_at"]) <= instant(artifact["created_at"]) <= instant(run["updated_at"]) <= now
-            and instant(artifact["expires_at"]) > now)
+            and instant(artifact["expires_at"]) > now
+            and instant(admitted_steps[-1]["started_at"]) <= instant(artifact["created_at"]) <= instant(admitted_steps[-1]["completed_at"]))
     raw = capture(prefix + f"/actions/artifacts/{selected['artifact_id']}/zip", "recovery.zip")
     require(len(raw) == artifact["size_in_bytes"] and digest(raw) == selected["archive_sha256"])
+    write(output / "recovery-acquisition.json", encoded({
+        "schema": "egohygiene.github.organization-intelligence-recovery-acquisition/v1", "repository": "egohygiene/.github",
+        "run_id": selected["run_id"], "run_attempt": selected["run_attempt"], "controller_revision": selected["controller_revision"],
+        "run_conclusion": run["conclusion"], "artifact_id": selected["artifact_id"], "archive_sha256": selected["archive_sha256"],
+        "created_at": artifact["created_at"], "expires_at": artifact["expires_at"], "successful_predeployment_steps": admitted_steps}))
     return transport / "recovery.zip"
 
 

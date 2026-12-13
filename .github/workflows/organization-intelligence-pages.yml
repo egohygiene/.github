@@ -123,6 +123,7 @@ jobs:
             ${{ runner.temp }}/organization-intelligence-pages/selection.json
             ${{ runner.temp }}/organization-intelligence-pages/operation.json
             ${{ runner.temp }}/organization-intelligence-pages/recovery-selection.json
+            ${{ runner.temp }}/organization-intelligence-pages/recovery-acquisition.json
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 30
