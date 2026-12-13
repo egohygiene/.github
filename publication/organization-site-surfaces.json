@@ -1,1506 +1,1506 @@
 {
-  "schema": "egohygiene.public-site-surface-declaration/v2",
   "contract_version": "2.0.0-alpha.1",
   "hosting_profile": "organization-intelligence-static-export/v1",
-  "synthetic": false,
   "registry": {
-    "schema": "egohygiene.public-site-surface-registry/v1",
-    "version": "1.0.0-alpha.1",
-    "source_path": "catalog/public-site-surface-registry.json",
     "revision": "6aa97ae2bf44abacb83e698281c1fffdba8eaf49",
-    "sha256": "ad4acd7ca35e5fc9352a718dd2e61c37a73d5b929dcbe47386e8ce16a7537a16"
+    "schema": "egohygiene.public-site-surface-registry/v1",
+    "sha256": "ad4acd7ca35e5fc9352a718dd2e61c37a73d5b929dcbe47386e8ce16a7537a16",
+    "source_path": "catalog/public-site-surface-registry.json",
+    "version": "1.0.0-alpha.1"
   },
+  "schema": "egohygiene.public-site-surface-declaration/v2",
   "site": {
-    "id": "egohygiene/.github",
-    "publication_repository": "egohygiene/.github",
-    "origin": "https://egohygiene.github.io",
     "base_path": "/.github/",
+    "id": "egohygiene/.github",
+    "origin": "https://egohygiene.github.io",
+    "publication_repository": "egohygiene/.github",
+    "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
     "route_profile": "organization",
     "site_class": "application",
-    "visibility": "public",
-    "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
+    "visibility": "public"
   },
   "surfaces": [
     {
-      "id": "accessibility",
-      "canonical_route": "/accessibility/",
       "aliases": [],
-      "requirement": "recommended",
       "applicability": {
-        "state": "unknown",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
+      "canonical_route": "/accessibility/",
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "accessibility",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
     },
     {
-      "id": "audits",
-      "canonical_route": "/audits/",
       "aliases": [
         "/intelligence/audits/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
+      "canonical_route": "/audits/",
+      "dependencies": [],
       "disposition": "owned",
+      "id": "audits",
       "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
-      "dependencies": [],
       "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
         "implementation_state": "implemented",
+        "observed_at": null,
         "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
         "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "blog",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/blog/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "blog",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "community",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/community/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "community",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "compare",
-      "canonical_route": "/intelligence/compare/",
       "aliases": [
         "/compare/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/compare/",
       "dependencies": [
         "intelligence"
       ],
+      "disposition": "owned",
+      "id": "compare",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "dashboard",
-      "canonical_route": "/intelligence/dashboard/",
       "aliases": [
         "/dashboard/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/dashboard/",
       "dependencies": [
         "intelligence"
       ],
+      "disposition": "owned",
+      "id": "dashboard",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "decisions",
-      "canonical_route": "/decisions/",
       "aliases": [
         "/adr/",
         "/intelligence/decisions/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
         "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/decisions/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "decisions",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "dependencies",
-      "canonical_route": "/dependencies/",
       "aliases": [
         "/intelligence/dependencies/"
       ],
-      "requirement": "recommended",
       "applicability": {
-        "state": "applicable",
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
         "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/dependencies/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "dependencies",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "recommended",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "diagnostics",
-      "canonical_route": "/intelligence/diagnostics/",
       "aliases": [
         "/diagnostics/"
       ],
-      "requirement": "recommended",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/diagnostics/",
       "dependencies": [
         "intelligence"
       ],
+      "disposition": "owned",
+      "id": "diagnostics",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "recommended",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "distribution",
-      "canonical_route": "/distribution/",
       "aliases": [
         "/intelligence/distribution/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/distribution/",
       "dependencies": [
         "releases"
       ],
+      "disposition": "owned",
+      "id": "distribution",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "documentation",
-      "canonical_route": "/docs/",
       "aliases": [
         "/documentation/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "unknown",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
+      "canonical_route": "/docs/",
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "documentation",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "donate",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/donate/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "donate",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "feed",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/feed.xml",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "feed",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "garden",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/garden/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "garden",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
     },
     {
-      "id": "health",
-      "canonical_route": "/health/",
       "aliases": [
         "/intelligence/health/"
       ],
-      "requirement": "recommended",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
+      "canonical_route": "/health/",
+      "dependencies": [],
       "disposition": "owned",
+      "id": "health",
       "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
-      "dependencies": [],
       "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
         "implementation_state": "implemented",
+        "observed_at": null,
         "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
         "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "help",
-      "canonical_route": "/help/",
-      "aliases": [],
-      "requirement": "recommended",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "visibility": "public"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
       "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "recommended",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "hygiene",
-      "canonical_route": "/hygiene/",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/help/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "help",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
+    },
+    {
       "aliases": [
         "/intelligence/hygiene/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/hygiene/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "hygiene",
+      "owner": "egohygiene/.github",
       "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
         "implementation_state": "implemented",
+        "observed_at": null,
         "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
         "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "identity",
-      "canonical_route": "/identity/",
-      "aliases": [],
-      "requirement": "recommended",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "visibility": "public"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
       "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "identity_intelligence",
-      "canonical_route": "/intelligence/identity/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "applicable",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
-      },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "identity-artifact",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
       "renderer": {
-        "owner": "egohygiene/egohygiene.io",
         "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
       },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
+      }
+    },
+    {
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/identity/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "identity",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
+    },
+    {
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
+      },
+      "canonical_route": "/intelligence/identity/",
       "dependencies": [
         "intelligence"
       ],
-      "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "intelligence",
-      "canonical_route": "/intelligence/",
-      "aliases": [],
-      "requirement": "optional",
-      "applicability": {
-        "state": "applicable",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
-      },
       "disposition": "owned",
+      "id": "identity_intelligence",
       "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
-      "dependencies": [],
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "identity-artifact",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "journey",
-      "canonical_route": "/intelligence/journey/",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
+      },
+      "canonical_route": "/intelligence/",
+      "dependencies": [],
+      "disposition": "owned",
+      "id": "intelligence",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
+        "observed_at": null,
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
+      }
+    },
+    {
       "aliases": [
         "/activity/",
         "/intelligence/activity/",
         "/journey/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/journey/",
       "dependencies": [
         "intelligence"
       ],
-      "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "landing",
-      "canonical_route": "/",
-      "aliases": [],
-      "requirement": "required",
-      "applicability": {
-        "state": "applicable",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
-      },
       "disposition": "owned",
+      "id": "journey",
       "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-content",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
-      "dependencies": [],
       "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
         "implementation_state": "implemented",
+        "observed_at": null,
         "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
         "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "legal",
-      "canonical_route": "/legal/",
-      "aliases": [],
-      "requirement": "recommended",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "visibility": "public"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
       "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "magazine",
-      "canonical_route": "/magazine/",
-      "aliases": [],
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
       "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "now",
-      "canonical_route": "/intelligence/now/",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
+      },
+      "canonical_route": "/",
+      "dependencies": [],
+      "disposition": "owned",
+      "id": "landing",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
+        "observed_at": null,
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "required",
+      "source_artifact": {
+        "kind": "repository-content",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
+      }
+    },
+    {
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/legal/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "legal",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
+    },
+    {
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/magazine/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "magazine",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
+    },
+    {
       "aliases": [
         "/now/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/now/",
       "dependencies": [
         "intelligence"
       ],
+      "disposition": "owned",
+      "id": "now",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "presentation",
-      "canonical_route": "/presentation/",
       "aliases": [
         "/slideshow/"
       ],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/presentation/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "presentation",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
       "requirement": "optional",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+      "source_artifact": null
     },
     {
-      "id": "privacy",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
       "canonical_route": "/privacy/",
-      "aliases": [],
-      "requirement": "required",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "privacy",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "required",
+      "source_artifact": null
     },
     {
-      "id": "privacy_choices",
-      "canonical_route": "/privacy/choices/",
       "aliases": [],
-      "requirement": "recommended",
       "applicability": {
-        "state": "unknown",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
+      "canonical_route": "/privacy/choices/",
       "dependencies": [
         "privacy"
       ],
+      "disposition": "omitted",
+      "id": "privacy_choices",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
     },
     {
-      "id": "releases",
-      "canonical_route": "/releases/",
       "aliases": [
         "/intelligence/releases/"
       ],
-      "requirement": "recommended",
       "applicability": {
-        "state": "applicable",
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
         "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/releases/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "releases",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "recommended",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "roadmap",
-      "canonical_route": "/roadmap/",
       "aliases": [
         "/intelligence/roadmap/"
       ],
-      "requirement": "recommended",
       "applicability": {
-        "state": "applicable",
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
         "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/roadmap/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "roadmap",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "recommended",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "sanity",
-      "canonical_route": "/sanity/",
       "aliases": [
         "/intelligence/sanity/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
         "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/sanity/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "sanity",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "search",
-      "canonical_route": "/search/",
       "aliases": [
         "/intelligence/search/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
+      "canonical_route": "/search/",
+      "dependencies": [],
       "disposition": "owned",
+      "id": "search",
       "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
+        "observed_at": null,
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
       "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
       "source_artifact": {
-        "owner": "egohygiene/.github",
         "kind": "generated-index",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "status",
-      "canonical_route": "/status/",
-      "aliases": [],
-      "requirement": "recommended",
-      "applicability": {
-        "state": "applicable",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
-      },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
+        "location": "publication/sources/organization-current-2026-12-13.json",
         "owner": "egohygiene/.github",
-        "kind": "operational-evidence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
+      }
+    },
+    {
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/status/",
       "dependencies": [],
+      "disposition": "owned",
+      "id": "status",
+      "owner": "egohygiene/.github",
       "publication": {
+        "assertion": "authoritative",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
         "implementation_state": "implemented",
+        "observed_at": null,
         "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "authoritative",
-        "canonical_url": null,
-        "evidence_url": null,
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
         "represented_revision": null,
-        "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
-      }
-    },
-    {
-      "id": "support",
-      "canonical_route": "/support/",
-      "aliases": [],
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
       "requirement": "recommended",
-      "applicability": {
-        "state": "unknown",
-        "freshness": "current",
-        "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
-      },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
-      "dependencies": [],
-      "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
-        "assertion": "unknown",
-        "canonical_url": null,
-        "evidence_url": null,
-        "represented_revision": null,
-        "observed_at": null,
-        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
+      "source_artifact": {
+        "kind": "operational-evidence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     },
     {
-      "id": "trust",
-      "canonical_route": "/trust/",
       "aliases": [],
-      "requirement": "optional",
       "applicability": {
-        "state": "unknown",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred."
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
       },
-      "disposition": "omitted",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": null,
-      "renderer": null,
+      "canonical_route": "/support/",
       "dependencies": [],
+      "disposition": "omitted",
+      "id": "support",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "unknown",
-        "publication_state": "unknown",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "unknown",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
         "observed_at": null,
+        "publication_state": "unknown",
         "reason": "No delivery state is claimed for an unresolved applicability assessment.",
-        "blocked_by": []
-      }
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "recommended",
+      "source_artifact": null
     },
     {
-      "id": "work",
-      "canonical_route": "/intelligence/work/",
+      "aliases": [],
+      "applicability": {
+        "assertion": "authoritative",
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": "The selected Intelligence-only sealed export does not assess applicability of this surface; no not-applicable decision is inferred.",
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "unknown"
+      },
+      "canonical_route": "/trust/",
+      "dependencies": [],
+      "disposition": "omitted",
+      "id": "trust",
+      "owner": "egohygiene/.github",
+      "publication": {
+        "assertion": "unknown",
+        "blocked_by": [],
+        "canonical_url": null,
+        "evidence_url": null,
+        "freshness": "unknown",
+        "implementation_state": "unknown",
+        "observed_at": null,
+        "publication_state": "unknown",
+        "reason": "No delivery state is claimed for an unresolved applicability assessment.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": null,
+      "requirement": "optional",
+      "source_artifact": null
+    },
+    {
       "aliases": [
         "/work/"
       ],
-      "requirement": "optional",
       "applicability": {
-        "state": "applicable",
-        "freshness": "current",
         "assertion": "authoritative",
-        "evidence_url": "https://github.com/egohygiene/.github/blob/d8071267873ced30221ed21a39f8b3b9ea7f4dab/publication/sources/organization-current-2026-12-09.json",
-        "represented_revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab",
-        "observed_at": "2026-12-09T12:17:43Z",
-        "reason": null
+        "evidence_url": "https://github.com/egohygiene/.github/blob/45010cf2df677a2e3f86d326d4a6a5dcf72089b4/publication/sources/organization-current-2026-12-13.json",
+        "freshness": "current",
+        "observed_at": "2026-12-13T00:50:00Z",
+        "reason": null,
+        "represented_revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4",
+        "state": "applicable"
       },
-      "disposition": "owned",
-      "owner": "egohygiene/.github",
-      "publication_owner": "egohygiene/.github",
-      "source_artifact": {
-        "owner": "egohygiene/.github",
-        "kind": "repository-intelligence",
-        "location": "publication/sources/organization-current-2026-12-09.json",
-        "revision": "d8071267873ced30221ed21a39f8b3b9ea7f4dab"
-      },
-      "renderer": {
-        "owner": "egohygiene/egohygiene.io",
-        "contract": "organization-intelligence-static-export",
-        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/7045901c9ef3836448c03ce179eff1007be27958/scripts/build-intelligence-export.mts",
-        "version": "7045901c9ef3836448c03ce179eff1007be27958"
-      },
+      "canonical_route": "/intelligence/work/",
       "dependencies": [
         "intelligence"
       ],
+      "disposition": "owned",
+      "id": "work",
+      "owner": "egohygiene/.github",
       "publication": {
-        "implementation_state": "implemented",
-        "publication_state": "unpublished",
-        "visibility": "public",
-        "freshness": "unknown",
         "assertion": "authoritative",
+        "blocked_by": [],
         "canonical_url": null,
         "evidence_url": null,
-        "represented_revision": null,
+        "freshness": "unknown",
+        "implementation_state": "implemented",
         "observed_at": null,
-        "reason": "This selected three-consumer candidate passed actual hosted export and authenticated native review. Core is partial; separate authored Audit and Sanity inputs remain partial/human-unratified. This candidate is not deployed; prior030b publication and recovery remain separate.",
-        "blocked_by": []
+        "publication_state": "unpublished",
+        "reason": "The selected v2 candidate passed actual hosted export and native review. Core is partial with six supplied snapshots; organization Roadmap is partial with zero supplied repository observations. Audits/Sanity are stale and unavailable. This candidate is unpublished; prior841 live publication and future recovery remain separate.",
+        "represented_revision": null,
+        "visibility": "public"
+      },
+      "publication_owner": "egohygiene/.github",
+      "renderer": {
+        "contract": "organization-intelligence-static-export",
+        "implementation": "https://github.com/egohygiene/egohygiene.io/blob/606a6b501b8251f3b85195f37cfa5cf79e6c90fc/scripts/build-intelligence-export.mts",
+        "owner": "egohygiene/egohygiene.io",
+        "version": "606a6b501b8251f3b85195f37cfa5cf79e6c90fc"
+      },
+      "requirement": "optional",
+      "source_artifact": {
+        "kind": "repository-intelligence",
+        "location": "publication/sources/organization-current-2026-12-13.json",
+        "owner": "egohygiene/.github",
+        "revision": "45010cf2df677a2e3f86d326d4a6a5dcf72089b4"
       }
     }
-  ]
+  ],
+  "synthetic": false
 }

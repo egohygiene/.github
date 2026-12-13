@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:51:26Z'
+  updated_at: '2026-12-13T00:52:32Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -54,9 +54,9 @@ work:
     url: https://github.com/egohygiene/.github/issues/15
   next:
     kind: action
-    id: bind-committed-v2-source
-    description: Bind this independently committed source in the complete declaration and exact publication
-      selector, then qualify native local preparation.
+    id: actual-pages-prepare-and-reviewed-publication
+    description: Root qualifies actual exact-hash Pages preparation, then separately publishes with complete
+      current recovery and independent live verification.
     readiness: ready
     references:
     - https://github.com/egohygiene/.github/issues/15
@@ -93,27 +93,27 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:51:26Z'
+  reviewed_at: '2026-12-13T00:52:32Z'
   reviewed_by: Codex
   evidence:
   - command: Fresh actual E49046919099/1 and R49047307150/1 read-only provider and original ZIP/native/companion
       joins
     outcome: passed
-    observed_at: '2026-12-13T00:51:26Z'
+    observed_at: '2026-12-13T00:52:32Z'
     notes: Exact source/branch/event/attempt/job/required-step/artifact/digest/lifetime;53files/39routes
       and original clocks retained.
   - command: Public-safe source packet JSON and exact represented-scope checks
     outcome: passed
-    observed_at: '2026-12-13T00:51:26Z'
+    observed_at: '2026-12-13T00:52:32Z'
     notes: Six supplied Core snapshots,5roadmapinitiatives/21references/0suppliedobservations; stale Audits/Sanity/null
       descriptors and separate30directory/old3publication navigation.
   - command: Strict a725 CONT schema/formats/three negatives/twelve headings/budgets and git diff --check
     outcome: passed
-    observed_at: '2026-12-13T00:51:26Z'
+    observed_at: '2026-12-13T00:52:32Z'
     notes: Deterministic local handoff verification; official released conformer not claimed.
   - command: Actual new Pages prepare, current recovery, deployment, restore/resume and live proof
     outcome: not-run
-    observed_at: '2026-12-13T00:51:26Z'
+    observed_at: '2026-12-13T00:52:32Z'
     notes: Separate root-owned acceptance gates; retained archive/review is not publication.
   environment_limitations:
   - Original provider archives are separately retained outside source; fresh provider digests match exact
@@ -156,7 +156,7 @@ Actual main 2335 and open15/29 were checked. E49046919099 at website606 and R490
 
 ## Completed and material changes
 
-The new public semantic packet is committed before its declaration reference. It records exact E/R provider/native/companion identity and current represented scope without copying old available Audit/Sanity or three-snapshot progress facts. Existing selector/declaration remain untouched in this first phase.
+The complete declaration references first-committed source 45010cf2df677a2e3f86d326d4a6a5dcf72089b4 and preserves 36 states,20implemented/unpublished+16unknown. Twenty renderer pairs select606. The exact review selector pins native Relayc256 with all 14 retained resources and unchanged Hygiene6aa; original public30/navigation sources remain unchanged.
 
 ## Validation and review evidence
 
@@ -168,7 +168,7 @@ Actual Pages preparation, complete current recovery, explicit publication and in
 
 ## Next dependency-ready work
 
-Bind the committed source in the declaration and exact selector, then qualify the local native handoff without deployment authority.
+Root reviews this source and qualifies an actual exact-hash Pages prepare-only handoff. Any later explicit publication must first retain the complete then-served current recovery and separately verify live bytes/native/browser behavior.
 
 ## Parallel changes and reconciliation
 
