@@ -1,0 +1,22 @@
+{
+  "assessment_at": "2026-12-13T00:25:31Z",
+  "current_selection_sha256": "1798ea66ecc979f9c7927c7325cb86fd316707f523c463c59b2989751377e32c",
+  "operation": "restore",
+  "recovery": {
+    "archive_sha256": "3985accbd5c51cc07c1d4eacae2f956c2356015fb46421be665ba088ba379fd2",
+    "artifact_id": 16365686178,
+    "controller_revision": "21a5c3aed294ca93b6320d78969ca1872528e7f1",
+    "prior_consumer_revision": "81825ebb640e16f8c5f9539fc318c78ea8c88fe0",
+    "prior_publication_sha256": "753bcbd99aec2ffe88086d402d9ff6a77e41353dafebeaaa25212e0b5996197e",
+    "recovery_record_sha256": "a4ebfd2ddfe0207807a47a78d23ee7358b953d78c0e1ce3901dc36c9fc92fa0c",
+    "run_attempt": 1,
+    "run_id": 48469920422,
+    "site_file_count": 54,
+    "site_inventory_sha256": "189fe33dce0504cd6858b7d8cb12b015b1b1cd60ca16802bae73e60ca9532002"
+  },
+  "schema": "egohygiene.github.organization-intelligence-recovery-selection/v1",
+  "target": {
+    "base_path": "/.github/",
+    "origin": "https://egohygiene.github.io"
+  }
+}

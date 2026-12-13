@@ -267,6 +267,142 @@ def review_export_profile(files, relay_owner):
     return {"export_profile": "v2"} if selected == "v2" else {}
 
 
+def recovery_selection(path, expected, current_selection_sha256):
+    path = local(path)
+    require(ROOT in path.parents and HEX64.fullmatch(expected))
+    raw = read(path, 65536)
+    require(digest(raw) == expected)
+    value = closed(document(raw), {"schema", "target", "operation", "assessment_at", "current_selection_sha256", "recovery"})
+    require(value["schema"] == "egohygiene.github.organization-intelligence-recovery-selection/v1"
+            and value["target"] == TARGET and value["operation"] == "restore"
+            and value["current_selection_sha256"] == current_selection_sha256
+            and instant(value["assessment_at"]) <= datetime.now(timezone.utc))
+    selected = closed(value["recovery"], {"run_id", "run_attempt", "controller_revision", "artifact_id", "archive_sha256",
+        "prior_publication_sha256", "prior_consumer_revision", "recovery_record_sha256", "site_inventory_sha256", "site_file_count"})
+    for key in ("run_id", "run_attempt", "artifact_id"):
+        require(type(selected[key]) is int and 1 <= selected[key] <= 9007199254740991)
+    require(type(selected["site_file_count"]) is int and 2 <= selected["site_file_count"] <= 257)
+    for key in ("controller_revision", "prior_consumer_revision"):
+        require(type(selected[key]) is str and HEX40.fullmatch(selected[key]))
+    for key in ("archive_sha256", "prior_publication_sha256", "recovery_record_sha256", "site_inventory_sha256"):
+        require(type(selected[key]) is str and HEX64.fullmatch(selected[key]))
+    return value
+
+
+def operation(args):
+    selected = getattr(args, "operation", "publish")
+    recovery_hash = getattr(args, "recovery_selection_sha256", "")
+    require(selected in {"publish", "restore"})
+    if selected == "publish":
+        require(not recovery_hash)
+        return None
+    require(recovery_hash)
+    return recovery_selection(args.recovery_selection, recovery_hash, args.selection_sha256)
+
+
+def acquire_recovery(output, selected):
+    transport = output / "restore-transport"
+    transport.mkdir(mode=0o700)
+    environment = {"PATH": os.environ.get("PATH", ""), "GH_TOKEN": os.environ.get("GH_TOKEN", ""),
+                   "GH_HOST": "github.com"}
+    def capture(endpoint, name):
+        path = transport / name
+        def limit():
+            resource.setrlimit(resource.RLIMIT_FSIZE, (MAXIMUM, MAXIMUM))
+        with path.open("xb") as destination:
+            subprocess.run(["gh", "api", "--hostname", "github.com", "--method", "GET", endpoint],
+                stdout=destination, stderr=subprocess.DEVNULL, env=environment, check=True, timeout=90, preexec_fn=limit)
+        return read(path, MAXIMUM)
+    prefix = "/repos/egohygiene/.github"
+    repository = document(capture(prefix, "repository.json"))
+    require(repository.get("full_name") == "egohygiene/.github" and repository.get("private") is False
+            and repository.get("visibility") == "public" and repository.get("default_branch") == "main")
+    run = document(capture(prefix + f"/actions/runs/{selected['run_id']}/attempts/{selected['run_attempt']}", "run.json"))
+    require(run.get("id") == selected["run_id"] and run.get("run_attempt") == selected["run_attempt"]
+            and run.get("head_sha") == selected["controller_revision"] and run.get("head_branch") == "main"
+            and run.get("head_repository", {}).get("full_name") == "egohygiene/.github"
+            and run.get("event") == "workflow_dispatch" and run.get("status") == "completed"
+            and run.get("conclusion") == "success" and run.get("path") == ".github/workflows/organization-intelligence-pages.yml")
+    artifact = document(capture(prefix + f"/actions/artifacts/{selected['artifact_id']}", "artifact.json"))
+    require(artifact.get("id") == selected["artifact_id"] and artifact.get("expired") is False
+            and artifact.get("name") == f"organization-intelligence-pages-recovery-{selected['run_id']}-{selected['run_attempt']}"
+            and artifact.get("digest") == "sha256:" + selected["archive_sha256"]
+            and artifact.get("workflow_run", {}).get("id") == selected["run_id"]
+            and artifact.get("workflow_run", {}).get("head_sha") == selected["controller_revision"]
+            and type(artifact.get("size_in_bytes")) is int and 0 < artifact["size_in_bytes"] <= MAXIMUM)
+    now = datetime.now(timezone.utc)
+    require(instant(run["run_started_at"]) <= instant(artifact["created_at"]) <= instant(run["updated_at"]) <= now
+            and instant(artifact["expires_at"]) > now)
+    raw = capture(prefix + f"/actions/artifacts/{selected['artifact_id']}/zip", "recovery.zip")
+    require(len(raw) == artifact["size_in_bytes"] and digest(raw) == selected["archive_sha256"])
+    return transport / "recovery.zip"
+
+
+def restored_site(output, files, directories, selected):
+    """Verify the complete retained site, preserving its original native metadata."""
+    require("recovery.json" in files and "site/" + PUBLICATION in files)
+    record = closed(document(files["recovery.json"]), {"state", "prior_publication_sha256"})
+    require(record == {"state": "retained-prior-site", "prior_publication_sha256": selected["prior_publication_sha256"]}
+            and digest(files["recovery.json"]) == selected["recovery_record_sha256"]
+            and digest(files["site/" + PUBLICATION]) == selected["prior_publication_sha256"])
+    prior = document(files["site/" + PUBLICATION])
+    require(prior.get("consumer_revision") == selected["prior_consumer_revision"]
+            and digest(encoded(prior.get("files"))) == selected["site_inventory_sha256"])
+    # Original owner identities are kept intact and never rebound to current
+    # owner code. Recovery survives expiration of the separate short-lived
+    # review artifact; the authenticated recovery stores every exact old byte.
+    owners = closed(prior.get("owners"), {"relay", "hygiene"})
+    for owner in owners.values():
+        closed(owner, {"revision", "files"})
+        require(type(owner["revision"]) is str and HEX40.fullmatch(owner["revision"])
+                and type(owner["files"]) is dict and 1 <= len(owner["files"]) <= 64)
+        for name, checksum in owner["files"].items():
+            relative(name)
+            require(type(checksum) is str and HEX64.fullmatch(checksum))
+    rows = prior.get("files")
+    require(type(rows) is list and len(rows) + 1 == selected["site_file_count"])
+    names = [relative(row["path"]) for row in rows]
+    require(len(names) == len(set(name.casefold() for name in names))
+            and all(name.casefold() not in {"cname", PUBLICATION.casefold()} for name in names))
+    expected = {"recovery.json", "site/" + PUBLICATION} | {"site/" + name for name in names}
+    parents = {str(parent) for name in expected for parent in Path(name).parents if str(parent) != "."}
+    require(set(files) == expected and directories <= parents
+            and not set(files) & parents
+            and len({name.casefold() for name in set(files) | directories}) == len(set(files) | directories))
+    # Validate target, acquisition, closed inventory/routes and all bytes before
+    # any recovered content enters the staged deployment site.
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="organization-recovery-check-") as temporary:
+        checked = Path(temporary) / "site"
+        for name in sorted(expected - {"recovery.json"}):
+            write(checked / name.removeprefix("site/"), files[name])
+        check(checked, deployable=True)
+    for name in sorted(expected - {"recovery.json"}):
+        write(output / name, files[name])
+    write(output / "publication.json", files["site/" + PUBLICATION])
+    return prior
+
+
+def prepare_restore(args, value, selected, relay, output, revision):
+    output.mkdir(mode=0o700)
+    try:
+        archive = acquire_recovery(output, selected["recovery"])
+        files, directories = relay.input_archive(archive, selected["recovery"]["archive_sha256"])
+        prior = restored_site(output, files, directories, selected["recovery"])
+        require(source_revision(ROOT) == revision)
+        write(output / "selection.json", read(args.selection, 65536))
+        write(output / "recovery-selection.json", read(args.recovery_selection, 65536))
+        write(output / "operation.json", encoded({"schema": "egohygiene.github.organization-intelligence-pages-operation/v1",
+            "operation": "restore", "controller_revision": revision, "represented_consumer_revision": prior["consumer_revision"],
+            "selection_sha256": args.selection_sha256, "recovery_selection_sha256": args.recovery_selection_sha256,
+            "publication_sha256": selected["recovery"]["prior_publication_sha256"], "acquisition": "github-read-only"}))
+    except BaseException:
+        import shutil
+        shutil.rmtree(output)
+        raise
+    print("Exact retained predecessor prepared; no deployment or restore performed")
+
+
 def prepare(args):
     with ExitStack() as owners:
         return prepare_with_owners(args, owners)
@@ -274,6 +410,7 @@ def prepare(args):
 
 def prepare_with_owners(args, owners):
     value = selection(args.selection, args.selection_sha256)
+    selected_operation = operation(args)
     navigation = navigation_inputs(value)
     revision = source_revision(ROOT)
     output = local(args.output)
@@ -292,6 +429,9 @@ def prepare_with_owners(args, owners):
         and declaration["site"]["publication_repository"] == "egohygiene/.github"
         and declaration["site"]["origin"] == TARGET["origin"] and declaration["site"]["base_path"] == TARGET["base_path"]
         and declaration["site"]["route_profile"] == "organization" and declaration["site"]["visibility"] == "public")
+    if selected_operation is not None:
+        require(not args.review_archive)
+        return prepare_restore(args, value, selected_operation, relay, output, revision)
     output.mkdir(mode=0o700)
     archive = local(args.review_archive) if args.review_archive else acquire(output, value["review"])
     files, directories = relay.input_archive(archive, value["review"]["archive_sha256"])
@@ -457,10 +597,17 @@ def main():
     for name in ("selection", "selection-sha256", "relay-source", "hygiene-source", "output"):
         prepare_parser.add_argument("--" + name, required=True)
     prepare_parser.add_argument("--review-archive")
+    for child in (prepare_parser,):
+        child.add_argument("--operation", choices=("publish", "restore"), default="publish")
+        child.add_argument("--recovery-selection", default="publication/organization-intelligence-recovery-selection.json")
+        child.add_argument("--recovery-selection-sha256", default="")
     inspect_parser = commands.add_parser("inspect")
     inspect_parser.add_argument("--selection", required=True)
     inspect_parser.add_argument("--selection-sha256", required=True)
     inspect_parser.add_argument("--github-output", required=True)
+    inspect_parser.add_argument("--operation", choices=("publish", "restore"), default="publish")
+    inspect_parser.add_argument("--recovery-selection", default="publication/organization-intelligence-recovery-selection.json")
+    inspect_parser.add_argument("--recovery-selection-sha256", default="")
     check_parser = commands.add_parser("check")
     check_parser.add_argument("--site", required=True)
     check_parser.add_argument("--publication-sha256", required=True)
@@ -477,6 +624,7 @@ def main():
     try:
         if args.command == "inspect":
             value = selection(args.selection, args.selection_sha256)
+            operation(args)
             with local(args.github_output).open("a", encoding="utf-8") as output:
                 for owner in ("relay", "hygiene"):
                     output.write(owner + "-revision=" + value["owners"][owner]["revision"] + "\n")
