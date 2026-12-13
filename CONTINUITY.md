@@ -7,7 +7,7 @@ repository:
   continuity_path: CONTINUITY.md
 document:
   status: active
-  updated_at: '2026-12-13T00:34:42Z'
+  updated_at: '2026-12-13T00:38:26Z'
   max_bytes: 16384
   max_lines: 240
   stale_reason: null
@@ -15,7 +15,8 @@ document:
 scope:
   purpose: Bind all preserved v2 module source clocks to the exact export manifest.
   includes:
-  - Exact v2 Core/Audits/Sanity source clock and null-state joins after independent review.
+  - Exact v2 three-module clock joins plus isolated OWNER_INPUT_DENIED with original manifest clock and
+    redacted companion source metadata.
   - Explicit closed v2 manifest/receipt profile with original native source identity and clocks.
   - V1 compatibility, public 30 admission, unchanged route/resource constraints and sanitized denial.
   - Local source qualification separated from authenticated hosted artifacts and publication.
@@ -61,22 +62,23 @@ work:
     depends_on: []
 state:
   base:
-    revision: 23aff2b9776e5acfb010f62ca199c1cc44b8f098
+    revision: 2f389b8a3900c6ea461f394f490ef83327377fd7
     ref: refs/heads/main
-    verified_at: '2026-12-13T00:34:42Z'
+    verified_at: '2026-12-13T00:38:26Z'
   candidate:
     branch: feat/29-hosted-roadmap-v2-review-20261213
-    revision: 381c38c03c5482f7b2bc9c88c64593be5f27a87f
+    revision: f6b23288467e8731dc39f27c98ac35ed3e02933d
     pull_request: null
     handoff_state: ready-for-review
   live:
     status: verified
-    observed_at: '2026-12-13T00:34:42Z'
-    default_branch_revision: 23aff2b9776e5acfb010f62ca199c1cc44b8f098
+    observed_at: '2026-12-13T00:38:26Z'
+    default_branch_revision: 2f389b8a3900c6ea461f394f490ef83327377fd7
     issue_state: open
     pull_request_state: not-applicable
-    notes: Fetched actual main23aff after prior intake PR97 merged. This successor repairs the independently
-      found three-module clock gap; no new review artifact or publication is claimed.
+    notes: Fetched actual main2f389 after clock PR98 merged. This successor preserves isolated native
+      denial while retaining exact admitted-module clock joins. No new review artifact or publication
+      is claimed.
   parallel_changes:
   - provider: github
     id: egohygiene/.github#15
@@ -89,9 +91,14 @@ state:
     url: https://github.com/egohygiene/relay/issues/153
 review:
   status: partial
-  reviewed_at: '2026-12-13T00:34:42Z'
+  reviewed_at: '2026-12-13T00:38:26Z'
   reviewed_by: Codex
   evidence:
+  - command: python3 -m unittest discover -s tests
+    outcome: passed
+    observed_at: '2026-12-13T00:38:26Z'
+    notes: 75 tests; three-module native-denial positives plus source/clock/code/state/null-clock failure
+      controls. V1 unchanged.
   - command: python3 -m unittest discover -s tests
     outcome: passed
     observed_at: '2026-12-13T00:34:42Z'
@@ -156,15 +163,15 @@ Repair every preserved v2 module clock join through the existing owner chain, pr
 
 ## State snapshot
 
-Actual main23aff includes prior intake PR97. This successor binds all three preserved v2 module clocks after independent review; its functional revision is separate from this containing checkpoint. Trackers29 and15 remain open.
+Actual main2f389 includes prior intake PR97 and clock PR98. This successor binds all three preserved v2 module clocks after independent review; its functional revision is separate from this containing checkpoint. Trackers29 and15 remain open.
 
 ## Completed and material changes
 
-The v2 verifier now requires every Core/Audits/Sanity clock to match its exact closed manifest slot, including null-state consistency. The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
+The v2 verifier joins every admitted Core/Audits/Sanity clock exactly; the closed native-denied case retains original manifest clock with redacted companion source metadata. Other absent/denied slots retain exact null-state consistency. The review workflow preserves original v1 pins and adds a v2 artifact namespace/intake pin. The companion verifier joins exact native model/source clocks. Publisher preparation requires matching manifest/companion/intake versions and complete retained owner resources; historical v1 invocation stays unchanged.
 
 ## Validation and review evidence
 
-All 74 repository tests pass after the independent three-module clock repair, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
+All 75 repository tests pass after the clock and isolated native-denial repairs, including execution of the actual embedded transport code with explicitly synthetic provider inputs and exact model/source/private failure controls. Actual local static export proofs preserve53 files/39 routes; no genuine hosted companion or producer run is supplied by these fixtures.
 
 ## Blockers, risks, unknowns, and deferred work
 
