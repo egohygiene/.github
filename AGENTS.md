@@ -27,3 +27,13 @@ conformance code, and Relay owns GitHub mutations.
 Refresh CONTINUITY.md in an authorized repository change, recording exact
 validation, limitations, and the next checkpoint. Proposed work is delivered
 through a draft PR for maintainer review; do not self-merge.
+
+## Shared workspace and session focus
+
+For cross-session context or focus recovery, read
+[the shared workspace bootstrap guide](docs/shared-workspace-bootstrap.md).
+Resolve any private workspace locator through authorized consumer/runtime
+configuration; do not put private identifiers or source URLs in this public
+repository. Keep session focus separate from canonical work state, preserve
+unfinished work on focus changes, and require provider revision checks for
+shared mutable records. This pointer does not install a global harness hook.
